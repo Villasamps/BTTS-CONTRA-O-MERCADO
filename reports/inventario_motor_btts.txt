@@ -1,0 +1,393 @@
+========== INVENTÁRIO TÉCNICO BTTS ==========
+
+ARQUIVO: reports/PACOTE_INVENTARIO_BTTS/competitions.json
+TAMANHO: 34887 bytes
+TIPO: list
+REGISTROS: 80
+CAMPOS PRIMEIRO REGISTRO:
+['competition_id', 'season_id', 'country_name', 'competition_name', 'competition_gender', 'competition_youth', 'competition_international', 'season_name', 'match_updated', 'match_updated_360', 'match_available_360', 'match_available']
+AMOSTRA:
+{
+  "competition_id": 9,
+  "season_id": 281,
+  "country_name": "Germany",
+  "competition_name": "1. Bundesliga",
+  "competition_gender": "male",
+  "competition_youth": false,
+  "competition_international": false,
+  "season_name": "2023/2024",
+  "match_updated": "2024-09-28T20:46:38.893391",
+  "match_updated_360": "2025-11-15T23:17:41.827093",
+  "match_available_360": "2025-11-15T23:17:41.827093",
+  "match_available": "2024-09-28T20:46:38.893391"
+}
+
+ARQUIVO: reports/PACOTE_INVENTARIO_BTTS/manifesto_btts.json
+TAMANHO: 10922 bytes
+TIPO: dict
+CHAVES: ['origem', 'total_registros', 'total_partidas', 'partidas_com_placar', 'partidas_sem_placar', 'partidas_sem_data', 'classificacao', 'ligas_pre_selecionadas', 'observacao']
+  classificacao: 5 registros/itens
+  ligas_pre_selecionadas: 32 registros/itens
+
+ARQUIVO: reports/auditoria_competicoes.csv
+TAMANHO: 5819 bytes
+DELIMITADOR: ';'
+COLUNAS: ['pais', 'competicao', 'temporada', 'competition_id', 'season_id', 'tipo', 'genero', 'partidas', 'arquivo_existe', 'com_placar', 'sem_placar', 'sem_data']
+REGISTROS: 80
+AMOSTRA:
+{
+  "pais": "Germany",
+  "competicao": "1. Bundesliga",
+  "temporada": "2023/2024",
+  "competition_id": "9",
+  "season_id": "281",
+  "tipo": "LIGA NACIONAL",
+  "genero": "male",
+  "partidas": "34",
+  "arquivo_existe": "True",
+  "com_placar": "34",
+  "sem_placar": "0",
+  "sem_data": "0"
+}
+
+ARQUIVO: reports/auditoria_competicoes.json
+TAMANHO: 24179 bytes
+TIPO: list
+REGISTROS: 80
+CAMPOS PRIMEIRO REGISTRO:
+['pais', 'competicao', 'temporada', 'competition_id', 'season_id', 'tipo', 'genero', 'partidas', 'arquivo_existe', 'com_placar', 'sem_placar', 'sem_data']
+AMOSTRA:
+{
+  "pais": "Germany",
+  "competicao": "1. Bundesliga",
+  "temporada": "2023/2024",
+  "competition_id": 9,
+  "season_id": 281,
+  "tipo": "LIGA NACIONAL",
+  "genero": "male",
+  "partidas": 34,
+  "arquivo_existe": true,
+  "com_placar": 34,
+  "sem_placar": 0,
+  "sem_data": 0
+}
+
+ARQUIVO: reports/auditoria_final_motor_btts.json
+TAMANHO: 2223 bytes
+TIPO: dict
+CHAVES: ['data_auditoria', 'status', 'partidas_validas', 'equipes_identificadas', 'recortes_competicao_temporada', 'arquivos_ausentes', 'arquivos_verificados', 'observacao']
+  arquivos_ausentes: 0 registros/itens
+  arquivos_verificados: 9 registros/itens
+
+ARQUIVO: reports/auditoria_motor_btts.json
+TAMANHO: 241 bytes
+TIPO: dict
+CHAVES: ['partidas_lidas', 'partidas_validas', 'equipes', 'competicoes', 'temporadas', 'ids_duplicados', 'dados_incompletos', 'observacao']
+  ids_duplicados: 0 registros/itens
+  dados_incompletos: 0 registros/itens
+
+ARQUIVO: reports/base_completa_partidas.csv
+TAMANHO: 427946 bytes
+DELIMITADOR: ';'
+COLUNAS: ['match_id', 'data', 'horario', 'pais', 'competicao', 'temporada', 'competition_id', 'season_id', 'mandante', 'visitante', 'gols_mandante', 'gols_visitante', 'status']
+REGISTROS: 3961
+AMOSTRA:
+{
+  "match_id": "3888704",
+  "data": "1958-06-24",
+  "horario": "18:00:00.000",
+  "pais": "International",
+  "competicao": "FIFA World Cup",
+  "temporada": "1958",
+  "competition_id": "43",
+  "season_id": "269",
+  "mandante": "Brazil",
+  "visitante": "France",
+  "gols_mandante": "5",
+  "gols_visitante": "2",
+  "status": "available"
+}
+
+ARQUIVO: reports/base_completa_partidas.json
+TAMANHO: 1437881 bytes
+TIPO: list
+REGISTROS: 3961
+CAMPOS PRIMEIRO REGISTRO:
+['match_id', 'data', 'horario', 'pais', 'competicao', 'temporada', 'competition_id', 'season_id', 'mandante', 'visitante', 'gols_mandante', 'gols_visitante', 'status']
+AMOSTRA:
+{
+  "match_id": 3888704,
+  "data": "1958-06-24",
+  "horario": "18:00:00.000",
+  "pais": "International",
+  "competicao": "FIFA World Cup",
+  "temporada": "1958",
+  "competition_id": 43,
+  "season_id": 269,
+  "mandante": "Brazil",
+  "visitante": "France",
+  "gols_mandante": 5,
+  "gols_visitante": 2,
+  "status": "available"
+}
+
+ARQUIVO: reports/estatisticas_competicoes.csv
+TAMANHO: 1185 bytes
+DELIMITADOR: ';'
+COLUNAS: ['Competição', 'Temporada', 'Partidas', 'Gols', 'Gols/Jogo', 'BTTS SIM %', 'Over 1.5 %']
+REGISTROS: 24
+AMOSTRA:
+{
+  "Competição": "1. Bundesliga",
+  "Temporada": "Todas",
+  "Partidas": "68",
+  "Gols": "209",
+  "Gols/Jogo": "3.074",
+  "BTTS SIM %": "51.47",
+  "Over 1.5 %": "83.82"
+}
+
+ARQUIVO: reports/estatisticas_equipes_casa.csv
+TAMANHO: 22338 bytes
+DELIMITADOR: ';'
+COLUNAS: ['Equipe', 'Jogos', 'Vitorias', 'Empates', 'Derrotas', 'GM', 'GS', 'GM/J', 'GS/J', 'Marcou %', 'BTTS SIM %', 'BTTS NÃO %', 'Over 1.5 %', 'Clean Sheets %']
+REGISTROS: 344
+AMOSTRA:
+{
+  "Equipe": "AC Ajaccio",
+  "Jogos": "1",
+  "Vitorias": "0",
+  "Empates": "0",
+  "Derrotas": "1",
+  "GM": "0",
+  "GS": "3",
+  "GM/J": "0.0",
+  "GS/J": "3.0",
+  "Marcou %": "0.0",
+  "BTTS SIM %": "0.0",
+  "BTTS NÃO %": "100.0",
+  "Over 1.5 %": "100.0",
+  "Clean Sheets %": "0.0"
+}
+
+ARQUIVO: reports/estatisticas_equipes_casa_fora.csv
+TAMANHO: 59900 bytes
+DELIMITADOR: ';'
+COLUNAS: ['equipe', 'local', 'jogos', 'vitorias', 'empates', 'derrotas', 'gols_marcados', 'gols_sofridos', 'gm_jogo', 'gs_jogo', 'saldo', 'btts_sim', 'btts_sim_pct', 'btts_nao_pct', 'over15', 'over15_pct', 'under15_pct', 'marcou_pct', 'nao_marcou', 'clean_sheets', 'sofreu_gol_pct']
+REGISTROS: 687
+AMOSTRA:
+{
+  "equipe": "AC Ajaccio",
+  "local": "Casa",
+  "jogos": "1",
+  "vitorias": "0",
+  "empates": "0",
+  "derrotas": "1",
+  "gols_marcados": "0",
+  "gols_sofridos": "3",
+  "gm_jogo": "0.0",
+  "gs_jogo": "3.0",
+  "saldo": "-3",
+  "btts_sim": "0",
+  "btts_sim_pct": "0.0",
+  "btts_nao_pct": "100.0",
+  "over15": "1",
+  "over15_pct": "100.0",
+  "under15_pct": "0.0",
+  "marcou_pct": "0.0",
+  "nao_marcou": "1",
+  "clean_sheets": "0",
+  "sofreu_gol_pct": "100.0"
+}
+
+ARQUIVO: reports/estatisticas_equipes_competicao_temporada.csv
+TAMANHO: 92602 bytes
+DELIMITADOR: ';'
+COLUNAS: ['competicao', 'temporada', 'equipe', 'jogos', 'vitorias', 'empates', 'derrotas', 'gols_marcados', 'gols_sofridos', 'gm_jogo', 'gs_jogo', 'saldo', 'btts_sim', 'btts_sim_pct', 'btts_nao_pct', 'over15', 'over15_pct', 'under15_pct', 'marcou_pct', 'nao_marcou', 'clean_sheets', 'sofreu_gol_pct']
+REGISTROS: 922
+AMOSTRA:
+{
+  "competicao": "1. Bundesliga",
+  "temporada": "2015/2016",
+  "equipe": "Augsburg",
+  "jogos": "2",
+  "vitorias": "0",
+  "empates": "2",
+  "derrotas": "0",
+  "gols_marcados": "4",
+  "gols_sofridos": "4",
+  "gm_jogo": "2.0",
+  "gs_jogo": "2.0",
+  "saldo": "0",
+  "btts_sim": "2",
+  "btts_sim_pct": "100.0",
+  "btts_nao_pct": "0.0",
+  "over15": "2",
+  "over15_pct": "100.0",
+  "under15_pct": "0.0",
+  "marcou_pct": "100.0",
+  "nao_marcou": "0",
+  "clean_sheets": "0",
+  "sofreu_gol_pct": "100.0"
+}
+
+ARQUIVO: reports/estatisticas_equipes_fora.csv
+TAMANHO: 22179 bytes
+DELIMITADOR: ';'
+COLUNAS: ['Equipe', 'Jogos', 'Vitorias', 'Empates', 'Derrotas', 'GM', 'GS', 'GM/J', 'GS/J', 'Marcou %', 'BTTS SIM %', 'BTTS NÃO %', 'Over 1.5 %', 'Clean Sheets %']
+REGISTROS: 343
+AMOSTRA:
+{
+  "Equipe": "AC Ajaccio",
+  "Jogos": "1",
+  "Vitorias": "0",
+  "Empates": "0",
+  "Derrotas": "1",
+  "GM": "0",
+  "GS": "5",
+  "GM/J": "0.0",
+  "GS/J": "5.0",
+  "Marcou %": "0.0",
+  "BTTS SIM %": "0.0",
+  "BTTS NÃO %": "100.0",
+  "Over 1.5 %": "100.0",
+  "Clean Sheets %": "0.0"
+}
+
+ARQUIVO: reports/estatisticas_equipes_gerais.csv
+TAMANHO: 30240 bytes
+DELIMITADOR: ';'
+COLUNAS: ['equipe', 'jogos', 'vitorias', 'empates', 'derrotas', 'gols_marcados', 'gols_sofridos', 'gm_jogo', 'gs_jogo', 'saldo', 'btts_sim', 'btts_sim_pct', 'btts_nao_pct', 'over15', 'over15_pct', 'under15_pct', 'marcou_pct', 'nao_marcou', 'clean_sheets', 'sofreu_gol_pct']
+REGISTROS: 353
+AMOSTRA:
+{
+  "equipe": "AC Ajaccio",
+  "jogos": "2",
+  "vitorias": "0",
+  "empates": "0",
+  "derrotas": "2",
+  "gols_marcados": "0",
+  "gols_sofridos": "8",
+  "gm_jogo": "0.0",
+  "gs_jogo": "4.0",
+  "saldo": "-8",
+  "btts_sim": "0",
+  "btts_sim_pct": "0.0",
+  "btts_nao_pct": "100.0",
+  "over15": "2",
+  "over15_pct": "100.0",
+  "under15_pct": "0.0",
+  "marcou_pct": "0.0",
+  "nao_marcou": "2",
+  "clean_sheets": "0",
+  "sofreu_gol_pct": "100.0"
+}
+
+ARQUIVO: reports/estatisticas_temporadas.csv
+TAMANHO: 3745 bytes
+DELIMITADOR: ';'
+COLUNAS: ['Competição', 'Temporada', 'Partidas', 'Gols', 'Gols/Jogo', 'BTTS SIM %', 'Over 1.5 %']
+REGISTROS: 80
+AMOSTRA:
+{
+  "Competição": "1. Bundesliga",
+  "Temporada": "2015/2016",
+  "Partidas": "34",
+  "Gols": "96",
+  "Gols/Jogo": "2.824",
+  "BTTS SIM %": "50.0",
+  "Over 1.5 %": "76.47"
+}
+
+ARQUIVO: reports/forma_ultimos_5_equipes.csv
+TAMANHO: 26987 bytes
+DELIMITADOR: ';'
+COLUNAS: ['equipe', 'jogos_ultimos_5', 'vitorias', 'empates', 'derrotas', 'gols_marcados', 'gols_sofridos', 'gm_jogo', 'gs_jogo', 'saldo', 'btts_sim', 'btts_sim_pct', 'btts_nao_pct', 'over15', 'over15_pct', 'under15_pct', 'marcou_pct', 'nao_marcou', 'clean_sheets', 'sofreu_gol_pct']
+REGISTROS: 353
+AMOSTRA:
+{
+  "equipe": "AC Ajaccio",
+  "jogos_ultimos_5": "2",
+  "vitorias": "0",
+  "empates": "0",
+  "derrotas": "2",
+  "gols_marcados": "0",
+  "gols_sofridos": "8",
+  "gm_jogo": "0.0",
+  "gs_jogo": "4.0",
+  "saldo": "-8",
+  "btts_sim": "0",
+  "btts_sim_pct": "0.0",
+  "btts_nao_pct": "100.0",
+  "over15": "2",
+  "over15_pct": "100.0",
+  "under15_pct": "0.0",
+  "marcou_pct": "0.0",
+  "nao_marcou": "2",
+  "clean_sheets": "0",
+  "sofreu_gol_pct": "100.0"
+}
+
+ARQUIVO: reports/ligas_nacionais_pre_selecao.json
+TAMANHO: 9595 bytes
+TIPO: list
+REGISTROS: 32
+CAMPOS PRIMEIRO REGISTRO:
+['pais', 'competicao', 'temporada', 'competition_id', 'season_id', 'tipo', 'genero', 'partidas', 'arquivo_existe', 'com_placar', 'sem_placar', 'sem_data']
+AMOSTRA:
+{
+  "pais": "Germany",
+  "competicao": "1. Bundesliga",
+  "temporada": "2023/2024",
+  "competition_id": 9,
+  "season_id": 281,
+  "tipo": "LIGA NACIONAL",
+  "genero": "male",
+  "partidas": 34,
+  "arquivo_existe": true,
+  "com_placar": 34,
+  "sem_placar": 0,
+  "sem_data": 0
+}
+
+ARQUIVO: reports/manifesto_arquivos_btts.json
+TAMANHO: 1795 bytes
+TIPO: list
+REGISTROS: 9
+CAMPOS PRIMEIRO REGISTRO:
+['arquivo', 'bytes', 'sha256', 'colunas', 'registros']
+AMOSTRA:
+{
+  "arquivo": "base_completa_partidas.csv",
+  "bytes": 427946,
+  "sha256": "32bcd2a6685b95271258b90628a73a22e73694c51f68a55864cbb9c3be457a83",
+  "colunas": 13,
+  "registros": 3961
+}
+
+ARQUIVO: reports/resumo_competicoes.csv
+TAMANHO: 553 bytes
+DELIMITADOR: ';'
+COLUNAS: ['Competicao', 'Temporadas', 'Partidas']
+REGISTROS: 24
+AMOSTRA:
+{
+  "Competicao": "1. Bundesliga",
+  "Temporadas": "2",
+  "Partidas": "68"
+}
+
+ARQUIVO: reports/resumo_motor_equipes.json
+TAMANHO: 452 bytes
+TIPO: dict
+CHAVES: ['partidas_originais', 'partidas_validas', 'registros_ignorados', 'equipes_identificadas', 'recortes_equipe_competicao_temporada', 'arquivos_gerados', 'observacao']
+  arquivos_gerados: 4 registros/itens
+
+========== VERIFICAÇÃO DA BASE ==========
+base_completa_partidas.csv: OK
+base_completa_partidas.json: OK
+estatisticas_equipes_gerais.csv: OK
+estatisticas_equipes_casa_fora.csv: OK
+estatisticas_equipes_competicao_temporada.csv: OK
+forma_ultimos_5_equipes.csv: OK
+manifesto_arquivos_btts.json: OK
