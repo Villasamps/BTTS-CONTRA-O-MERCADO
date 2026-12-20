@@ -1,0 +1,30 @@
+{
+  "gerado_em": "2026-12-20T04:32:56.547235-03:00",
+  "previsoes_registradas": 0,
+  "partidas_auditadas": 0,
+  "partidas_pendentes_ou_sem_placar": [],
+  "ids_sem_correspondencia_na_base": [],
+  "registros_invalidos_ou_sem_prova_pre_jogo": [],
+  "mercados": {
+    "BTTS": {
+      "partidas_auditadas": 0,
+      "acertos": 0,
+      "erros": 0,
+      "assertividade_pct": null
+    },
+    "OVER_1_5": {
+      "partidas_auditadas": 0,
+      "acertos": 0,
+      "erros": 0,
+      "assertividade_pct": null
+    },
+    "RESULTADO_1X2": {
+      "partidas_auditadas": 0,
+      "acertos": 0,
+      "erros": 0,
+      "assertividade_pct": null
+    }
+  },
+  "regra_de_auditoria": "Acerto significa previsão igual ao resultado real do mercado. BTTS NÃO é acerto quando não houve gols dos dois lados.",
+  "observacao": "Somente previsões com registro anterior ao início são elegíveis."
+}

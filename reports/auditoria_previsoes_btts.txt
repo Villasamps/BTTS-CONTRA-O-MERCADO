@@ -1,0 +1,15 @@
+AUDITORIA DE PREVISÕES BTTS
+==================================================
+Previsões registradas: 0
+Partidas auditadas: 0
+Pendentes/sem placar: 0
+Sem correspondência na base: 0
+Inválidas/sem prova pré-jogo: 0
+
+RESULTADOS POR MERCADO
+BTTS: 0 acertos / 0 erros | assertividade: None%
+OVER_1_5: 0 acertos / 0 erros | assertividade: None%
+RESULTADO_1X2: 0 acertos / 0 erros | assertividade: None%
+
+CRITÉRIO: previsão correta = acerto, seja SIM ou NÃO.
+Previsões sem registro comprovadamente anterior ao início não entram na assertividade.
