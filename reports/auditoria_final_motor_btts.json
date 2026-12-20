@@ -1,0 +1,73 @@
+{
+  "data_auditoria": "2026-12-20T07:11:54",
+  "status": "APROVADO",
+  "partidas_validas": 3961,
+  "equipes_identificadas": 353,
+  "recortes_competicao_temporada": 922,
+  "arquivos_ausentes": [],
+  "arquivos_verificados": [
+    {
+      "arquivo": "base_completa_partidas.csv",
+      "bytes": 427946,
+      "sha256": "32bcd2a6685b95271258b90628a73a22e73694c51f68a55864cbb9c3be457a83",
+      "colunas": 13,
+      "registros": 3961
+    },
+    {
+      "arquivo": "base_completa_partidas.json",
+      "bytes": 1437881,
+      "sha256": "3f4a181a2b45175cff6ebbc5238e244369c13e27a81921b72214b9f129792655",
+      "tipo": "JSON válido",
+      "registros": 3961
+    },
+    {
+      "arquivo": "estatisticas_competicoes.csv",
+      "bytes": 1185,
+      "sha256": "25849c56eae8cd67d79868f9933dee0310cd368fcfb7042328d14509749556f6",
+      "colunas": 7,
+      "registros": 24
+    },
+    {
+      "arquivo": "estatisticas_temporadas.csv",
+      "bytes": 3745,
+      "sha256": "1b50eabeaa07cf79442a7b510df06223bd1277f5339ee34d7072f1c60a6d47ca",
+      "colunas": 7,
+      "registros": 80
+    },
+    {
+      "arquivo": "estatisticas_equipes_gerais.csv",
+      "bytes": 30240,
+      "sha256": "6d007a9ab88061578d28b1d4b349fc9b3d472cbbfb17f56a5a18cb8ce824a6f9",
+      "colunas": 20,
+      "registros": 353
+    },
+    {
+      "arquivo": "estatisticas_equipes_casa_fora.csv",
+      "bytes": 59900,
+      "sha256": "696ba58bafb08db83347c977a5658629f18c9a83800305ab1b9ba65775da07c1",
+      "colunas": 21,
+      "registros": 687
+    },
+    {
+      "arquivo": "forma_ultimos_5_equipes.csv",
+      "bytes": 26987,
+      "sha256": "8ec89fd98df20973a685750134d1e6688270a040cf7a44b9a036475472ff74ac",
+      "colunas": 20,
+      "registros": 353
+    },
+    {
+      "arquivo": "estatisticas_equipes_competicao_temporada.csv",
+      "bytes": 92602,
+      "sha256": "e3aab19420eef5469afdf2ae1d93f3bf81e29134e1b69bf60b42b542ab63fff2",
+      "colunas": 22,
+      "registros": 922
+    },
+    {
+      "arquivo": "resumo_motor_equipes.json",
+      "bytes": 452,
+      "sha256": "47cf9f7a13e367348974c28a5c65b5fbff3c539374ba84ffec1b8be8461ff369",
+      "tipo": "JSON válido"
+    }
+  ],
+  "observacao": "xG não está disponível nesta base e não foi inventado."
+}

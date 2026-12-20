@@ -1,0 +1,14 @@
+{
+  "partidas_originais": 3961,
+  "partidas_validas": 3961,
+  "registros_ignorados": 0,
+  "equipes_identificadas": 353,
+  "recortes_equipe_competicao_temporada": 922,
+  "arquivos_gerados": [
+    "estatisticas_equipes_gerais.csv",
+    "estatisticas_equipes_casa_fora.csv",
+    "forma_ultimos_5_equipes.csv",
+    "estatisticas_equipes_competicao_temporada.csv"
+  ],
+  "observacao": "Estatísticas calculadas a partir dos placares. Não representam xG."
+}
