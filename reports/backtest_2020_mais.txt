@@ -1,0 +1,34 @@
+RELATÓRIO BTTS — BASE 2020+
+=======================================================
+Integridade: APROVADO
+Classificação: ANÁLISE HISTÓRICA DESCRITIVA — NÃO É BACKTEST PREDITIVO
+Período: 2020-01-04 a 2025-07-27
+Partidas válidas: 1577
+Competições: 16 | Equipes: 259
+Registros anteriores a 2020 ignorados: 0
+IDs duplicados: 0
+
+INDICADORES HISTÓRICOS
+Média de gols por jogo: 2.988
+BTTS SIM: 799 (50.67%)
+BTTS NÃO: 778 (49.33%)
+Over 1.5: 1232 (78.12%)
+Over 2.5: 877 (55.61%)
+
+BACKTEST PREDITIVO
+NÃO EXECUTADO como teste de assertividade: é necessário localizar previsões
+individualizadas, preservadas antes do início de cada partida.
+
+PROTOCOLO V3.0
+Não foi declarado como testado. Faltam insumos completos para reproduzir
+fielmente seus pesos e critérios. Nenhum dado ausente foi inventado.
+
+ERROS DE VALIDAÇÃO
+Nenhum.
+
+LIMITES E OBSERVAÇÕES
+- As frequências calculadas descrevem partidas já realizadas; não são previsões pré-jogo.
+- Não foi atribuída assertividade nem ROI a palpites que não estejam preservados antes dos jogos.
+- O protocolo oficial V3.0 não foi simulado: a base não contém todos os insumos necessários, como qualidade de chances, xG/xGA e contexto detalhado.
+- GM e GS históricos não foram tratados como previsão para a própria partida.
+- Nenhum xG ou xGA foi estimado ou inventado.

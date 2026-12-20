@@ -1,0 +1,13 @@
+{
+  "status": "APROVADO",
+  "arquivos_gerados": [
+    "reports/backtest_2020_mais.json",
+    "reports/backtest_2020_mais.txt",
+    "reports/backtest_partidas_2020.csv",
+    "reports/backtest_por_competicao_2020.csv",
+    "reports/backtest_por_equipe_2020.csv"
+  ],
+  "partidas": 1577,
+  "erros": [],
+  "ids_duplicados": 0
+}

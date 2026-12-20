@@ -1,0 +1,1578 @@
+﻿match_id,data,competicao,temporada,mandante,visitante,gols_mandante,gols_visitante,total_gols,resultado_btts,over_15,over_25,resultado_1x2
+303652,2020-01-04,La Liga,2019/2020,Espanyol,Barcelona,2,2,4,SIM,SIM,SIM,X
+2275054,2020-01-05,FA Women's Super League,2019/2020,Brighton & Hove Albion WFC,Liverpool WFC,1,0,1,NÃO,NÃO,NÃO,1
+2275072,2020-01-05,FA Women's Super League,2019/2020,Chelsea FCW,Reading WFC,3,1,4,SIM,SIM,SIM,1
+2275085,2020-01-05,FA Women's Super League,2019/2020,Tottenham Hotspur Women,Manchester City WFC,1,4,5,SIM,SIM,SIM,2
+2275089,2020-01-05,FA Women's Super League,2019/2020,Arsenal WFC,Birmingham City WFC,2,0,2,NÃO,SIM,NÃO,1
+2275142,2020-01-05,FA Women's Super League,2019/2020,Manchester United W,Bristol City WFC,0,1,1,NÃO,NÃO,NÃO,2
+2275078,2020-01-11,FA Women's Super League,2019/2020,Manchester City WFC,Everton LFC,3,1,4,SIM,SIM,SIM,1
+2275050,2020-01-12,FA Women's Super League,2019/2020,Reading WFC,Birmingham City WFC,1,0,1,NÃO,NÃO,NÃO,1
+2275077,2020-01-12,FA Women's Super League,2019/2020,Tottenham Hotspur Women,West Ham United LFC,2,1,3,SIM,SIM,SIM,1
+2275080,2020-01-12,FA Women's Super League,2019/2020,Chelsea FCW,Bristol City WFC,6,1,7,SIM,SIM,SIM,1
+2275098,2020-01-12,FA Women's Super League,2019/2020,Brighton & Hove Albion WFC,Arsenal WFC,0,4,4,NÃO,SIM,SIM,2
+2275029,2020-01-19,FA Women's Super League,2019/2020,Bristol City WFC,Liverpool WFC,0,1,1,NÃO,NÃO,NÃO,2
+2275036,2020-01-19,FA Women's Super League,2019/2020,Everton LFC,Reading WFC,3,1,4,SIM,SIM,SIM,1
+2275090,2020-01-19,FA Women's Super League,2019/2020,Arsenal WFC,Chelsea FCW,1,4,5,SIM,SIM,SIM,2
+2275092,2020-01-19,FA Women's Super League,2019/2020,Birmingham City WFC,Manchester City WFC,0,2,2,NÃO,SIM,NÃO,2
+2275113,2020-01-19,FA Women's Super League,2019/2020,West Ham United LFC,Brighton & Hove Albion WFC,2,1,3,SIM,SIM,SIM,1
+2275137,2020-01-19,FA Women's Super League,2019/2020,Manchester United W,Tottenham Hotspur Women,3,0,3,NÃO,SIM,SIM,1
+303610,2020-01-19,La Liga,2019/2020,Barcelona,Granada,1,0,1,NÃO,NÃO,NÃO,1
+303400,2020-01-25,La Liga,2019/2020,Valencia,Barcelona,2,0,2,NÃO,SIM,NÃO,1
+2275027,2020-02-02,FA Women's Super League,2019/2020,Brighton & Hove Albion WFC,Everton LFC,1,0,1,NÃO,NÃO,NÃO,1
+2275037,2020-02-02,FA Women's Super League,2019/2020,Manchester City WFC,Arsenal WFC,2,1,3,SIM,SIM,SIM,1
+2275057,2020-02-02,FA Women's Super League,2019/2020,Chelsea FCW,West Ham United LFC,8,0,8,NÃO,SIM,SIM,1
+2275153,2020-02-02,FA Women's Super League,2019/2020,Reading WFC,Manchester United W,1,1,2,SIM,SIM,NÃO,X
+303682,2020-02-02,La Liga,2019/2020,Barcelona,Levante UD,2,1,3,SIM,SIM,SIM,1
+303707,2020-02-09,La Liga,2019/2020,Real Betis,Barcelona,2,3,5,SIM,SIM,SIM,2
+2275038,2020-02-12,FA Women's Super League,2019/2020,Reading WFC,West Ham United LFC,2,0,2,NÃO,SIM,NÃO,1
+2275073,2020-02-12,FA Women's Super League,2019/2020,Tottenham Hotspur Women,Everton LFC,2,2,4,SIM,SIM,SIM,X
+2275074,2020-02-12,FA Women's Super League,2019/2020,Chelsea FCW,Birmingham City WFC,2,0,2,NÃO,SIM,NÃO,1
+2275106,2020-02-12,FA Women's Super League,2019/2020,Manchester City WFC,Bristol City WFC,1,0,1,NÃO,NÃO,NÃO,1
+2275151,2020-02-12,FA Women's Super League,2019/2020,Brighton & Hove Albion WFC,Manchester United W,1,1,2,SIM,SIM,NÃO,X
+2275062,2020-02-13,FA Women's Super League,2019/2020,Liverpool WFC,Arsenal WFC,2,3,5,SIM,SIM,SIM,2
+303377,2020-02-15,La Liga,2019/2020,Barcelona,Getafe,2,1,3,SIM,SIM,SIM,1
+303731,2020-02-22,La Liga,2019/2020,Barcelona,Eibar,5,0,5,NÃO,SIM,SIM,1
+2275030,2020-02-23,FA Women's Super League,2019/2020,Brighton & Hove Albion WFC,Tottenham Hotspur Women,0,1,1,NÃO,NÃO,NÃO,2
+2275083,2020-02-23,FA Women's Super League,2019/2020,Birmingham City WFC,Bristol City WFC,0,1,1,NÃO,NÃO,NÃO,2
+2275105,2020-02-23,FA Women's Super League,2019/2020,Manchester City WFC,Chelsea FCW,3,3,6,SIM,SIM,SIM,X
+2275133,2020-02-23,FA Women's Super League,2019/2020,West Ham United LFC,Liverpool WFC,4,2,6,SIM,SIM,SIM,1
+2275144,2020-02-23,FA Women's Super League,2019/2020,Everton LFC,Manchester United W,2,3,5,SIM,SIM,SIM,2
+303470,2020-03-01,La Liga,2019/2020,Real Madrid,Barcelona,2,0,2,NÃO,SIM,NÃO,1
+303479,2020-03-07,La Liga,2019/2020,Barcelona,Real Sociedad,1,0,1,NÃO,NÃO,NÃO,1
+303548,2020-06-13,La Liga,2019/2020,Mallorca,Barcelona,0,4,4,NÃO,SIM,SIM,2
+303532,2020-06-16,La Liga,2019/2020,Barcelona,Leganés,2,0,2,NÃO,SIM,NÃO,1
+303674,2020-06-19,La Liga,2019/2020,Sevilla,Barcelona,0,0,0,NÃO,NÃO,NÃO,X
+303493,2020-06-23,La Liga,2019/2020,Barcelona,Athletic Club,1,0,1,NÃO,NÃO,NÃO,1
+303516,2020-06-27,La Liga,2019/2020,Celta Vigo,Barcelona,2,2,4,SIM,SIM,SIM,X
+303696,2020-06-30,La Liga,2019/2020,Barcelona,Atlético Madrid,2,2,4,SIM,SIM,SIM,X
+303725,2020-07-05,La Liga,2019/2020,Villarreal,Barcelona,1,4,5,SIM,SIM,SIM,2
+303615,2020-07-08,La Liga,2019/2020,Barcelona,Espanyol,1,0,1,NÃO,NÃO,NÃO,1
+303680,2020-07-11,La Liga,2019/2020,Real Valladolid,Barcelona,0,1,1,NÃO,NÃO,NÃO,2
+303634,2020-07-16,La Liga,2019/2020,Barcelona,Osasuna,1,2,3,SIM,SIM,SIM,2
+303421,2020-07-19,La Liga,2019/2020,Deportivo Alavés,Barcelona,0,5,5,NÃO,SIM,SIM,2
+3764234,2020-09-05,FA Women's Super League,2020/2021,Aston Villa W,Manchester City WFC,0,2,2,NÃO,SIM,NÃO,2
+3764230,2020-09-06,FA Women's Super League,2020/2021,Tottenham Hotspur Women,West Ham United LFC,1,1,2,SIM,SIM,NÃO,X
+3764231,2020-09-06,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,Birmingham City WFC,2,0,2,NÃO,SIM,NÃO,1
+3764232,2020-09-06,FA Women's Super League,2020/2021,Manchester United W,Chelsea FCW,1,1,2,SIM,SIM,NÃO,X
+3764233,2020-09-06,FA Women's Super League,2020/2021,Arsenal WFC,Reading WFC,6,1,7,SIM,SIM,SIM,1
+3764240,2020-09-06,FA Women's Super League,2020/2021,Bristol City WFC,Everton LFC,0,4,4,NÃO,SIM,SIM,2
+3764238,2020-09-12,FA Women's Super League,2020/2021,West Ham United LFC,Arsenal WFC,1,9,10,SIM,SIM,SIM,2
+3764235,2020-09-13,FA Women's Super League,2020/2021,Chelsea FCW,Bristol City WFC,9,0,9,NÃO,SIM,SIM,1
+3764236,2020-09-13,FA Women's Super League,2020/2021,Reading WFC,Aston Villa W,3,1,4,SIM,SIM,SIM,1
+3764237,2020-09-13,FA Women's Super League,2020/2021,Birmingham City WFC,Manchester United W,2,5,7,SIM,SIM,SIM,2
+3764239,2020-09-13,FA Women's Super League,2020/2021,Everton LFC,Tottenham Hotspur Women,1,0,1,NÃO,NÃO,NÃO,1
+3764241,2020-09-13,FA Women's Super League,2020/2021,Manchester City WFC,Brighton & Hove Albion WFC,0,0,0,NÃO,NÃO,NÃO,X
+3773593,2020-09-27,La Liga,2020/2021,Barcelona,Villarreal,4,0,4,NÃO,SIM,SIM,1
+3773466,2020-10-01,La Liga,2020/2021,Celta Vigo,Barcelona,0,3,3,NÃO,SIM,SIM,2
+3775575,2020-10-03,FA Women's Super League,2020/2021,Aston Villa W,Everton LFC,0,6,6,NÃO,SIM,SIM,2
+3773672,2020-10-04,La Liga,2020/2021,Barcelona,Sevilla,1,1,2,SIM,SIM,NÃO,X
+3775545,2020-10-04,FA Women's Super League,2020/2021,Manchester City WFC,Tottenham Hotspur Women,4,1,5,SIM,SIM,SIM,1
+3775562,2020-10-04,FA Women's Super League,2020/2021,Manchester United W,Brighton & Hove Albion WFC,3,0,3,NÃO,SIM,SIM,1
+3775572,2020-10-04,FA Women's Super League,2020/2021,Birmingham City WFC,Chelsea FCW,0,1,1,NÃO,NÃO,NÃO,2
+3775602,2020-10-04,FA Women's Super League,2020/2021,West Ham United LFC,Reading WFC,0,1,1,NÃO,NÃO,NÃO,2
+3775657,2020-10-04,FA Women's Super League,2020/2021,Arsenal WFC,Bristol City WFC,3,1,4,SIM,SIM,SIM,1
+3775644,2020-10-10,FA Women's Super League,2020/2021,Tottenham Hotspur Women,Manchester United W,0,1,1,NÃO,NÃO,NÃO,2
+3775543,2020-10-11,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,Arsenal WFC,0,5,5,NÃO,SIM,SIM,2
+3775611,2020-10-11,FA Women's Super League,2020/2021,Chelsea FCW,Manchester City WFC,3,1,4,SIM,SIM,SIM,1
+3775618,2020-10-11,FA Women's Super League,2020/2021,Reading WFC,Birmingham City WFC,0,1,1,NÃO,NÃO,NÃO,2
+3775620,2020-10-11,FA Women's Super League,2020/2021,Everton LFC,West Ham United LFC,3,1,4,SIM,SIM,SIM,1
+3773587,2020-10-17,La Liga,2020/2021,Getafe,Barcelona,1,0,1,NÃO,NÃO,NÃO,1
+3775561,2020-10-18,FA Women's Super League,2020/2021,West Ham United LFC,Manchester United W,2,4,6,SIM,SIM,SIM,2
+3775582,2020-10-18,FA Women's Super League,2020/2021,Everton LFC,Brighton & Hove Albion WFC,2,2,4,SIM,SIM,SIM,X
+3775586,2020-10-18,FA Women's Super League,2020/2021,Arsenal WFC,Tottenham Hotspur Women,6,1,7,SIM,SIM,SIM,1
+3775636,2020-10-18,FA Women's Super League,2020/2021,Bristol City WFC,Birmingham City WFC,0,4,4,NÃO,SIM,SIM,2
+3775659,2020-10-18,FA Women's Super League,2020/2021,Reading WFC,Manchester City WFC,1,1,2,SIM,SIM,NÃO,X
+3773585,2020-10-24,La Liga,2020/2021,Barcelona,Real Madrid,1,3,4,SIM,SIM,SIM,2
+3773386,2020-10-31,La Liga,2020/2021,Deportivo Alavés,Barcelona,1,1,2,SIM,SIM,NÃO,X
+3773477,2020-11-07,La Liga,2020/2021,Barcelona,Real Betis,5,2,7,SIM,SIM,SIM,1
+3775592,2020-11-07,FA Women's Super League,2020/2021,Tottenham Hotspur Women,Reading WFC,1,1,2,SIM,SIM,NÃO,X
+3775625,2020-11-07,FA Women's Super League,2020/2021,Manchester City WFC,Bristol City WFC,8,1,9,SIM,SIM,SIM,1
+3775551,2020-11-08,FA Women's Super League,2020/2021,Manchester United W,Arsenal WFC,1,0,1,NÃO,NÃO,NÃO,1
+3775553,2020-11-08,FA Women's Super League,2020/2021,Birmingham City WFC,West Ham United LFC,1,2,3,SIM,SIM,SIM,2
+3775556,2020-11-08,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,Aston Villa W,0,2,2,NÃO,SIM,NÃO,2
+3775645,2020-11-08,FA Women's Super League,2020/2021,Chelsea FCW,Everton LFC,4,0,4,NÃO,SIM,SIM,1
+3775554,2020-11-14,FA Women's Super League,2020/2021,Everton LFC,Reading WFC,1,1,2,SIM,SIM,NÃO,X
+3775624,2020-11-14,FA Women's Super League,2020/2021,Manchester United W,Manchester City WFC,2,2,4,SIM,SIM,SIM,X
+3775631,2020-11-14,FA Women's Super League,2020/2021,Bristol City WFC,Tottenham Hotspur Women,2,2,4,SIM,SIM,SIM,X
+3775641,2020-11-14,FA Women's Super League,2020/2021,Aston Villa W,Birmingham City WFC,0,1,1,NÃO,NÃO,NÃO,2
+3775623,2020-11-15,FA Women's Super League,2020/2021,West Ham United LFC,Brighton & Hove Albion WFC,0,1,1,NÃO,NÃO,NÃO,2
+3775627,2020-11-15,FA Women's Super League,2020/2021,Arsenal WFC,Chelsea FCW,1,1,2,SIM,SIM,NÃO,X
+3773656,2020-11-21,La Liga,2020/2021,Atlético Madrid,Barcelona,1,0,1,NÃO,NÃO,NÃO,1
+3773547,2020-11-29,La Liga,2020/2021,Barcelona,Osasuna,4,0,4,NÃO,SIM,SIM,1
+3773428,2020-12-05,La Liga,2020/2021,Cádiz,Barcelona,2,1,3,SIM,SIM,SIM,1
+3775566,2020-12-05,FA Women's Super League,2020/2021,Aston Villa W,Manchester United W,0,2,2,NÃO,SIM,NÃO,2
+3775584,2020-12-06,FA Women's Super League,2020/2021,Arsenal WFC,Birmingham City WFC,3,0,3,NÃO,SIM,SIM,1
+3775588,2020-12-06,FA Women's Super League,2020/2021,Tottenham Hotspur Women,Brighton & Hove Albion WFC,3,1,4,SIM,SIM,SIM,1
+3775621,2020-12-06,FA Women's Super League,2020/2021,Reading WFC,Bristol City WFC,1,1,2,SIM,SIM,NÃO,X
+3775632,2020-12-06,FA Women's Super League,2020/2021,Everton LFC,Manchester City WFC,0,3,3,NÃO,SIM,SIM,2
+3775650,2020-12-06,FA Women's Super League,2020/2021,Chelsea FCW,West Ham United LFC,3,2,5,SIM,SIM,SIM,1
+3775637,2020-12-09,FA Women's Super League,2020/2021,Bristol City WFC,Aston Villa W,0,4,4,NÃO,SIM,SIM,2
+3773660,2020-12-13,La Liga,2020/2021,Barcelona,Levante UD,1,0,1,NÃO,NÃO,NÃO,1
+3775558,2020-12-13,FA Women's Super League,2020/2021,Reading WFC,Manchester United W,1,2,3,SIM,SIM,SIM,2
+3775580,2020-12-13,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,Chelsea FCW,0,1,1,NÃO,NÃO,NÃO,2
+3775583,2020-12-13,FA Women's Super League,2020/2021,Manchester City WFC,Arsenal WFC,2,1,3,SIM,SIM,SIM,1
+3775615,2020-12-13,FA Women's Super League,2020/2021,Tottenham Hotspur Women,Aston Villa W,3,1,4,SIM,SIM,SIM,1
+3775616,2020-12-13,FA Women's Super League,2020/2021,Bristol City WFC,West Ham United LFC,0,4,4,NÃO,SIM,SIM,2
+3773523,2020-12-16,La Liga,2020/2021,Barcelona,Real Sociedad,2,1,3,SIM,SIM,SIM,1
+3773377,2020-12-19,La Liga,2020/2021,Barcelona,Valencia,2,2,4,SIM,SIM,SIM,X
+3775559,2020-12-20,FA Women's Super League,2020/2021,Arsenal WFC,Everton LFC,4,0,4,NÃO,SIM,SIM,1
+3775610,2020-12-20,FA Women's Super League,2020/2021,Manchester United W,Bristol City WFC,6,1,7,SIM,SIM,SIM,1
+3775619,2020-12-20,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,Reading WFC,1,3,4,SIM,SIM,SIM,2
+3773571,2020-12-22,La Liga,2020/2021,Real Valladolid,Barcelona,0,3,3,NÃO,SIM,SIM,2
+3773552,2021-01-03,La Liga,2020/2021,Huesca,Barcelona,0,1,1,NÃO,NÃO,NÃO,2
+3764661,2021-01-06,La Liga,2020/2021,Athletic Club,Barcelona,2,3,5,SIM,SIM,SIM,2
+3773565,2021-01-09,La Liga,2020/2021,Granada,Barcelona,0,4,4,NÃO,SIM,SIM,2
+3775606,2021-01-10,FA Women's Super League,2020/2021,Reading WFC,Chelsea FCW,0,5,5,NÃO,SIM,SIM,2
+3775542,2021-01-17,FA Women's Super League,2020/2021,Everton LFC,Bristol City WFC,4,0,4,NÃO,SIM,SIM,1
+3775567,2021-01-17,FA Women's Super League,2020/2021,Chelsea FCW,Manchester United W,2,1,3,SIM,SIM,SIM,1
+3775589,2021-01-17,FA Women's Super League,2020/2021,Reading WFC,Arsenal WFC,1,1,2,SIM,SIM,NÃO,X
+3775608,2021-01-17,FA Women's Super League,2020/2021,West Ham United LFC,Tottenham Hotspur Women,0,1,1,NÃO,NÃO,NÃO,2
+3775626,2021-01-17,FA Women's Super League,2020/2021,Manchester City WFC,Aston Villa W,7,0,7,NÃO,SIM,SIM,1
+3775647,2021-01-17,FA Women's Super League,2020/2021,Birmingham City WFC,Brighton & Hove Albion WFC,0,0,0,NÃO,NÃO,NÃO,X
+3775571,2021-01-23,FA Women's Super League,2020/2021,Aston Villa W,Reading WFC,2,2,4,SIM,SIM,SIM,X
+3775594,2021-01-24,FA Women's Super League,2020/2021,Manchester United W,Birmingham City WFC,2,0,2,NÃO,SIM,NÃO,1
+3775629,2021-01-24,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,Manchester City WFC,1,7,8,SIM,SIM,SIM,2
+3775646,2021-01-27,FA Women's Super League,2020/2021,Aston Villa W,Chelsea FCW,0,4,4,NÃO,SIM,SIM,2
+3775595,2021-01-30,FA Women's Super League,2020/2021,Bristol City WFC,Brighton & Hove Albion WFC,3,0,3,NÃO,SIM,SIM,1
+3773403,2021-01-31,La Liga,2020/2021,Barcelona,Athletic Club,2,1,3,SIM,SIM,SIM,1
+3775587,2021-01-31,FA Women's Super League,2020/2021,Everton LFC,Manchester United W,0,2,2,NÃO,SIM,NÃO,2
+3775605,2021-01-31,FA Women's Super League,2020/2021,Chelsea FCW,Tottenham Hotspur Women,4,0,4,NÃO,SIM,SIM,1
+3775651,2021-01-31,FA Women's Super League,2020/2021,Manchester City WFC,West Ham United LFC,4,0,4,NÃO,SIM,SIM,1
+3775633,2021-02-06,FA Women's Super League,2020/2021,Aston Villa W,Tottenham Hotspur Women,1,0,1,NÃO,NÃO,NÃO,1
+3773631,2021-02-07,La Liga,2020/2021,Real Betis,Barcelona,2,3,5,SIM,SIM,SIM,2
+3775590,2021-02-07,FA Women's Super League,2020/2021,Everton LFC,Birmingham City WFC,1,1,2,SIM,SIM,NÃO,X
+3775600,2021-02-07,FA Women's Super League,2020/2021,Arsenal WFC,Manchester City WFC,1,2,3,SIM,SIM,SIM,2
+3775640,2021-02-07,FA Women's Super League,2020/2021,Manchester United W,Reading WFC,0,2,2,NÃO,SIM,NÃO,2
+3775652,2021-02-07,FA Women's Super League,2020/2021,Chelsea FCW,Brighton & Hove Albion WFC,1,2,3,SIM,SIM,SIM,2
+3775655,2021-02-07,FA Women's Super League,2020/2021,West Ham United LFC,Bristol City WFC,1,1,2,SIM,SIM,NÃO,X
+3775548,2021-02-10,FA Women's Super League,2020/2021,Chelsea FCW,Arsenal WFC,3,0,3,NÃO,SIM,SIM,1
+3775603,2021-02-10,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,West Ham United LFC,1,0,1,NÃO,NÃO,NÃO,1
+3775658,2021-02-12,FA Women's Super League,2020/2021,Manchester City WFC,Manchester United W,3,0,3,NÃO,SIM,SIM,1
+3773526,2021-02-13,La Liga,2020/2021,Barcelona,Deportivo Alavés,5,1,6,SIM,SIM,SIM,1
+3775578,2021-02-14,FA Women's Super League,2020/2021,Reading WFC,Everton LFC,1,1,2,SIM,SIM,NÃO,X
+3775614,2021-02-14,FA Women's Super League,2020/2021,Bristol City WFC,Chelsea FCW,0,5,5,NÃO,SIM,SIM,2
+3773415,2021-02-21,La Liga,2020/2021,Barcelona,Cádiz,1,1,2,SIM,SIM,NÃO,X
+3764440,2021-02-24,La Liga,2020/2021,Barcelona,Elche,3,0,3,NÃO,SIM,SIM,1
+3773625,2021-02-27,La Liga,2020/2021,Sevilla,Barcelona,0,2,2,NÃO,SIM,NÃO,2
+3775547,2021-02-28,FA Women's Super League,2020/2021,Birmingham City WFC,Manchester City WFC,0,4,4,NÃO,SIM,SIM,2
+3775552,2021-02-28,FA Women's Super League,2020/2021,Tottenham Hotspur Women,Everton LFC,2,3,5,SIM,SIM,SIM,2
+3775648,2021-02-28,FA Women's Super League,2020/2021,Aston Villa W,Arsenal WFC,0,4,4,NÃO,SIM,SIM,2
+3773665,2021-03-06,La Liga,2020/2021,Osasuna,Barcelona,0,2,2,NÃO,SIM,NÃO,2
+3775541,2021-03-07,FA Women's Super League,2020/2021,Manchester United W,Aston Villa W,3,0,3,NÃO,SIM,SIM,1
+3775591,2021-03-07,FA Women's Super League,2020/2021,West Ham United LFC,Chelsea FCW,0,2,2,NÃO,SIM,NÃO,2
+3775630,2021-03-07,FA Women's Super League,2020/2021,Birmingham City WFC,Arsenal WFC,0,4,4,NÃO,SIM,SIM,2
+3775638,2021-03-07,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,Tottenham Hotspur Women,2,0,2,NÃO,SIM,NÃO,1
+3775639,2021-03-07,FA Women's Super League,2020/2021,Manchester City WFC,Everton LFC,1,0,1,NÃO,NÃO,NÃO,1
+3775607,2021-03-08,FA Women's Super League,2020/2021,Bristol City WFC,Reading WFC,3,2,5,SIM,SIM,SIM,1
+3775653,2021-03-11,FA Women's Super League,2020/2021,Birmingham City WFC,Everton LFC,0,4,4,NÃO,SIM,SIM,2
+3775598,2021-03-14,FA Women's Super League,2020/2021,Reading WFC,Tottenham Hotspur Women,0,0,0,NÃO,NÃO,NÃO,X
+3773369,2021-03-15,La Liga,2020/2021,Barcelona,Huesca,4,1,5,SIM,SIM,SIM,1
+3775550,2021-03-17,FA Women's Super League,2020/2021,Everton LFC,Chelsea FCW,0,3,3,NÃO,SIM,SIM,2
+3775596,2021-03-17,FA Women's Super League,2020/2021,Bristol City WFC,Manchester City WFC,0,3,3,NÃO,SIM,SIM,2
+3775642,2021-03-17,FA Women's Super League,2020/2021,Aston Villa W,Brighton & Hove Albion WFC,0,2,2,NÃO,SIM,NÃO,2
+3775643,2021-03-17,FA Women's Super League,2020/2021,West Ham United LFC,Birmingham City WFC,2,2,4,SIM,SIM,SIM,X
+3775597,2021-03-19,FA Women's Super League,2020/2021,Arsenal WFC,Manchester United W,2,0,2,NÃO,SIM,NÃO,1
+3773597,2021-03-21,La Liga,2020/2021,Real Sociedad,Barcelona,1,6,7,SIM,SIM,SIM,2
+3775546,2021-03-21,FA Women's Super League,2020/2021,Tottenham Hotspur Women,Bristol City WFC,1,1,2,SIM,SIM,NÃO,X
+3775564,2021-03-27,FA Women's Super League,2020/2021,Manchester City WFC,Reading WFC,1,0,1,NÃO,NÃO,NÃO,1
+3775613,2021-03-27,FA Women's Super League,2020/2021,Tottenham Hotspur Women,Arsenal WFC,0,3,3,NÃO,SIM,SIM,2
+3775628,2021-03-27,FA Women's Super League,2020/2021,Manchester United W,West Ham United LFC,2,0,2,NÃO,SIM,NÃO,1
+3775570,2021-03-28,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,Everton LFC,0,5,5,NÃO,SIM,SIM,2
+3775581,2021-03-28,FA Women's Super League,2020/2021,Chelsea FCW,Aston Villa W,2,0,2,NÃO,SIM,NÃO,1
+3775654,2021-03-28,FA Women's Super League,2020/2021,Birmingham City WFC,Bristol City WFC,1,1,2,SIM,SIM,NÃO,X
+3775649,2021-04-03,FA Women's Super League,2020/2021,Reading WFC,West Ham United LFC,0,5,5,NÃO,SIM,SIM,2
+3775565,2021-04-04,FA Women's Super League,2020/2021,Chelsea FCW,Birmingham City WFC,6,0,6,NÃO,SIM,SIM,1
+3775569,2021-04-04,FA Women's Super League,2020/2021,Bristol City WFC,Arsenal WFC,0,4,4,NÃO,SIM,SIM,2
+3775604,2021-04-04,FA Women's Super League,2020/2021,Tottenham Hotspur Women,Manchester City WFC,0,3,3,NÃO,SIM,SIM,2
+3775617,2021-04-04,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,Manchester United W,1,0,1,NÃO,NÃO,NÃO,1
+3775634,2021-04-04,FA Women's Super League,2020/2021,Everton LFC,Aston Villa W,3,1,4,SIM,SIM,SIM,1
+3773474,2021-04-05,La Liga,2020/2021,Barcelona,Real Valladolid,1,0,1,NÃO,NÃO,NÃO,1
+3773497,2021-04-10,La Liga,2020/2021,Real Madrid,Barcelona,2,1,3,SIM,SIM,SIM,1
+3775599,2021-04-20,FA Women's Super League,2020/2021,West Ham United LFC,Aston Villa W,0,0,0,NÃO,NÃO,NÃO,X
+3775576,2021-04-21,FA Women's Super League,2020/2021,Manchester City WFC,Chelsea FCW,2,2,4,SIM,SIM,SIM,X
+3773661,2021-04-22,La Liga,2020/2021,Barcelona,Getafe,5,2,7,SIM,SIM,SIM,1
+3775540,2021-04-24,FA Women's Super League,2020/2021,Aston Villa W,Bristol City WFC,2,2,4,SIM,SIM,SIM,X
+3773689,2021-04-25,La Liga,2020/2021,Villarreal,Barcelona,1,2,3,SIM,SIM,SIM,2
+3775557,2021-04-25,FA Women's Super League,2020/2021,Arsenal WFC,Brighton & Hove Albion WFC,2,0,2,NÃO,SIM,NÃO,1
+3775612,2021-04-25,FA Women's Super League,2020/2021,Birmingham City WFC,Reading WFC,1,1,2,SIM,SIM,NÃO,X
+3775622,2021-04-25,FA Women's Super League,2020/2021,Manchester United W,Tottenham Hotspur Women,4,1,5,SIM,SIM,SIM,1
+3775635,2021-04-25,FA Women's Super League,2020/2021,West Ham United LFC,Everton LFC,0,0,0,NÃO,NÃO,NÃO,X
+3775568,2021-04-28,FA Women's Super League,2020/2021,Birmingham City WFC,Aston Villa W,1,1,2,SIM,SIM,NÃO,X
+3775609,2021-04-28,FA Women's Super League,2020/2021,Arsenal WFC,West Ham United LFC,2,0,2,NÃO,SIM,NÃO,1
+3773586,2021-04-29,La Liga,2020/2021,Barcelona,Granada,1,2,3,SIM,SIM,SIM,2
+3773695,2021-05-02,La Liga,2020/2021,Valencia,Barcelona,2,3,5,SIM,SIM,SIM,2
+3775544,2021-05-02,FA Women's Super League,2020/2021,Aston Villa W,West Ham United LFC,0,0,0,NÃO,NÃO,NÃO,X
+3775574,2021-05-02,FA Women's Super League,2020/2021,Manchester City WFC,Birmingham City WFC,4,0,4,NÃO,SIM,SIM,1
+3775577,2021-05-02,FA Women's Super League,2020/2021,Everton LFC,Arsenal WFC,1,2,3,SIM,SIM,SIM,2
+3775579,2021-05-02,FA Women's Super League,2020/2021,Reading WFC,Brighton & Hove Albion WFC,3,2,5,SIM,SIM,SIM,1
+3775601,2021-05-02,FA Women's Super League,2020/2021,Bristol City WFC,Manchester United W,0,1,1,NÃO,NÃO,NÃO,2
+3775555,2021-05-05,FA Women's Super League,2020/2021,Tottenham Hotspur Women,Chelsea FCW,0,2,2,NÃO,SIM,NÃO,2
+3773372,2021-05-08,La Liga,2020/2021,Barcelona,Atlético Madrid,0,0,0,NÃO,NÃO,NÃO,X
+3775549,2021-05-09,FA Women's Super League,2020/2021,Birmingham City WFC,Tottenham Hotspur Women,0,1,1,NÃO,NÃO,NÃO,2
+3775560,2021-05-09,FA Women's Super League,2020/2021,Arsenal WFC,Aston Villa W,0,0,0,NÃO,NÃO,NÃO,X
+3775563,2021-05-09,FA Women's Super League,2020/2021,Manchester United W,Everton LFC,2,0,2,NÃO,SIM,NÃO,1
+3775573,2021-05-09,FA Women's Super League,2020/2021,West Ham United LFC,Manchester City WFC,0,1,1,NÃO,NÃO,NÃO,2
+3775585,2021-05-09,FA Women's Super League,2020/2021,Brighton & Hove Albion WFC,Bristol City WFC,3,1,4,SIM,SIM,SIM,1
+3775593,2021-05-09,FA Women's Super League,2020/2021,Chelsea FCW,Reading WFC,5,0,5,NÃO,SIM,SIM,1
+3773387,2021-05-11,La Liga,2020/2021,Levante UD,Barcelona,3,3,6,SIM,SIM,SIM,X
+3773457,2021-05-16,La Liga,2020/2021,Barcelona,Celta Vigo,1,2,3,SIM,SIM,SIM,2
+3788741,2021-06-11,UEFA Euro,2020,Turkey,Italy,0,3,3,NÃO,SIM,SIM,2
+3788742,2021-06-12,UEFA Euro,2020,Denmark,Finland,0,1,1,NÃO,NÃO,NÃO,2
+3788743,2021-06-12,UEFA Euro,2020,Belgium,Russia,3,0,3,NÃO,SIM,SIM,1
+3788744,2021-06-12,UEFA Euro,2020,Wales,Switzerland,1,1,2,SIM,SIM,NÃO,X
+3788745,2021-06-13,UEFA Euro,2020,England,Croatia,1,0,1,NÃO,NÃO,NÃO,1
+3788746,2021-06-13,UEFA Euro,2020,Netherlands,Ukraine,3,2,5,SIM,SIM,SIM,1
+3788747,2021-06-13,UEFA Euro,2020,Austria,North Macedonia,3,1,4,SIM,SIM,SIM,1
+3788748,2021-06-14,UEFA Euro,2020,Scotland,Czech Republic,0,2,2,NÃO,SIM,NÃO,2
+3788749,2021-06-14,UEFA Euro,2020,Poland,Slovakia,1,2,3,SIM,SIM,SIM,2
+3788750,2021-06-14,UEFA Euro,2020,Spain,Sweden,0,0,0,NÃO,NÃO,NÃO,X
+3788751,2021-06-15,UEFA Euro,2020,France,Germany,1,0,1,NÃO,NÃO,NÃO,1
+3788752,2021-06-15,UEFA Euro,2020,Hungary,Portugal,0,3,3,NÃO,SIM,SIM,2
+3788753,2021-06-16,UEFA Euro,2020,Finland,Russia,0,1,1,NÃO,NÃO,NÃO,2
+3788754,2021-06-16,UEFA Euro,2020,Italy,Switzerland,3,0,3,NÃO,SIM,SIM,1
+3788755,2021-06-16,UEFA Euro,2020,Turkey,Wales,0,2,2,NÃO,SIM,NÃO,2
+3788756,2021-06-17,UEFA Euro,2020,Netherlands,Austria,2,0,2,NÃO,SIM,NÃO,1
+3788757,2021-06-17,UEFA Euro,2020,Denmark,Belgium,1,2,3,SIM,SIM,SIM,2
+3788758,2021-06-17,UEFA Euro,2020,Ukraine,North Macedonia,2,1,3,SIM,SIM,SIM,1
+3788759,2021-06-18,UEFA Euro,2020,England,Scotland,0,0,0,NÃO,NÃO,NÃO,X
+3788760,2021-06-18,UEFA Euro,2020,Croatia,Czech Republic,1,1,2,SIM,SIM,NÃO,X
+3788761,2021-06-18,UEFA Euro,2020,Sweden,Slovakia,1,0,1,NÃO,NÃO,NÃO,1
+3788762,2021-06-19,UEFA Euro,2020,Spain,Poland,1,1,2,SIM,SIM,NÃO,X
+3788763,2021-06-19,UEFA Euro,2020,Hungary,France,1,1,2,SIM,SIM,NÃO,X
+3788764,2021-06-19,UEFA Euro,2020,Portugal,Germany,2,4,6,SIM,SIM,SIM,2
+3788765,2021-06-20,UEFA Euro,2020,Switzerland,Turkey,3,1,4,SIM,SIM,SIM,1
+3788766,2021-06-20,UEFA Euro,2020,Italy,Wales,1,0,1,NÃO,NÃO,NÃO,1
+3788767,2021-06-21,UEFA Euro,2020,Ukraine,Austria,0,1,1,NÃO,NÃO,NÃO,2
+3788768,2021-06-21,UEFA Euro,2020,Finland,Belgium,0,2,2,NÃO,SIM,NÃO,2
+3788769,2021-06-21,UEFA Euro,2020,Russia,Denmark,1,4,5,SIM,SIM,SIM,2
+3788770,2021-06-21,UEFA Euro,2020,North Macedonia,Netherlands,0,3,3,NÃO,SIM,SIM,2
+3788771,2021-06-22,UEFA Euro,2020,Croatia,Scotland,3,1,4,SIM,SIM,SIM,1
+3788772,2021-06-22,UEFA Euro,2020,Czech Republic,England,0,1,1,NÃO,NÃO,NÃO,2
+3788773,2021-06-23,UEFA Euro,2020,Portugal,France,2,2,4,SIM,SIM,SIM,X
+3788774,2021-06-23,UEFA Euro,2020,Germany,Hungary,2,2,4,SIM,SIM,SIM,X
+3788775,2021-06-23,UEFA Euro,2020,Slovakia,Spain,0,5,5,NÃO,SIM,SIM,2
+3788776,2021-06-23,UEFA Euro,2020,Sweden,Poland,3,2,5,SIM,SIM,SIM,1
+3794685,2021-06-26,UEFA Euro,2020,Italy,Austria,2,1,3,SIM,SIM,SIM,1
+3794689,2021-06-26,UEFA Euro,2020,Wales,Denmark,0,4,4,NÃO,SIM,SIM,2
+3794687,2021-06-27,UEFA Euro,2020,Belgium,Portugal,1,0,1,NÃO,NÃO,NÃO,1
+3794690,2021-06-27,UEFA Euro,2020,Netherlands,Czech Republic,0,2,2,NÃO,SIM,NÃO,2
+3794686,2021-06-28,UEFA Euro,2020,Croatia,Spain,3,5,8,SIM,SIM,SIM,2
+3794691,2021-06-28,UEFA Euro,2020,France,Switzerland,3,3,6,SIM,SIM,SIM,X
+3794688,2021-06-29,UEFA Euro,2020,England,Germany,2,0,2,NÃO,SIM,NÃO,1
+3794692,2021-06-29,UEFA Euro,2020,Sweden,Ukraine,1,2,3,SIM,SIM,SIM,2
+3795107,2021-07-02,UEFA Euro,2020,Belgium,Italy,1,2,3,SIM,SIM,SIM,2
+3795108,2021-07-02,UEFA Euro,2020,Switzerland,Spain,1,1,2,SIM,SIM,NÃO,X
+3795109,2021-07-03,UEFA Euro,2020,Czech Republic,Denmark,1,2,3,SIM,SIM,SIM,2
+3795187,2021-07-03,UEFA Euro,2020,Ukraine,England,0,4,4,NÃO,SIM,SIM,2
+3795220,2021-07-06,UEFA Euro,2020,Italy,Spain,1,1,2,SIM,SIM,NÃO,X
+3795221,2021-07-07,UEFA Euro,2020,England,Denmark,2,1,3,SIM,SIM,SIM,1
+3795506,2021-07-11,UEFA Euro,2020,Italy,England,1,1,2,SIM,SIM,NÃO,X
+3802696,2021-08-29,Ligue 1,2021/2022,Stade de Reims,Paris Saint-Germain,0,2,2,NÃO,SIM,NÃO,2
+3802752,2021-09-19,Ligue 1,2021/2022,Paris Saint-Germain,Lyon,2,1,3,SIM,SIM,SIM,1
+3802809,2021-10-03,Ligue 1,2021/2022,Rennes,Paris Saint-Germain,2,0,2,NÃO,SIM,NÃO,1
+3802902,2021-10-24,Ligue 1,2021/2022,Olympique de Marseille,Paris Saint-Germain,0,0,0,NÃO,NÃO,NÃO,X
+3802699,2021-10-29,Ligue 1,2021/2022,Paris Saint-Germain,Lille,2,1,3,SIM,SIM,SIM,1
+3813314,2021-11-19,Indian Super league,2021/2022,Mohun Bagan Super Giant,Kerala Blasters,4,2,6,SIM,SIM,SIM,1
+3802984,2021-11-20,Ligue 1,2021/2022,Paris Saint-Germain,Nantes,3,1,4,SIM,SIM,SIM,1
+3813297,2021-11-20,Indian Super league,2021/2022,Bengaluru,NorthEast United,4,2,6,SIM,SIM,SIM,1
+3813298,2021-11-21,Indian Super league,2021/2022,East Bengal,Jamshedpur,1,1,2,SIM,SIM,NÃO,X
+3813270,2021-11-22,Indian Super league,2021/2022,Mumbai City,Goa,3,0,3,NÃO,SIM,SIM,1
+3813309,2021-11-23,Indian Super league,2021/2022,SC Delhi,Chennaiyin,0,1,1,NÃO,NÃO,NÃO,2
+3813289,2021-11-24,Indian Super league,2021/2022,Odisha,Bengaluru,3,1,4,SIM,SIM,SIM,1
+3813296,2021-11-25,Indian Super league,2021/2022,NorthEast United,Kerala Blasters,0,0,0,NÃO,NÃO,NÃO,X
+3813315,2021-11-26,Indian Super league,2021/2022,Goa,Jamshedpur,1,3,4,SIM,SIM,SIM,2
+3813277,2021-11-27,Indian Super league,2021/2022,Mumbai City,SC Delhi,1,3,4,SIM,SIM,SIM,2
+3813291,2021-11-27,Indian Super league,2021/2022,East Bengal,Mohun Bagan Super Giant,0,3,3,NÃO,SIM,SIM,2
+3802837,2021-11-28,Ligue 1,2021/2022,Saint-Étienne,Paris Saint-Germain,1,3,4,SIM,SIM,SIM,2
+3813292,2021-11-28,Indian Super league,2021/2022,Bengaluru,Kerala Blasters,1,1,2,SIM,SIM,NÃO,X
+3813294,2021-11-29,Indian Super league,2021/2022,NorthEast United,Chennaiyin,1,2,3,SIM,SIM,SIM,2
+3813317,2021-11-30,Indian Super league,2021/2022,Odisha,East Bengal,6,4,10,SIM,SIM,SIM,1
+3802793,2021-12-01,Ligue 1,2021/2022,Paris Saint-Germain,OGC Nice,0,0,0,NÃO,NÃO,NÃO,X
+3813312,2021-12-01,Indian Super league,2021/2022,Mohun Bagan Super Giant,Mumbai City,1,5,6,SIM,SIM,SIM,2
+3813288,2021-12-02,Indian Super league,2021/2022,Jamshedpur,SC Delhi,1,1,2,SIM,SIM,NÃO,X
+3813280,2021-12-03,Indian Super league,2021/2022,Chennaiyin,East Bengal,0,0,0,NÃO,NÃO,NÃO,X
+3802685,2021-12-04,Ligue 1,2021/2022,Lens,Paris Saint-Germain,1,1,2,SIM,SIM,NÃO,X
+3813274,2021-12-04,Indian Super league,2021/2022,Bengaluru,Mumbai City,1,3,4,SIM,SIM,SIM,2
+3813316,2021-12-04,Indian Super league,2021/2022,NorthEast United,Goa,2,1,3,SIM,SIM,SIM,1
+3813300,2021-12-05,Indian Super league,2021/2022,Kerala Blasters,Odisha,2,1,3,SIM,SIM,SIM,1
+3813268,2021-12-06,Indian Super league,2021/2022,Jamshedpur,Mohun Bagan Super Giant,2,1,3,SIM,SIM,SIM,1
+3813267,2021-12-07,Indian Super league,2021/2022,East Bengal,Goa,3,4,7,SIM,SIM,SIM,2
+3813299,2021-12-08,Indian Super league,2021/2022,SC Delhi,Bengaluru,1,0,1,NÃO,NÃO,NÃO,1
+3813284,2021-12-09,Indian Super league,2021/2022,Mumbai City,Jamshedpur,4,2,6,SIM,SIM,SIM,1
+3813301,2021-12-10,Indian Super league,2021/2022,Odisha,NorthEast United,1,0,1,NÃO,NÃO,NÃO,1
+3813281,2021-12-11,Indian Super league,2021/2022,Mohun Bagan Super Giant,Chennaiyin,1,1,2,SIM,SIM,NÃO,X
+3813285,2021-12-11,Indian Super league,2021/2022,Goa,Bengaluru,2,1,3,SIM,SIM,SIM,1
+3802683,2021-12-12,Ligue 1,2021/2022,Paris Saint-Germain,AS Monaco,2,0,2,NÃO,SIM,NÃO,1
+3813310,2021-12-12,Indian Super league,2021/2022,East Bengal,Kerala Blasters,1,1,2,SIM,SIM,NÃO,X
+3813290,2021-12-13,Indian Super league,2021/2022,SC Delhi,NorthEast United,5,1,6,SIM,SIM,SIM,1
+3813269,2021-12-14,Indian Super league,2021/2022,Odisha,Jamshedpur,0,4,4,NÃO,SIM,SIM,2
+3813286,2021-12-15,Indian Super league,2021/2022,Mumbai City,Chennaiyin,1,0,1,NÃO,NÃO,NÃO,1
+3813287,2021-12-16,Indian Super league,2021/2022,Bengaluru,Mohun Bagan Super Giant,3,3,6,SIM,SIM,SIM,X
+3813276,2021-12-17,Indian Super league,2021/2022,NorthEast United,East Bengal,2,0,2,NÃO,SIM,NÃO,1
+3813272,2021-12-18,Indian Super league,2021/2022,Goa,SC Delhi,1,1,2,SIM,SIM,NÃO,X
+3813279,2021-12-18,Indian Super league,2021/2022,Chennaiyin,Odisha,2,1,3,SIM,SIM,SIM,1
+3813282,2021-12-19,Indian Super league,2021/2022,Mumbai City,Kerala Blasters,0,3,3,NÃO,SIM,SIM,2
+3813307,2021-12-20,Indian Super league,2021/2022,Jamshedpur,Bengaluru,0,0,0,NÃO,NÃO,NÃO,X
+3813306,2021-12-21,Indian Super league,2021/2022,NorthEast United,Mohun Bagan Super Giant,2,3,5,SIM,SIM,SIM,2
+3802690,2021-12-22,Ligue 1,2021/2022,Lorient,Paris Saint-Germain,1,1,2,SIM,SIM,NÃO,X
+3813278,2021-12-22,Indian Super league,2021/2022,Chennaiyin,Kerala Blasters,0,3,3,NÃO,SIM,SIM,2
+3813304,2021-12-23,Indian Super league,2021/2022,SC Delhi,East Bengal,1,1,2,SIM,SIM,NÃO,X
+3813308,2021-12-24,Indian Super league,2021/2022,Odisha,Goa,1,1,2,SIM,SIM,NÃO,X
+3813275,2021-12-26,Indian Super league,2021/2022,Kerala Blasters,Jamshedpur,1,1,2,SIM,SIM,NÃO,X
+3813318,2021-12-27,Indian Super league,2021/2022,NorthEast United,Mumbai City,3,3,6,SIM,SIM,SIM,X
+3813295,2021-12-28,Indian Super league,2021/2022,SC Delhi,Odisha,6,1,7,SIM,SIM,SIM,1
+3813303,2021-12-29,Indian Super league,2021/2022,Mohun Bagan Super Giant,Goa,2,1,3,SIM,SIM,SIM,1
+3813283,2021-12-30,Indian Super league,2021/2022,Chennaiyin,Bengaluru,2,4,6,SIM,SIM,SIM,2
+3813271,2022-01-02,Indian Super league,2021/2022,Kerala Blasters,Goa,2,2,4,SIM,SIM,SIM,X
+3813311,2022-01-02,Indian Super league,2021/2022,Jamshedpur,Chennaiyin,0,1,1,NÃO,NÃO,NÃO,2
+3813273,2022-01-03,Indian Super league,2021/2022,Odisha,Mumbai City,4,2,6,SIM,SIM,SIM,1
+3813293,2022-01-04,Indian Super league,2021/2022,Bengaluru,East Bengal,1,1,2,SIM,SIM,NÃO,X
+3813264,2022-01-05,Indian Super league,2021/2022,Mohun Bagan Super Giant,SC Delhi,2,2,4,SIM,SIM,SIM,X
+3813302,2022-01-06,Indian Super league,2021/2022,Jamshedpur,NorthEast United,3,2,5,SIM,SIM,SIM,1
+3813265,2022-01-07,Indian Super league,2021/2022,East Bengal,Mumbai City,0,0,0,NÃO,NÃO,NÃO,X
+3813266,2022-01-08,Indian Super league,2021/2022,Goa,Chennaiyin,1,0,1,NÃO,NÃO,NÃO,1
+3813305,2022-01-09,Indian Super league,2021/2022,Kerala Blasters,SC Delhi,1,0,1,NÃO,NÃO,NÃO,1
+3817849,2022-01-10,Indian Super league,2021/2022,Mumbai City,Bengaluru,0,3,3,NÃO,SIM,SIM,2
+3817850,2022-01-11,Indian Super league,2021/2022,Jamshedpur,East Bengal,1,0,1,NÃO,NÃO,NÃO,1
+3817851,2022-01-12,Indian Super league,2021/2022,Odisha,Kerala Blasters,0,2,2,NÃO,SIM,NÃO,2
+3817879,2022-01-13,Indian Super league,2021/2022,Chennaiyin,SC Delhi,1,1,2,SIM,SIM,NÃO,X
+3817890,2022-01-14,Indian Super league,2021/2022,Goa,NorthEast United,1,1,2,SIM,SIM,NÃO,X
+3817865,2022-01-18,Indian Super league,2021/2022,NorthEast United,Odisha,0,2,2,NÃO,SIM,NÃO,2
+3817853,2022-01-19,Indian Super league,2021/2022,Goa,East Bengal,1,2,3,SIM,SIM,SIM,2
+3817876,2022-01-22,Indian Super league,2021/2022,Chennaiyin,NorthEast United,2,1,3,SIM,SIM,SIM,1
+3802802,2022-01-23,Ligue 1,2021/2022,Paris Saint-Germain,Stade de Reims,4,0,4,NÃO,SIM,SIM,1
+3813313,2022-01-23,Indian Super league,2021/2022,Mohun Bagan Super Giant,Odisha,0,0,0,NÃO,NÃO,NÃO,X
+3817874,2022-01-23,Indian Super league,2021/2022,Bengaluru,Goa,1,1,2,SIM,SIM,NÃO,X
+3817878,2022-01-24,Indian Super league,2021/2022,East Bengal,SC Delhi,0,4,4,NÃO,SIM,SIM,2
+3817867,2022-01-25,Indian Super league,2021/2022,Mumbai City,NorthEast United,1,1,2,SIM,SIM,NÃO,X
+3817868,2022-01-26,Indian Super league,2021/2022,Bengaluru,Chennaiyin,3,0,3,NÃO,SIM,SIM,1
+3817860,2022-01-27,Indian Super league,2021/2022,Odisha,SC Delhi,2,3,5,SIM,SIM,SIM,2
+3817875,2022-01-28,Indian Super league,2021/2022,Jamshedpur,Goa,1,0,1,NÃO,NÃO,NÃO,1
+3817888,2022-01-29,Indian Super league,2021/2022,Mohun Bagan Super Giant,East Bengal,3,1,4,SIM,SIM,SIM,1
+3817861,2022-01-30,Indian Super league,2021/2022,Kerala Blasters,Bengaluru,0,1,1,NÃO,NÃO,NÃO,2
+3817871,2022-01-31,Indian Super league,2021/2022,NorthEast United,SC Delhi,0,5,5,NÃO,SIM,SIM,2
+3817894,2022-02-01,Indian Super league,2021/2022,Goa,Odisha,1,1,2,SIM,SIM,NÃO,X
+3817882,2022-02-02,Indian Super league,2021/2022,East Bengal,Chennaiyin,2,2,4,SIM,SIM,SIM,X
+3817864,2022-02-03,Indian Super league,2021/2022,Mumbai City,Mohun Bagan Super Giant,1,1,2,SIM,SIM,NÃO,X
+3817886,2022-02-04,Indian Super league,2021/2022,Kerala Blasters,NorthEast United,2,1,3,SIM,SIM,SIM,1
+3817883,2022-02-05,Indian Super league,2021/2022,Bengaluru,Jamshedpur,3,1,4,SIM,SIM,SIM,1
+3802907,2022-02-06,Ligue 1,2021/2022,Lille,Paris Saint-Germain,1,5,6,SIM,SIM,SIM,2
+3817852,2022-02-06,Indian Super league,2021/2022,Chennaiyin,Mumbai City,0,1,1,NÃO,NÃO,NÃO,2
+3817896,2022-02-07,Indian Super league,2021/2022,East Bengal,Odisha,1,2,3,SIM,SIM,SIM,2
+3817884,2022-02-08,Indian Super league,2021/2022,SC Delhi,Mohun Bagan Super Giant,1,2,3,SIM,SIM,SIM,2
+3817895,2022-02-09,Indian Super league,2021/2022,Chennaiyin,Goa,0,5,5,NÃO,SIM,SIM,2
+3817881,2022-02-10,Indian Super league,2021/2022,Jamshedpur,Kerala Blasters,3,0,3,NÃO,SIM,SIM,1
+3802795,2022-02-11,Ligue 1,2021/2022,Paris Saint-Germain,Rennes,1,0,1,NÃO,NÃO,NÃO,1
+3817869,2022-02-11,Indian Super league,2021/2022,Bengaluru,SC Delhi,1,2,3,SIM,SIM,SIM,2
+3817873,2022-02-12,Indian Super league,2021/2022,Mohun Bagan Super Giant,NorthEast United,3,1,4,SIM,SIM,SIM,1
+3817862,2022-02-13,Indian Super league,2021/2022,Mumbai City,Odisha,4,1,5,SIM,SIM,SIM,1
+3817902,2022-02-14,Indian Super league,2021/2022,Kerala Blasters,East Bengal,1,0,1,NÃO,NÃO,NÃO,1
+3817848,2022-02-15,Indian Super league,2021/2022,Goa,Mohun Bagan Super Giant,0,2,2,NÃO,SIM,NÃO,2
+3817880,2022-02-16,Indian Super league,2021/2022,Odisha,Chennaiyin,2,2,4,SIM,SIM,SIM,X
+3817901,2022-02-17,Indian Super league,2021/2022,Jamshedpur,Mumbai City,3,2,5,SIM,SIM,SIM,1
+3817877,2022-02-18,Indian Super league,2021/2022,NorthEast United,Bengaluru,2,1,3,SIM,SIM,SIM,1
+3802839,2022-02-19,Ligue 1,2021/2022,Nantes,Paris Saint-Germain,3,1,4,SIM,SIM,SIM,1
+3817855,2022-02-19,Indian Super league,2021/2022,Kerala Blasters,Mohun Bagan Super Giant,2,2,4,SIM,SIM,SIM,X
+3817863,2022-02-19,Indian Super league,2021/2022,SC Delhi,Goa,3,2,5,SIM,SIM,SIM,1
+3817900,2022-02-20,Indian Super league,2021/2022,Chennaiyin,Jamshedpur,1,4,5,SIM,SIM,SIM,2
+3817872,2022-02-21,Indian Super league,2021/2022,Bengaluru,Odisha,2,1,3,SIM,SIM,SIM,1
+3817885,2022-02-22,Indian Super league,2021/2022,Mumbai City,East Bengal,1,0,1,NÃO,NÃO,NÃO,1
+3817897,2022-02-23,Indian Super league,2021/2022,SC Delhi,Kerala Blasters,2,1,3,SIM,SIM,SIM,1
+3817892,2022-02-24,Indian Super league,2021/2022,Odisha,Mohun Bagan Super Giant,1,1,2,SIM,SIM,NÃO,X
+3817859,2022-02-25,Indian Super league,2021/2022,NorthEast United,Jamshedpur,2,3,5,SIM,SIM,SIM,2
+3802709,2022-02-26,Ligue 1,2021/2022,Paris Saint-Germain,Saint-Étienne,3,1,4,SIM,SIM,SIM,1
+3817858,2022-02-26,Indian Super league,2021/2022,Kerala Blasters,Chennaiyin,3,0,3,NÃO,SIM,SIM,1
+3817898,2022-02-26,Indian Super league,2021/2022,Goa,Mumbai City,0,2,2,NÃO,SIM,NÃO,2
+3817854,2022-02-27,Indian Super league,2021/2022,Mohun Bagan Super Giant,Bengaluru,2,0,2,NÃO,SIM,NÃO,1
+3817893,2022-02-28,Indian Super league,2021/2022,East Bengal,NorthEast United,1,1,2,SIM,SIM,NÃO,X
+3817857,2022-03-01,Indian Super league,2021/2022,SC Delhi,Jamshedpur,0,3,3,NÃO,SIM,SIM,2
+3817866,2022-03-02,Indian Super league,2021/2022,Kerala Blasters,Mumbai City,3,1,4,SIM,SIM,SIM,1
+3817889,2022-03-03,Indian Super league,2021/2022,Chennaiyin,Mohun Bagan Super Giant,0,1,1,NÃO,NÃO,NÃO,2
+3817899,2022-03-04,Indian Super league,2021/2022,Jamshedpur,Odisha,5,1,6,SIM,SIM,SIM,1
+3802805,2022-03-05,Ligue 1,2021/2022,OGC Nice,Paris Saint-Germain,1,0,1,NÃO,NÃO,NÃO,1
+3817887,2022-03-05,Indian Super league,2021/2022,SC Delhi,Mumbai City,2,1,3,SIM,SIM,SIM,1
+3817891,2022-03-05,Indian Super league,2021/2022,East Bengal,Bengaluru,0,1,1,NÃO,NÃO,NÃO,2
+3817870,2022-03-06,Indian Super league,2021/2022,Goa,Kerala Blasters,4,4,8,SIM,SIM,SIM,X
+3817856,2022-03-07,Indian Super league,2021/2022,Mohun Bagan Super Giant,Jamshedpur,0,1,1,NÃO,NÃO,NÃO,2
+3827337,2022-03-11,Indian Super league,2021/2022,Jamshedpur,Kerala Blasters,0,1,1,NÃO,NÃO,NÃO,2
+3827338,2022-03-12,Indian Super league,2021/2022,SC Delhi,Mohun Bagan Super Giant,3,1,4,SIM,SIM,SIM,1
+3802904,2022-03-13,Ligue 1,2021/2022,Paris Saint-Germain,Bordeaux,3,0,3,NÃO,SIM,SIM,1
+3827335,2022-03-15,Indian Super league,2021/2022,Kerala Blasters,Jamshedpur,1,1,2,SIM,SIM,NÃO,X
+3827336,2022-03-16,Indian Super league,2021/2022,Mohun Bagan Super Giant,SC Delhi,1,0,1,NÃO,NÃO,NÃO,1
+3827767,2022-03-20,Indian Super league,2021/2022,SC Delhi,Kerala Blasters,1,1,2,SIM,SIM,NÃO,X
+3802818,2022-04-03,Ligue 1,2021/2022,Paris Saint-Germain,Lorient,5,1,6,SIM,SIM,SIM,1
+3803000,2022-04-09,Ligue 1,2021/2022,Clermont Foot,Paris Saint-Germain,1,6,7,SIM,SIM,SIM,2
+3802983,2022-04-17,Ligue 1,2021/2022,Paris Saint-Germain,Olympique de Marseille,2,1,3,SIM,SIM,SIM,1
+3802676,2022-04-23,Ligue 1,2021/2022,Paris Saint-Germain,Lens,1,1,2,SIM,SIM,NÃO,X
+3802643,2022-04-29,Ligue 1,2021/2022,Strasbourg,Paris Saint-Germain,3,3,6,SIM,SIM,SIM,X
+3802930,2022-05-08,Ligue 1,2021/2022,Paris Saint-Germain,Troyes,2,2,4,SIM,SIM,SIM,X
+3802665,2022-05-14,Ligue 1,2021/2022,Montpellier,Paris Saint-Germain,0,4,4,NÃO,SIM,SIM,2
+3802948,2022-05-21,Ligue 1,2021/2022,Paris Saint-Germain,Metz,5,0,5,NÃO,SIM,SIM,1
+3835319,2022-07-06,UEFA Women's Euro,2022,England Women's,Austria Women's,1,0,1,NÃO,NÃO,NÃO,1
+3835320,2022-07-07,UEFA Women's Euro,2022,Norway Women's,Northern Ireland W,4,1,5,SIM,SIM,SIM,1
+3835321,2022-07-08,UEFA Women's Euro,2022,Spain Women's,WNT Finland,4,1,5,SIM,SIM,SIM,1
+3835322,2022-07-08,UEFA Women's Euro,2022,Germany Women's,Denmark Women's,4,0,4,NÃO,SIM,SIM,1
+3835323,2022-07-09,UEFA Women's Euro,2022,Portugal Women's,Switzerland Women's,2,2,4,SIM,SIM,SIM,X
+3835324,2022-07-09,UEFA Women's Euro,2022,Netherlands Women's,Sweden Women's,1,1,2,SIM,SIM,NÃO,X
+3835325,2022-07-10,UEFA Women's Euro,2022,France Women's,Italy Women's,5,1,6,SIM,SIM,SIM,1
+3835326,2022-07-10,UEFA Women's Euro,2022,Belgium Women's,Iceland Women's,1,1,2,SIM,SIM,NÃO,X
+3835327,2022-07-11,UEFA Women's Euro,2022,England Women's,Norway Women's,8,0,8,NÃO,SIM,SIM,1
+3835328,2022-07-11,UEFA Women's Euro,2022,Austria Women's,Northern Ireland W,2,0,2,NÃO,SIM,NÃO,1
+3835329,2022-07-12,UEFA Women's Euro,2022,Denmark Women's,WNT Finland,1,0,1,NÃO,NÃO,NÃO,1
+3835330,2022-07-12,UEFA Women's Euro,2022,Germany Women's,Spain Women's,2,0,2,NÃO,SIM,NÃO,1
+3835331,2022-07-13,UEFA Women's Euro,2022,Sweden Women's,Switzerland Women's,2,1,3,SIM,SIM,SIM,1
+3835332,2022-07-13,UEFA Women's Euro,2022,Netherlands Women's,Portugal Women's,3,2,5,SIM,SIM,SIM,1
+3835333,2022-07-14,UEFA Women's Euro,2022,France Women's,Belgium Women's,2,1,3,SIM,SIM,SIM,1
+3835334,2022-07-14,UEFA Women's Euro,2022,Italy Women's,Iceland Women's,1,1,2,SIM,SIM,NÃO,X
+3835335,2022-07-15,UEFA Women's Euro,2022,Northern Ireland W,England Women's,0,5,5,NÃO,SIM,SIM,2
+3835336,2022-07-15,UEFA Women's Euro,2022,Austria Women's,Norway Women's,1,0,1,NÃO,NÃO,NÃO,1
+3835337,2022-07-16,UEFA Women's Euro,2022,Denmark Women's,Spain Women's,0,1,1,NÃO,NÃO,NÃO,2
+3835338,2022-07-16,UEFA Women's Euro,2022,WNT Finland,Germany Women's,0,3,3,NÃO,SIM,SIM,2
+3835339,2022-07-17,UEFA Women's Euro,2022,Switzerland Women's,Netherlands Women's,1,4,5,SIM,SIM,SIM,2
+3835340,2022-07-17,UEFA Women's Euro,2022,Sweden Women's,Portugal Women's,5,0,5,NÃO,SIM,SIM,1
+3835341,2022-07-18,UEFA Women's Euro,2022,Italy Women's,Belgium Women's,0,1,1,NÃO,NÃO,NÃO,2
+3835342,2022-07-18,UEFA Women's Euro,2022,Iceland Women's,France Women's,1,1,2,SIM,SIM,NÃO,X
+3844384,2022-07-20,UEFA Women's Euro,2022,England Women's,Spain Women's,2,1,3,SIM,SIM,SIM,1
+3844385,2022-07-21,UEFA Women's Euro,2022,Germany Women's,Austria Women's,2,0,2,NÃO,SIM,NÃO,1
+3844386,2022-07-22,UEFA Women's Euro,2022,Sweden Women's,Belgium Women's,1,0,1,NÃO,NÃO,NÃO,1
+3844387,2022-07-23,UEFA Women's Euro,2022,France Women's,Netherlands Women's,1,0,1,NÃO,NÃO,NÃO,1
+3845506,2022-07-26,UEFA Women's Euro,2022,England Women's,Sweden Women's,4,0,4,NÃO,SIM,SIM,1
+3845507,2022-07-27,UEFA Women's Euro,2022,Germany Women's,France Women's,2,1,3,SIM,SIM,SIM,1
+3847567,2022-07-31,UEFA Women's Euro,2022,England Women's,Germany Women's,2,1,3,SIM,SIM,SIM,1
+3837650,2022-08-06,Ligue 1,2022/2023,Clermont Foot,Paris Saint-Germain,0,5,5,NÃO,SIM,SIM,2
+3837659,2022-08-13,Ligue 1,2022/2023,Paris Saint-Germain,Montpellier,5,2,7,SIM,SIM,SIM,1
+3837662,2022-08-21,Ligue 1,2022/2023,Lille,Paris Saint-Germain,1,7,8,SIM,SIM,SIM,2
+3837680,2022-08-28,Ligue 1,2022/2023,Paris Saint-Germain,AS Monaco,1,1,2,SIM,SIM,NÃO,X
+3837683,2022-08-31,Ligue 1,2022/2023,Toulouse,Paris Saint-Germain,0,3,3,NÃO,SIM,SIM,2
+3837695,2022-09-03,Ligue 1,2022/2023,Nantes,Paris Saint-Germain,0,3,3,NÃO,SIM,SIM,2
+3837706,2022-09-10,Ligue 1,2022/2023,Paris Saint-Germain,Stade Brestois,1,0,1,NÃO,NÃO,NÃO,1
+3837717,2022-09-18,Ligue 1,2022/2023,Lyon,Paris Saint-Germain,0,1,1,NÃO,NÃO,NÃO,2
+3837727,2022-10-01,Ligue 1,2022/2023,Paris Saint-Germain,OGC Nice,2,1,3,SIM,SIM,SIM,1
+3837747,2022-10-16,Ligue 1,2022/2023,Paris Saint-Germain,Olympique de Marseille,1,0,1,NÃO,NÃO,NÃO,1
+3837752,2022-10-21,Ligue 1,2022/2023,AC Ajaccio,Paris Saint-Germain,0,3,3,NÃO,SIM,SIM,2
+3837771,2022-10-29,Ligue 1,2022/2023,Paris Saint-Germain,Troyes,4,3,7,SIM,SIM,SIM,1
+3837785,2022-11-13,Ligue 1,2022/2023,Paris Saint-Germain,Auxerre,5,0,5,NÃO,SIM,SIM,1
+3857286,2022-11-20,FIFA World Cup,2022,Qatar,Ecuador,0,2,2,NÃO,SIM,NÃO,2
+3857271,2022-11-21,FIFA World Cup,2022,England,Iran,6,2,8,SIM,SIM,SIM,1
+3857282,2022-11-21,FIFA World Cup,2022,United States,Wales,1,1,2,SIM,SIM,NÃO,X
+3857285,2022-11-21,FIFA World Cup,2022,Senegal,Netherlands,0,2,2,NÃO,SIM,NÃO,2
+3857254,2022-11-22,FIFA World Cup,2022,Denmark,Tunisia,0,0,0,NÃO,NÃO,NÃO,X
+3857265,2022-11-22,FIFA World Cup,2022,Mexico,Poland,0,0,0,NÃO,NÃO,NÃO,X
+3857279,2022-11-22,FIFA World Cup,2022,France,Australia,4,1,5,SIM,SIM,SIM,1
+3857300,2022-11-22,FIFA World Cup,2022,Argentina,Saudi Arabia,1,2,3,SIM,SIM,SIM,2
+3857268,2022-11-23,FIFA World Cup,2022,Belgium,Canada,1,0,1,NÃO,NÃO,NÃO,1
+3857277,2022-11-23,FIFA World Cup,2022,Morocco,Croatia,0,0,0,NÃO,NÃO,NÃO,X
+3857284,2022-11-23,FIFA World Cup,2022,Germany,Japan,1,2,3,SIM,SIM,SIM,2
+3857291,2022-11-23,FIFA World Cup,2022,Spain,Costa Rica,7,0,7,NÃO,SIM,SIM,1
+3857258,2022-11-24,FIFA World Cup,2022,Brazil,Serbia,2,0,2,NÃO,SIM,NÃO,1
+3857287,2022-11-24,FIFA World Cup,2022,Uruguay,South Korea,0,0,0,NÃO,NÃO,NÃO,X
+3857290,2022-11-24,FIFA World Cup,2022,Switzerland,Cameroon,1,0,1,NÃO,NÃO,NÃO,1
+3857298,2022-11-24,FIFA World Cup,2022,Portugal,Ghana,3,2,5,SIM,SIM,SIM,1
+3857272,2022-11-25,FIFA World Cup,2022,England,United States,0,0,0,NÃO,NÃO,NÃO,X
+3857273,2022-11-25,FIFA World Cup,2022,Wales,Iran,0,2,2,NÃO,SIM,NÃO,2
+3857274,2022-11-25,FIFA World Cup,2022,Netherlands,Ecuador,1,1,2,SIM,SIM,NÃO,X
+3857301,2022-11-25,FIFA World Cup,2022,Qatar,Senegal,1,3,4,SIM,SIM,SIM,2
+3857266,2022-11-26,FIFA World Cup,2022,France,Denmark,2,1,3,SIM,SIM,SIM,1
+3857288,2022-11-26,FIFA World Cup,2022,Tunisia,Australia,0,1,1,NÃO,NÃO,NÃO,2
+3857289,2022-11-26,FIFA World Cup,2022,Argentina,Mexico,2,0,2,NÃO,SIM,NÃO,1
+3857297,2022-11-26,FIFA World Cup,2022,Poland,Saudi Arabia,2,0,2,NÃO,SIM,NÃO,1
+3857263,2022-11-27,FIFA World Cup,2022,Spain,Germany,1,1,2,SIM,SIM,NÃO,X
+3857281,2022-11-27,FIFA World Cup,2022,Croatia,Canada,4,1,5,SIM,SIM,SIM,1
+3857283,2022-11-27,FIFA World Cup,2022,Belgium,Morocco,0,2,2,NÃO,SIM,NÃO,2
+3857295,2022-11-27,FIFA World Cup,2022,Japan,Costa Rica,0,1,1,NÃO,NÃO,NÃO,2
+3857259,2022-11-28,FIFA World Cup,2022,Cameroon,Serbia,3,3,6,SIM,SIM,SIM,X
+3857269,2022-11-28,FIFA World Cup,2022,Brazil,Switzerland,1,0,1,NÃO,NÃO,NÃO,1
+3857270,2022-11-28,FIFA World Cup,2022,Portugal,Uruguay,2,0,2,NÃO,SIM,NÃO,1
+3857299,2022-11-28,FIFA World Cup,2022,South Korea,Ghana,2,3,5,SIM,SIM,SIM,2
+3857261,2022-11-29,FIFA World Cup,2022,Wales,England,0,3,3,NÃO,SIM,SIM,2
+3857267,2022-11-29,FIFA World Cup,2022,Ecuador,Senegal,1,2,3,SIM,SIM,SIM,2
+3857278,2022-11-29,FIFA World Cup,2022,Iran,United States,0,1,1,NÃO,NÃO,NÃO,2
+3857294,2022-11-29,FIFA World Cup,2022,Netherlands,Qatar,2,0,2,NÃO,SIM,NÃO,1
+3857257,2022-11-30,FIFA World Cup,2022,Australia,Denmark,1,0,1,NÃO,NÃO,NÃO,1
+3857260,2022-11-30,FIFA World Cup,2022,Saudi Arabia,Mexico,1,2,3,SIM,SIM,SIM,2
+3857264,2022-11-30,FIFA World Cup,2022,Poland,Argentina,0,2,2,NÃO,SIM,NÃO,2
+3857275,2022-11-30,FIFA World Cup,2022,Tunisia,France,1,0,1,NÃO,NÃO,NÃO,1
+3857255,2022-12-01,FIFA World Cup,2022,Japan,Spain,2,1,3,SIM,SIM,SIM,1
+3857276,2022-12-01,FIFA World Cup,2022,Canada,Morocco,1,2,3,SIM,SIM,SIM,2
+3857292,2022-12-01,FIFA World Cup,2022,Costa Rica,Germany,2,4,6,SIM,SIM,SIM,2
+3857296,2022-12-01,FIFA World Cup,2022,Croatia,Belgium,0,0,0,NÃO,NÃO,NÃO,X
+3857256,2022-12-02,FIFA World Cup,2022,Serbia,Switzerland,2,3,5,SIM,SIM,SIM,2
+3857262,2022-12-02,FIFA World Cup,2022,South Korea,Portugal,2,1,3,SIM,SIM,SIM,1
+3857280,2022-12-02,FIFA World Cup,2022,Cameroon,Brazil,1,0,1,NÃO,NÃO,NÃO,1
+3857293,2022-12-02,FIFA World Cup,2022,Ghana,Uruguay,0,2,2,NÃO,SIM,NÃO,2
+3869117,2022-12-03,FIFA World Cup,2022,Netherlands,United States,3,1,4,SIM,SIM,SIM,1
+3869151,2022-12-03,FIFA World Cup,2022,Argentina,Australia,2,1,3,SIM,SIM,SIM,1
+3869118,2022-12-04,FIFA World Cup,2022,England,Senegal,3,0,3,NÃO,SIM,SIM,1
+3869152,2022-12-04,FIFA World Cup,2022,France,Poland,3,1,4,SIM,SIM,SIM,1
+3869219,2022-12-05,FIFA World Cup,2022,Japan,Croatia,1,1,2,SIM,SIM,NÃO,X
+3869253,2022-12-05,FIFA World Cup,2022,Brazil,South Korea,4,1,5,SIM,SIM,SIM,1
+3869220,2022-12-06,FIFA World Cup,2022,Morocco,Spain,0,0,0,NÃO,NÃO,NÃO,X
+3869254,2022-12-06,FIFA World Cup,2022,Portugal,Switzerland,6,1,7,SIM,SIM,SIM,1
+3869321,2022-12-09,FIFA World Cup,2022,Netherlands,Argentina,2,2,4,SIM,SIM,SIM,X
+3869420,2022-12-09,FIFA World Cup,2022,Croatia,Brazil,1,1,2,SIM,SIM,NÃO,X
+3869354,2022-12-10,FIFA World Cup,2022,England,France,1,2,3,SIM,SIM,SIM,2
+3869486,2022-12-10,FIFA World Cup,2022,Morocco,Portugal,1,0,1,NÃO,NÃO,NÃO,1
+3869519,2022-12-13,FIFA World Cup,2022,Argentina,Croatia,3,0,3,NÃO,SIM,SIM,1
+3869552,2022-12-14,FIFA World Cup,2022,France,Morocco,2,0,2,NÃO,SIM,NÃO,1
+3869684,2022-12-17,FIFA World Cup,2022,Croatia,Morocco,2,1,3,SIM,SIM,SIM,1
+3869685,2022-12-18,FIFA World Cup,2022,Argentina,France,3,3,6,SIM,SIM,SIM,X
+3837818,2023-01-11,Ligue 1,2022/2023,Paris Saint-Germain,Angers,2,0,2,NÃO,SIM,NÃO,1
+3837827,2023-01-15,Ligue 1,2022/2023,Rennes,Paris Saint-Germain,1,0,1,NÃO,NÃO,NÃO,1
+3837839,2023-01-29,Ligue 1,2022/2023,Paris Saint-Germain,Stade de Reims,1,1,2,SIM,SIM,NÃO,X
+3837844,2023-02-01,Ligue 1,2022/2023,Montpellier,Paris Saint-Germain,1,3,4,SIM,SIM,SIM,2
+3837859,2023-02-04,Ligue 1,2022/2023,Paris Saint-Germain,Toulouse,2,1,3,SIM,SIM,SIM,1
+3837876,2023-02-19,Ligue 1,2022/2023,Paris Saint-Germain,Lille,4,3,7,SIM,SIM,SIM,1
+3837885,2023-02-26,Ligue 1,2022/2023,Olympique de Marseille,Paris Saint-Germain,0,3,3,NÃO,SIM,SIM,2
+3837896,2023-03-04,Ligue 1,2022/2023,Paris Saint-Germain,Nantes,4,2,6,SIM,SIM,SIM,1
+3837902,2023-03-11,Ligue 1,2022/2023,Stade Brestois,Paris Saint-Germain,1,2,3,SIM,SIM,SIM,2
+3837918,2023-03-19,Ligue 1,2022/2023,Paris Saint-Germain,Rennes,0,2,2,NÃO,SIM,NÃO,2
+3881483,2023-03-25,NWSL,2023,North Carolina Courage,KC Current,1,0,1,NÃO,NÃO,NÃO,1
+3881484,2023-03-26,NWSL,2023,San Diego Wave,Chicago Red Stars,3,2,5,SIM,SIM,SIM,1
+3881485,2023-03-26,NWSL,2023,Washington Spirit,Seattle Reign,1,0,1,NÃO,NÃO,NÃO,1
+3881486,2023-03-26,NWSL,2023,Portland Thorns,Orlando Pride,4,0,4,NÃO,SIM,SIM,1
+3881487,2023-03-27,NWSL,2023,Houston Dash,Racing Louisville FC,0,0,0,NÃO,NÃO,NÃO,X
+3881488,2023-03-27,NWSL,2023,Angel City,NJ/NY Gotham FC,1,2,3,SIM,SIM,SIM,2
+3881489,2023-04-01,NWSL,2023,KC Current,Portland Thorns,1,4,5,SIM,SIM,SIM,2
+3881490,2023-04-01,NWSL,2023,Chicago Red Stars,Houston Dash,1,2,3,SIM,SIM,SIM,2
+3881491,2023-04-01,NWSL,2023,Racing Louisville FC,Washington Spirit,2,2,4,SIM,SIM,SIM,X
+3837928,2023-04-02,Ligue 1,2022/2023,Paris Saint-Germain,Lyon,0,1,1,NÃO,NÃO,NÃO,2
+3881492,2023-04-02,NWSL,2023,NJ/NY Gotham FC,Seattle Reign,0,2,2,NÃO,SIM,NÃO,2
+3881493,2023-04-02,NWSL,2023,San Diego Wave,North Carolina Courage,3,1,4,SIM,SIM,SIM,1
+3881494,2023-04-02,NWSL,2023,Orlando Pride,Angel City,1,2,3,SIM,SIM,SIM,2
+3837938,2023-04-08,Ligue 1,2022/2023,OGC Nice,Paris Saint-Germain,0,2,2,NÃO,SIM,NÃO,2
+3837947,2023-04-15,Ligue 1,2022/2023,Paris Saint-Germain,Lens,3,1,4,SIM,SIM,SIM,1
+3881495,2023-04-15,NWSL,2023,Portland Thorns,Houston Dash,1,1,2,SIM,SIM,NÃO,X
+3881496,2023-04-16,NWSL,2023,North Carolina Courage,Washington Spirit,1,2,3,SIM,SIM,SIM,2
+3881497,2023-04-16,NWSL,2023,Orlando Pride,NJ/NY Gotham FC,0,2,2,NÃO,SIM,NÃO,2
+3881498,2023-04-16,NWSL,2023,Chicago Red Stars,KC Current,4,2,6,SIM,SIM,SIM,1
+3881499,2023-04-16,NWSL,2023,Angel City,Racing Louisville FC,2,2,4,SIM,SIM,SIM,X
+3881500,2023-04-16,NWSL,2023,Seattle Reign,San Diego Wave,1,0,1,NÃO,NÃO,NÃO,1
+3837954,2023-04-21,Ligue 1,2022/2023,Angers,Paris Saint-Germain,1,2,3,SIM,SIM,SIM,2
+3881502,2023-04-22,NWSL,2023,Seattle Reign,Chicago Red Stars,5,2,7,SIM,SIM,SIM,1
+3881501,2023-04-23,NWSL,2023,KC Current,Orlando Pride,2,0,2,NÃO,SIM,NÃO,1
+3881503,2023-04-23,NWSL,2023,NJ/NY Gotham FC,North Carolina Courage,1,0,1,NÃO,NÃO,NÃO,1
+3881504,2023-04-23,NWSL,2023,Portland Thorns,Racing Louisville FC,2,0,2,NÃO,SIM,NÃO,1
+3881505,2023-04-23,NWSL,2023,Washington Spirit,Houston Dash,0,0,0,NÃO,NÃO,NÃO,X
+3881506,2023-04-24,NWSL,2023,Angel City,San Diego Wave,0,2,2,NÃO,SIM,NÃO,2
+3881507,2023-04-29,NWSL,2023,Houston Dash,North Carolina Courage,0,1,1,NÃO,NÃO,NÃO,2
+3837963,2023-04-30,Ligue 1,2022/2023,Paris Saint-Germain,Lorient,1,3,4,SIM,SIM,SIM,2
+3881508,2023-04-30,NWSL,2023,Racing Louisville FC,Seattle Reign,2,2,4,SIM,SIM,SIM,X
+3881509,2023-04-30,NWSL,2023,Portland Thorns,Angel City,3,3,6,SIM,SIM,SIM,X
+3881510,2023-04-30,NWSL,2023,San Diego Wave,Orlando Pride,1,3,4,SIM,SIM,SIM,2
+3881511,2023-04-30,NWSL,2023,Chicago Red Stars,Washington Spirit,1,1,2,SIM,SIM,NÃO,X
+3881512,2023-04-30,NWSL,2023,KC Current,NJ/NY Gotham FC,2,0,2,NÃO,SIM,NÃO,1
+3881513,2023-05-06,NWSL,2023,Washington Spirit,San Diego Wave,3,1,4,SIM,SIM,SIM,1
+3881514,2023-05-07,NWSL,2023,Seattle Reign,Houston Dash,2,0,2,NÃO,SIM,NÃO,1
+3881515,2023-05-07,NWSL,2023,Orlando Pride,Racing Louisville FC,1,0,1,NÃO,NÃO,NÃO,1
+3881516,2023-05-07,NWSL,2023,North Carolina Courage,Portland Thorns,3,3,6,SIM,SIM,SIM,X
+3881517,2023-05-08,NWSL,2023,Angel City,KC Current,3,2,5,SIM,SIM,SIM,1
+3881518,2023-05-08,NWSL,2023,Chicago Red Stars,NJ/NY Gotham FC,1,2,3,SIM,SIM,SIM,2
+3837987,2023-05-13,Ligue 1,2022/2023,Paris Saint-Germain,AC Ajaccio,5,0,5,NÃO,SIM,SIM,1
+3881519,2023-05-13,NWSL,2023,Houston Dash,Portland Thorns,2,1,3,SIM,SIM,SIM,1
+3881520,2023-05-13,NWSL,2023,Racing Louisville FC,Chicago Red Stars,3,0,3,NÃO,SIM,SIM,1
+3881521,2023-05-14,NWSL,2023,North Carolina Courage,Seattle Reign,1,0,1,NÃO,NÃO,NÃO,1
+3881522,2023-05-14,NWSL,2023,Angel City,Washington Spirit,0,1,1,NÃO,NÃO,NÃO,2
+3881524,2023-05-14,NWSL,2023,KC Current,San Diego Wave,0,2,2,NÃO,SIM,NÃO,2
+3881523,2023-05-15,NWSL,2023,NJ/NY Gotham FC,Orlando Pride,0,0,0,NÃO,NÃO,NÃO,X
+3837998,2023-05-21,Ligue 1,2022/2023,Auxerre,Paris Saint-Germain,1,2,3,SIM,SIM,SIM,2
+3881526,2023-05-21,NWSL,2023,North Carolina Courage,Angel City,0,0,0,NÃO,NÃO,NÃO,X
+3881527,2023-05-21,NWSL,2023,Orlando Pride,Washington Spirit,2,1,3,SIM,SIM,SIM,1
+3881528,2023-05-21,NWSL,2023,KC Current,Racing Louisville FC,0,2,2,NÃO,SIM,NÃO,2
+3881529,2023-05-21,NWSL,2023,Houston Dash,San Diego Wave,0,3,3,NÃO,SIM,SIM,2
+3881525,2023-05-22,NWSL,2023,Portland Thorns,Chicago Red Stars,4,0,4,NÃO,SIM,SIM,1
+3881530,2023-05-22,NWSL,2023,Seattle Reign,NJ/NY Gotham FC,1,4,5,SIM,SIM,SIM,2
+3838004,2023-05-27,Ligue 1,2022/2023,Strasbourg,Paris Saint-Germain,1,1,2,SIM,SIM,NÃO,X
+3881531,2023-05-27,NWSL,2023,KC Current,Houston Dash,0,2,2,NÃO,SIM,NÃO,2
+3881532,2023-05-27,NWSL,2023,San Diego Wave,Portland Thorns,1,1,2,SIM,SIM,NÃO,X
+3881533,2023-05-27,NWSL,2023,Seattle Reign,Angel City,4,1,5,SIM,SIM,SIM,1
+3881534,2023-05-28,NWSL,2023,Chicago Red Stars,Orlando Pride,1,0,1,NÃO,NÃO,NÃO,1
+3881535,2023-05-28,NWSL,2023,Racing Louisville FC,North Carolina Courage,1,2,3,SIM,SIM,SIM,2
+3881536,2023-05-29,NWSL,2023,Washington Spirit,NJ/NY Gotham FC,1,1,2,SIM,SIM,NÃO,X
+3838017,2023-06-03,Ligue 1,2022/2023,Paris Saint-Germain,Clermont Foot,2,3,5,SIM,SIM,SIM,2
+3881537,2023-06-04,NWSL,2023,Washington Spirit,Racing Louisville FC,1,1,2,SIM,SIM,NÃO,X
+3881538,2023-06-04,NWSL,2023,Seattle Reign,Portland Thorns,0,2,2,NÃO,SIM,NÃO,2
+3881540,2023-06-04,NWSL,2023,KC Current,North Carolina Courage,1,0,1,NÃO,NÃO,NÃO,1
+3881541,2023-06-04,NWSL,2023,Houston Dash,Orlando Pride,2,0,2,NÃO,SIM,NÃO,1
+3881539,2023-06-05,NWSL,2023,NJ/NY Gotham FC,San Diego Wave,0,1,1,NÃO,NÃO,NÃO,2
+3881542,2023-06-06,NWSL,2023,Angel City,Chicago Red Stars,1,2,3,SIM,SIM,SIM,2
+3881544,2023-06-10,NWSL,2023,Racing Louisville FC,San Diego Wave,0,0,0,NÃO,NÃO,NÃO,X
+3881543,2023-06-11,NWSL,2023,Chicago Red Stars,North Carolina Courage,0,5,5,NÃO,SIM,SIM,2
+3881545,2023-06-11,NWSL,2023,Seattle Reign,KC Current,2,1,3,SIM,SIM,SIM,1
+3881546,2023-06-11,NWSL,2023,Washington Spirit,Angel City,2,1,3,SIM,SIM,SIM,1
+3881547,2023-06-12,NWSL,2023,Orlando Pride,Portland Thorns,3,1,4,SIM,SIM,SIM,1
+3881548,2023-06-12,NWSL,2023,Houston Dash,NJ/NY Gotham FC,1,1,2,SIM,SIM,NÃO,X
+3881549,2023-06-17,NWSL,2023,San Diego Wave,Angel City,1,2,3,SIM,SIM,SIM,2
+3881550,2023-06-18,NWSL,2023,Racing Louisville FC,NJ/NY Gotham FC,2,0,2,NÃO,SIM,NÃO,1
+3881551,2023-06-18,NWSL,2023,North Carolina Courage,Orlando Pride,3,0,3,NÃO,SIM,SIM,1
+3881552,2023-06-18,NWSL,2023,Houston Dash,Seattle Reign,0,0,0,NÃO,NÃO,NÃO,X
+3881553,2023-06-18,NWSL,2023,KC Current,Washington Spirit,2,3,5,SIM,SIM,SIM,2
+3881554,2023-06-19,NWSL,2023,Chicago Red Stars,Portland Thorns,2,3,5,SIM,SIM,SIM,2
+3881555,2023-06-24,NWSL,2023,Portland Thorns,Washington Spirit,4,2,6,SIM,SIM,SIM,1
+3881558,2023-06-24,NWSL,2023,Orlando Pride,KC Current,1,2,3,SIM,SIM,SIM,2
+3881556,2023-06-25,NWSL,2023,San Diego Wave,Seattle Reign,1,2,3,SIM,SIM,SIM,2
+3881557,2023-06-25,NWSL,2023,North Carolina Courage,Racing Louisville FC,1,0,1,NÃO,NÃO,NÃO,1
+3881559,2023-06-26,NWSL,2023,NJ/NY Gotham FC,Chicago Red Stars,2,1,3,SIM,SIM,SIM,1
+3881560,2023-06-26,NWSL,2023,Angel City,Houston Dash,0,0,0,NÃO,NÃO,NÃO,X
+3881561,2023-07-01,NWSL,2023,Seattle Reign,Racing Louisville FC,2,2,4,SIM,SIM,SIM,X
+3881563,2023-07-02,NWSL,2023,Portland Thorns,KC Current,0,1,1,NÃO,NÃO,NÃO,2
+3881564,2023-07-02,NWSL,2023,Chicago Red Stars,San Diego Wave,1,0,1,NÃO,NÃO,NÃO,1
+3881565,2023-07-02,NWSL,2023,North Carolina Courage,Houston Dash,1,0,1,NÃO,NÃO,NÃO,1
+3881566,2023-07-02,NWSL,2023,Washington Spirit,Orlando Pride,0,3,3,NÃO,SIM,SIM,2
+3881562,2023-07-03,NWSL,2023,NJ/NY Gotham FC,Angel City,0,0,0,NÃO,NÃO,NÃO,X
+3881567,2023-07-08,NWSL,2023,Houston Dash,Chicago Red Stars,0,1,1,NÃO,NÃO,NÃO,2
+3881568,2023-07-08,NWSL,2023,Racing Louisville FC,KC Current,2,1,3,SIM,SIM,SIM,1
+3881569,2023-07-08,NWSL,2023,Orlando Pride,Seattle Reign,1,0,1,NÃO,NÃO,NÃO,1
+3881571,2023-07-09,NWSL,2023,San Diego Wave,Washington Spirit,2,2,4,SIM,SIM,SIM,X
+3881570,2023-07-10,NWSL,2023,NJ/NY Gotham FC,Portland Thorns,2,1,3,SIM,SIM,SIM,1
+3881572,2023-07-10,NWSL,2023,Angel City,North Carolina Courage,2,1,3,SIM,SIM,SIM,1
+3893787,2023-07-20,Women's World Cup,2023,New Zealand Women's,Norway Women's,1,0,1,NÃO,NÃO,NÃO,1
+3893788,2023-07-20,Women's World Cup,2023,Australia Women's,Republic of Ireland Women's,1,0,1,NÃO,NÃO,NÃO,1
+3893789,2023-07-21,Women's World Cup,2023,Philippines Women's,Switzerland Women's,0,2,2,NÃO,SIM,NÃO,2
+3893790,2023-07-21,Women's World Cup,2023,Nigeria Women's,Canada Women's,0,0,0,NÃO,NÃO,NÃO,X
+3893791,2023-07-21,Women's World Cup,2023,Spain Women's,Costa Rica Women's,3,0,3,NÃO,SIM,SIM,1
+3893792,2023-07-22,Women's World Cup,2023,United States Women's,Vietnam Women's,3,0,3,NÃO,SIM,SIM,1
+3893793,2023-07-22,Women's World Cup,2023,Zambia W,Japan Women's,0,5,5,NÃO,SIM,SIM,2
+3893794,2023-07-22,Women's World Cup,2023,England Women's,Haiti Women's,1,0,1,NÃO,NÃO,NÃO,1
+3893795,2023-07-22,Women's World Cup,2023,Denmark Women's,China PR Women's,1,0,1,NÃO,NÃO,NÃO,1
+3893796,2023-07-23,Women's World Cup,2023,Sweden Women's,South Africa Women's,2,1,3,SIM,SIM,SIM,1
+3893797,2023-07-23,Women's World Cup,2023,Netherlands Women's,Portugal Women's,1,0,1,NÃO,NÃO,NÃO,1
+3893798,2023-07-23,Women's World Cup,2023,France Women's,Jamaica Women's,0,0,0,NÃO,NÃO,NÃO,X
+3893799,2023-07-24,Women's World Cup,2023,Germany Women's,Morocco Women's,6,0,6,NÃO,SIM,SIM,1
+3893800,2023-07-24,Women's World Cup,2023,Italy Women's,Argentina Women's,1,0,1,NÃO,NÃO,NÃO,1
+3893801,2023-07-24,Women's World Cup,2023,Brazil Women's,Panama Women's,4,0,4,NÃO,SIM,SIM,1
+3893802,2023-07-25,Women's World Cup,2023,Colombia Women's,Korea Republic Women's,2,0,2,NÃO,SIM,NÃO,1
+3893803,2023-07-25,Women's World Cup,2023,New Zealand Women's,Philippines Women's,0,1,1,NÃO,NÃO,NÃO,2
+3893804,2023-07-25,Women's World Cup,2023,Switzerland Women's,Norway Women's,0,0,0,NÃO,NÃO,NÃO,X
+3893805,2023-07-26,Women's World Cup,2023,Japan Women's,Costa Rica Women's,2,0,2,NÃO,SIM,NÃO,1
+3893806,2023-07-26,Women's World Cup,2023,Spain Women's,Zambia W,5,0,5,NÃO,SIM,SIM,1
+3893807,2023-07-26,Women's World Cup,2023,Canada Women's,Republic of Ireland Women's,2,1,3,SIM,SIM,SIM,1
+3893808,2023-07-27,Women's World Cup,2023,United States Women's,Netherlands Women's,1,1,2,SIM,SIM,NÃO,X
+3893809,2023-07-27,Women's World Cup,2023,Australia Women's,Nigeria Women's,2,3,5,SIM,SIM,SIM,2
+3893810,2023-07-27,Women's World Cup,2023,Portugal Women's,Vietnam Women's,2,0,2,NÃO,SIM,NÃO,1
+3893811,2023-07-28,Women's World Cup,2023,England Women's,Denmark Women's,1,0,1,NÃO,NÃO,NÃO,1
+3893812,2023-07-28,Women's World Cup,2023,Argentina Women's,South Africa Women's,2,2,4,SIM,SIM,SIM,X
+3893813,2023-07-28,Women's World Cup,2023,China PR Women's,Haiti Women's,1,0,1,NÃO,NÃO,NÃO,1
+3893814,2023-07-29,Women's World Cup,2023,Sweden Women's,Italy Women's,5,0,5,NÃO,SIM,SIM,1
+3893815,2023-07-29,Women's World Cup,2023,France Women's,Brazil Women's,2,1,3,SIM,SIM,SIM,1
+3893816,2023-07-29,Women's World Cup,2023,Panama Women's,Jamaica Women's,0,1,1,NÃO,NÃO,NÃO,2
+3893817,2023-07-30,Women's World Cup,2023,Switzerland Women's,New Zealand Women's,0,0,0,NÃO,NÃO,NÃO,X
+3893818,2023-07-30,Women's World Cup,2023,Germany Women's,Colombia Women's,1,2,3,SIM,SIM,SIM,2
+3893819,2023-07-30,Women's World Cup,2023,Korea Republic Women's,Morocco Women's,0,1,1,NÃO,NÃO,NÃO,2
+3893820,2023-07-30,Women's World Cup,2023,Norway Women's,Philippines Women's,6,0,6,NÃO,SIM,SIM,1
+3893821,2023-07-31,Women's World Cup,2023,Canada Women's,Australia Women's,0,4,4,NÃO,SIM,SIM,2
+3893822,2023-07-31,Women's World Cup,2023,Japan Women's,Spain Women's,4,0,4,NÃO,SIM,SIM,1
+3893823,2023-07-31,Women's World Cup,2023,Costa Rica Women's,Zambia W,1,3,4,SIM,SIM,SIM,2
+3893824,2023-07-31,Women's World Cup,2023,Republic of Ireland Women's,Nigeria Women's,0,0,0,NÃO,NÃO,NÃO,X
+3893825,2023-08-01,Women's World Cup,2023,Haiti Women's,Denmark Women's,0,2,2,NÃO,SIM,NÃO,2
+3893826,2023-08-01,Women's World Cup,2023,Portugal Women's,United States Women's,0,0,0,NÃO,NÃO,NÃO,X
+3893827,2023-08-01,Women's World Cup,2023,Vietnam Women's,Netherlands Women's,0,7,7,NÃO,SIM,SIM,2
+3893828,2023-08-01,Women's World Cup,2023,China PR Women's,England Women's,1,6,7,SIM,SIM,SIM,2
+3893829,2023-08-02,Women's World Cup,2023,Panama Women's,France Women's,3,6,9,SIM,SIM,SIM,2
+3893830,2023-08-02,Women's World Cup,2023,Argentina Women's,Sweden Women's,0,2,2,NÃO,SIM,NÃO,2
+3893831,2023-08-02,Women's World Cup,2023,South Africa Women's,Italy Women's,3,2,5,SIM,SIM,SIM,1
+3893832,2023-08-02,Women's World Cup,2023,Jamaica Women's,Brazil Women's,0,0,0,NÃO,NÃO,NÃO,X
+3893833,2023-08-03,Women's World Cup,2023,Korea Republic Women's,Germany Women's,1,1,2,SIM,SIM,NÃO,X
+3893834,2023-08-03,Women's World Cup,2023,Morocco Women's,Colombia Women's,1,0,1,NÃO,NÃO,NÃO,1
+3901733,2023-08-05,Women's World Cup,2023,Switzerland Women's,Spain Women's,1,5,6,SIM,SIM,SIM,2
+3901734,2023-08-05,Women's World Cup,2023,Japan Women's,Norway Women's,3,1,4,SIM,SIM,SIM,1
+3901796,2023-08-06,Women's World Cup,2023,Netherlands Women's,South Africa Women's,2,0,2,NÃO,SIM,NÃO,1
+3901797,2023-08-06,Women's World Cup,2023,Sweden Women's,United States Women's,0,0,0,NÃO,NÃO,NÃO,X
+3901735,2023-08-07,Women's World Cup,2023,England Women's,Nigeria Women's,0,0,0,NÃO,NÃO,NÃO,X
+3901736,2023-08-07,Women's World Cup,2023,Australia Women's,Denmark Women's,2,0,2,NÃO,SIM,NÃO,1
+3901832,2023-08-08,Women's World Cup,2023,Colombia Women's,Jamaica Women's,1,0,1,NÃO,NÃO,NÃO,1
+3901833,2023-08-08,Women's World Cup,2023,France Women's,Morocco Women's,4,0,4,NÃO,SIM,SIM,1
+3902239,2023-08-11,Women's World Cup,2023,Japan Women's,Sweden Women's,1,2,3,SIM,SIM,SIM,2
+3902240,2023-08-11,Women's World Cup,2023,Spain Women's,Netherlands Women's,2,1,3,SIM,SIM,SIM,1
+3902967,2023-08-12,Women's World Cup,2023,England Women's,Colombia Women's,2,1,3,SIM,SIM,SIM,1
+3902968,2023-08-12,Women's World Cup,2023,Australia Women's,France Women's,0,0,0,NÃO,NÃO,NÃO,X
+3904628,2023-08-15,Women's World Cup,2023,Spain Women's,Sweden Women's,2,1,3,SIM,SIM,SIM,1
+3904629,2023-08-16,Women's World Cup,2023,Australia Women's,England Women's,1,3,4,SIM,SIM,SIM,2
+3881573,2023-08-19,NWSL,2023,KC Current,Seattle Reign,1,0,1,NÃO,NÃO,NÃO,1
+3895052,2023-08-19,1. Bundesliga,2023/2024,Bayer Leverkusen,RB Leipzig,3,2,5,SIM,SIM,SIM,1
+3906389,2023-08-19,Women's World Cup,2023,Sweden Women's,Australia Women's,2,0,2,NÃO,SIM,NÃO,1
+3881574,2023-08-20,NWSL,2023,San Diego Wave,NJ/NY Gotham FC,2,1,3,SIM,SIM,SIM,1
+3881575,2023-08-20,NWSL,2023,Houston Dash,Washington Spirit,1,1,2,SIM,SIM,NÃO,X
+3881576,2023-08-20,NWSL,2023,Racing Louisville FC,Angel City,1,1,2,SIM,SIM,NÃO,X
+3906390,2023-08-20,Women's World Cup,2023,Spain Women's,England Women's,1,0,1,NÃO,NÃO,NÃO,1
+3881577,2023-08-21,NWSL,2023,Orlando Pride,Chicago Red Stars,5,0,5,NÃO,SIM,SIM,1
+3881578,2023-08-21,NWSL,2023,Portland Thorns,North Carolina Courage,2,1,3,SIM,SIM,SIM,1
+3881579,2023-08-26,NWSL,2023,Orlando Pride,San Diego Wave,1,2,3,SIM,SIM,SIM,2
+3895060,2023-08-26,1. Bundesliga,2023/2024,Borussia Mönchengladbach,Bayer Leverkusen,0,3,3,NÃO,SIM,SIM,2
+3877060,2023-08-27,Major League Soccer,2023,New York Red Bulls,Inter Miami,0,2,2,NÃO,SIM,NÃO,2
+3881582,2023-08-27,NWSL,2023,North Carolina Courage,Chicago Red Stars,1,1,2,SIM,SIM,NÃO,X
+3881583,2023-08-27,NWSL,2023,Houston Dash,KC Current,1,1,2,SIM,SIM,NÃO,X
+3881580,2023-08-28,NWSL,2023,Washington Spirit,Portland Thorns,1,1,2,SIM,SIM,NÃO,X
+3881581,2023-08-28,NWSL,2023,NJ/NY Gotham FC,Racing Louisville FC,0,0,0,NÃO,NÃO,NÃO,X
+3881584,2023-08-28,NWSL,2023,Angel City,Seattle Reign,2,1,3,SIM,SIM,SIM,1
+3877072,2023-08-31,Major League Soccer,2023,Inter Miami,Nashville SC,0,0,0,NÃO,NÃO,NÃO,X
+3881585,2023-09-02,NWSL,2023,KC Current,Angel City,0,1,1,NÃO,NÃO,NÃO,2
+3895067,2023-09-02,1. Bundesliga,2023/2024,Bayer Leverkusen,Darmstadt 98,5,1,6,SIM,SIM,SIM,1
+3881586,2023-09-03,NWSL,2023,Racing Louisville FC,Portland Thorns,2,1,3,SIM,SIM,SIM,1
+3881588,2023-09-03,NWSL,2023,North Carolina Courage,NJ/NY Gotham FC,3,3,6,SIM,SIM,SIM,X
+3877090,2023-09-04,Major League Soccer,2023,LAFC,Inter Miami,1,3,4,SIM,SIM,SIM,2
+3881587,2023-09-04,NWSL,2023,Washington Spirit,Chicago Red Stars,0,2,2,NÃO,SIM,NÃO,2
+3881589,2023-09-04,NWSL,2023,San Diego Wave,Houston Dash,1,0,1,NÃO,NÃO,NÃO,1
+3881590,2023-09-04,NWSL,2023,Seattle Reign,Orlando Pride,1,0,1,NÃO,NÃO,NÃO,1
+3895074,2023-09-15,1. Bundesliga,2023/2024,Bayern Munich,Bayer Leverkusen,2,2,4,SIM,SIM,SIM,X
+3910730,2023-09-15,Frauen Bundesliga,2023/2024,SC Freiburg,Bayern München W,2,2,4,SIM,SIM,SIM,X
+3910744,2023-09-15,Liga F,2023/2024,Valencia CF,Real Madrid CF W,0,2,2,NÃO,SIM,NÃO,2
+3881591,2023-09-16,NWSL,2023,Racing Louisville FC,Houston Dash,0,1,1,NÃO,NÃO,NÃO,2
+3910621,2023-09-16,Serie A Women,2023/2024,Fiorentina W,Sassuolo W,2,1,3,SIM,SIM,SIM,1
+3910623,2023-09-16,Serie A Women,2023/2024,Pomigliano,Juventus W,2,3,5,SIM,SIM,SIM,2
+3910731,2023-09-16,Frauen Bundesliga,2023/2024,Hoffenheim W,Duisburg WFC,9,0,9,NÃO,SIM,SIM,1
+3910732,2023-09-16,Frauen Bundesliga,2023/2024,Nürnberg W,SV Werder Bremen,1,5,6,SIM,SIM,SIM,2
+3910745,2023-09-16,Liga F,2023/2024,Real Betis Balompié,Villarreal,1,0,1,NÃO,NÃO,NÃO,1
+3910746,2023-09-16,Liga F,2023/2024,Atletico Madrid W,Athletic Club Bilbao,3,0,3,NÃO,SIM,SIM,1
+3910747,2023-09-16,Liga F,2023/2024,SD Eibar,FC Levante Badalona,1,2,3,SIM,SIM,SIM,2
+3910748,2023-09-16,Liga F,2023/2024,Madrid CFF,Barcelona WFC,0,2,2,NÃO,SIM,NÃO,2
+3881592,2023-09-17,NWSL,2023,San Diego Wave,KC Current,1,2,3,SIM,SIM,SIM,2
+3881593,2023-09-17,NWSL,2023,Portland Thorns,Seattle Reign,2,0,2,NÃO,SIM,NÃO,1
+3881594,2023-09-17,NWSL,2023,NJ/NY Gotham FC,Washington Spirit,2,0,2,NÃO,SIM,NÃO,1
+3910620,2023-09-17,Serie A Women,2023/2024,Como W,Napoli W,2,1,3,SIM,SIM,SIM,1
+3910622,2023-09-17,Serie A Women,2023/2024,AC Milan W,AS Roma W,2,4,6,SIM,SIM,SIM,2
+3910624,2023-09-17,Serie A Women,2023/2024,Sampdoria W,FC Internazionale Milano W,0,2,2,NÃO,SIM,NÃO,2
+3910733,2023-09-17,Frauen Bundesliga,2023/2024,Köln,RB Leipzig W,2,1,3,SIM,SIM,SIM,1
+3910734,2023-09-17,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,TSV Bayer 04 Leverkusen,3,0,3,NÃO,SIM,SIM,1
+3910735,2023-09-17,Frauen Bundesliga,2023/2024,SGS Essen 19/68,Eintracht Frankfurt W,2,0,2,NÃO,SIM,NÃO,1
+3910749,2023-09-17,Liga F,2023/2024,Costa Adeje Tenerife,CD Sporting de Huelva,2,0,2,NÃO,SIM,NÃO,1
+3910750,2023-09-17,Liga F,2023/2024,Granada W,Real Sociedad de Fútbol,2,1,3,SIM,SIM,SIM,1
+3910751,2023-09-17,Liga F,2023/2024,Levante UD Femenino,Sevilla FC,2,0,2,NÃO,SIM,NÃO,1
+3881595,2023-09-18,NWSL,2023,Orlando Pride,North Carolina Courage,2,1,3,SIM,SIM,SIM,1
+3881596,2023-09-18,NWSL,2023,Chicago Red Stars,Angel City,2,2,4,SIM,SIM,SIM,X
+3877115,2023-09-21,Major League Soccer,2023,Inter Miami,Toronto FC,4,0,4,NÃO,SIM,SIM,1
+3895086,2023-09-24,1. Bundesliga,2023/2024,Bayer Leverkusen,FC Heidenheim,4,1,5,SIM,SIM,SIM,1
+3911755,2023-09-29,Frauen Bundesliga,2023/2024,RB Leipzig W,SGS Essen 19/68,3,2,5,SIM,SIM,SIM,1
+3881599,2023-09-30,NWSL,2023,Washington Spirit,KC Current,2,1,3,SIM,SIM,SIM,1
+3895095,2023-09-30,1. Bundesliga,2023/2024,FSV Mainz 05,Bayer Leverkusen,0,3,3,NÃO,SIM,SIM,2
+3910931,2023-09-30,Liga F,2023/2024,Villarreal,Valencia CF,1,2,3,SIM,SIM,SIM,2
+3910932,2023-09-30,Liga F,2023/2024,Granada W,SD Eibar,1,2,3,SIM,SIM,SIM,2
+3910933,2023-09-30,Liga F,2023/2024,Sevilla FC,Madrid CFF,1,5,6,SIM,SIM,SIM,2
+3910934,2023-09-30,Liga F,2023/2024,Levante UD Femenino,Atletico Madrid W,1,1,2,SIM,SIM,NÃO,X
+3911756,2023-09-30,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,Nürnberg W,6,0,6,NÃO,SIM,SIM,1
+3911757,2023-09-30,Frauen Bundesliga,2023/2024,SV Werder Bremen,Hoffenheim W,1,3,4,SIM,SIM,SIM,2
+3911869,2023-09-30,Serie A Women,2023/2024,AS Roma W,Como W,4,1,5,SIM,SIM,SIM,1
+3881598,2023-10-01,NWSL,2023,Chicago Red Stars,Racing Louisville FC,1,0,1,NÃO,NÃO,NÃO,1
+3881600,2023-10-01,NWSL,2023,Portland Thorns,San Diego Wave,0,2,2,NÃO,SIM,NÃO,2
+3910935,2023-10-01,Liga F,2023/2024,Real Sociedad de Fútbol,Real Betis Balompié,2,1,3,SIM,SIM,SIM,1
+3910936,2023-10-01,Liga F,2023/2024,CD Sporting de Huelva,Barcelona WFC,1,2,3,SIM,SIM,SIM,2
+3910937,2023-10-01,Liga F,2023/2024,Costa Adeje Tenerife,Real Madrid CF W,1,2,3,SIM,SIM,SIM,2
+3910938,2023-10-01,Liga F,2023/2024,FC Levante Badalona,Athletic Club Bilbao,2,1,3,SIM,SIM,SIM,1
+3911758,2023-10-01,Frauen Bundesliga,2023/2024,Duisburg WFC,SC Freiburg,2,2,4,SIM,SIM,SIM,X
+3911759,2023-10-01,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,VfL Wolfsburg WFC,2,4,6,SIM,SIM,SIM,2
+3911870,2023-10-01,Serie A Women,2023/2024,Napoli W,AC Milan W,0,1,1,NÃO,NÃO,NÃO,2
+3911871,2023-10-01,Serie A Women,2023/2024,Sassuolo W,Pomigliano,1,1,2,SIM,SIM,NÃO,X
+3911872,2023-10-01,Serie A Women,2023/2024,Juventus W,Sampdoria W,4,1,5,SIM,SIM,SIM,1
+3912592,2023-10-01,FA Women's Super League,2023/2024,Aston Villa W,Manchester United W,1,2,3,SIM,SIM,SIM,2
+3912593,2023-10-01,FA Women's Super League,2023/2024,West Ham United LFC,Manchester City WFC,0,2,2,NÃO,SIM,NÃO,2
+3912594,2023-10-01,FA Women's Super League,2023/2024,Bristol City WFC,Leicester City WFC,2,4,6,SIM,SIM,SIM,2
+3912595,2023-10-01,FA Women's Super League,2023/2024,Arsenal WFC,Liverpool WFC,0,1,1,NÃO,NÃO,NÃO,2
+3912596,2023-10-01,FA Women's Super League,2023/2024,Everton LFC,Brighton & Hove Albion WFC,1,2,3,SIM,SIM,SIM,2
+3912597,2023-10-01,FA Women's Super League,2023/2024,Chelsea FCW,Tottenham Hotspur Women,2,1,3,SIM,SIM,SIM,1
+3881601,2023-10-02,NWSL,2023,NJ/NY Gotham FC,Houston Dash,0,2,2,NÃO,SIM,NÃO,2
+3881602,2023-10-02,NWSL,2023,Seattle Reign,North Carolina Courage,1,1,2,SIM,SIM,NÃO,X
+3911760,2023-10-02,Frauen Bundesliga,2023/2024,Bayern München W,Köln,2,0,2,NÃO,SIM,NÃO,1
+3911873,2023-10-02,Serie A Women,2023/2024,FC Internazionale Milano W,Fiorentina W,1,1,2,SIM,SIM,NÃO,X
+3881597,2023-10-03,NWSL,2023,Angel City,Orlando Pride,0,1,1,NÃO,NÃO,NÃO,2
+3910743,2023-10-03,Liga F,2023/2024,Villarreal,Atletico Madrid W,1,3,4,SIM,SIM,SIM,2
+3910736,2023-10-04,Liga F,2023/2024,Sevilla FC,Costa Adeje Tenerife,5,1,6,SIM,SIM,SIM,1
+3910737,2023-10-04,Liga F,2023/2024,Real Madrid CF W,Real Betis Balompié,5,1,6,SIM,SIM,SIM,1
+3910738,2023-10-04,Liga F,2023/2024,SD Eibar,Madrid CFF,1,6,7,SIM,SIM,SIM,2
+3910739,2023-10-04,Liga F,2023/2024,Athletic Club Bilbao,Granada W,1,0,1,NÃO,NÃO,NÃO,1
+3910741,2023-10-04,Liga F,2023/2024,Real Sociedad de Fútbol,Levante UD Femenino,1,1,2,SIM,SIM,NÃO,X
+3910740,2023-10-05,Liga F,2023/2024,Barcelona WFC,Valencia CF,6,0,6,NÃO,SIM,SIM,1
+3910742,2023-10-05,Liga F,2023/2024,FC Levante Badalona,CD Sporting de Huelva,1,1,2,SIM,SIM,NÃO,X
+3911761,2023-10-06,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,Nürnberg W,1,0,1,NÃO,NÃO,NÃO,1
+3912598,2023-10-06,FA Women's Super League,2023/2024,Manchester United W,Arsenal WFC,2,2,4,SIM,SIM,SIM,X
+3881604,2023-10-07,NWSL,2023,Racing Louisville FC,Orlando Pride,3,2,5,SIM,SIM,SIM,1
+3881605,2023-10-07,NWSL,2023,Seattle Reign,Washington Spirit,0,0,0,NÃO,NÃO,NÃO,X
+3910942,2023-10-07,Liga F,2023/2024,Atletico Madrid W,Sevilla FC,2,1,3,SIM,SIM,SIM,1
+3910945,2023-10-07,Liga F,2023/2024,Real Madrid CF W,Villarreal,1,0,1,NÃO,NÃO,NÃO,1
+3911762,2023-10-07,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,RB Leipzig W,3,1,4,SIM,SIM,SIM,1
+3911763,2023-10-07,Frauen Bundesliga,2023/2024,Köln,Duisburg WFC,4,1,5,SIM,SIM,SIM,1
+3912477,2023-10-07,Serie A Women,2023/2024,Pomigliano,AS Roma W,0,5,5,NÃO,SIM,SIM,2
+3912478,2023-10-07,Serie A Women,2023/2024,Sampdoria W,Como W,1,2,3,SIM,SIM,SIM,2
+3912479,2023-10-07,Serie A Women,2023/2024,AC Milan W,Juventus W,0,1,1,NÃO,NÃO,NÃO,2
+3877170,2023-10-08,Major League Soccer,2023,Inter Miami,Cincinnati,0,1,1,NÃO,NÃO,NÃO,2
+3881603,2023-10-08,NWSL,2023,Portland Thorns,NJ/NY Gotham FC,1,0,1,NÃO,NÃO,NÃO,1
+3881606,2023-10-08,NWSL,2023,North Carolina Courage,San Diego Wave,0,0,0,NÃO,NÃO,NÃO,X
+3881607,2023-10-08,NWSL,2023,KC Current,Chicago Red Stars,6,3,9,SIM,SIM,SIM,1
+3895107,2023-10-08,1. Bundesliga,2023/2024,Bayer Leverkusen,FC Köln,3,0,3,NÃO,SIM,SIM,1
+3910939,2023-10-08,Liga F,2023/2024,Madrid CFF,Granada W,1,0,1,NÃO,NÃO,NÃO,1
+3910940,2023-10-08,Liga F,2023/2024,SD Eibar,Costa Adeje Tenerife,0,1,1,NÃO,NÃO,NÃO,2
+3910943,2023-10-08,Liga F,2023/2024,Barcelona WFC,Real Sociedad de Fútbol,3,0,3,NÃO,SIM,SIM,1
+3910944,2023-10-08,Liga F,2023/2024,Real Betis Balompié,Levante UD Femenino,0,4,4,NÃO,SIM,SIM,2
+3911764,2023-10-08,Frauen Bundesliga,2023/2024,SGS Essen 19/68,Bayern München W,0,2,2,NÃO,SIM,NÃO,2
+3911765,2023-10-08,Frauen Bundesliga,2023/2024,SC Freiburg,SV Werder Bremen,2,1,3,SIM,SIM,SIM,1
+3912480,2023-10-08,Serie A Women,2023/2024,Sassuolo W,FC Internazionale Milano W,1,2,3,SIM,SIM,SIM,2
+3912481,2023-10-08,Serie A Women,2023/2024,Fiorentina W,Napoli W,2,0,2,NÃO,SIM,NÃO,1
+3912599,2023-10-08,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,West Ham United LFC,0,2,2,NÃO,SIM,NÃO,2
+3912600,2023-10-08,FA Women's Super League,2023/2024,Manchester City WFC,Chelsea FCW,1,1,2,SIM,SIM,NÃO,X
+3912601,2023-10-08,FA Women's Super League,2023/2024,Tottenham Hotspur Women,Bristol City WFC,3,1,4,SIM,SIM,SIM,1
+3912602,2023-10-08,FA Women's Super League,2023/2024,Leicester City WFC,Everton LFC,1,0,1,NÃO,NÃO,NÃO,1
+3912603,2023-10-08,FA Women's Super League,2023/2024,Liverpool WFC,Aston Villa W,2,0,2,NÃO,SIM,NÃO,1
+3881608,2023-10-09,NWSL,2023,Houston Dash,Angel City,1,2,3,SIM,SIM,SIM,2
+3910941,2023-10-09,Liga F,2023/2024,Athletic Club Bilbao,CD Sporting de Huelva,3,0,3,NÃO,SIM,SIM,1
+3910946,2023-10-09,Liga F,2023/2024,Valencia CF,FC Levante Badalona,1,1,2,SIM,SIM,NÃO,X
+3911766,2023-10-09,Frauen Bundesliga,2023/2024,Hoffenheim W,TSV Bayer 04 Leverkusen,2,2,4,SIM,SIM,SIM,X
+3911767,2023-10-13,Frauen Bundesliga,2023/2024,Nürnberg W,Hoffenheim W,0,3,3,NÃO,SIM,SIM,2
+3910947,2023-10-14,Liga F,2023/2024,Granada W,Real Madrid CF W,2,5,7,SIM,SIM,SIM,2
+3910948,2023-10-14,Liga F,2023/2024,Sevilla FC,Valencia CF,1,2,3,SIM,SIM,SIM,2
+3910949,2023-10-14,Liga F,2023/2024,Villarreal,Athletic Club Bilbao,3,0,3,NÃO,SIM,SIM,1
+3910953,2023-10-14,Liga F,2023/2024,Real Sociedad de Fútbol,SD Eibar,3,1,4,SIM,SIM,SIM,1
+3911768,2023-10-14,Frauen Bundesliga,2023/2024,Bayern München W,Eintracht Frankfurt W,0,0,0,NÃO,NÃO,NÃO,X
+3911769,2023-10-14,Frauen Bundesliga,2023/2024,SV Werder Bremen,Köln,3,0,3,NÃO,SIM,SIM,1
+3912483,2023-10-14,Serie A Women,2023/2024,Como W,AC Milan W,0,0,0,NÃO,NÃO,NÃO,X
+3912485,2023-10-14,Serie A Women,2023/2024,Napoli W,Sampdoria W,0,2,2,NÃO,SIM,NÃO,2
+3913069,2023-10-14,FA Women's Super League,2023/2024,Chelsea FCW,West Ham United LFC,2,0,2,NÃO,SIM,NÃO,1
+3881612,2023-10-15,NWSL,2023,NJ/NY Gotham FC,KC Current,2,2,4,SIM,SIM,SIM,X
+3910950,2023-10-15,Liga F,2023/2024,Levante UD Femenino,FC Levante Badalona,1,1,2,SIM,SIM,NÃO,X
+3910951,2023-10-15,Liga F,2023/2024,CD Sporting de Huelva,Madrid CFF,1,3,4,SIM,SIM,SIM,2
+3910952,2023-10-15,Liga F,2023/2024,Costa Adeje Tenerife,Real Betis Balompié,1,0,1,NÃO,NÃO,NÃO,1
+3910954,2023-10-15,Liga F,2023/2024,Atletico Madrid W,Barcelona WFC,0,1,1,NÃO,NÃO,NÃO,2
+3911770,2023-10-15,Frauen Bundesliga,2023/2024,RB Leipzig W,VfL Wolfsburg WFC,0,2,2,NÃO,SIM,NÃO,2
+3911771,2023-10-15,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,SC Freiburg,3,0,3,NÃO,SIM,SIM,1
+3912482,2023-10-15,Serie A Women,2023/2024,AS Roma W,FC Internazionale Milano W,2,0,2,NÃO,SIM,NÃO,1
+3912484,2023-10-15,Serie A Women,2023/2024,Juventus W,Sassuolo W,4,0,4,NÃO,SIM,SIM,1
+3912486,2023-10-15,Serie A Women,2023/2024,Pomigliano,Fiorentina W,1,4,5,SIM,SIM,SIM,2
+3913070,2023-10-15,FA Women's Super League,2023/2024,Liverpool WFC,Everton LFC,0,1,1,NÃO,NÃO,NÃO,2
+3913071,2023-10-15,FA Women's Super League,2023/2024,Manchester United W,Leicester City WFC,1,1,2,SIM,SIM,NÃO,X
+3913072,2023-10-15,FA Women's Super League,2023/2024,Manchester City WFC,Bristol City WFC,5,0,5,NÃO,SIM,SIM,1
+3913073,2023-10-15,FA Women's Super League,2023/2024,Arsenal WFC,Aston Villa W,2,1,3,SIM,SIM,SIM,1
+3913074,2023-10-15,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,Tottenham Hotspur Women,1,3,4,SIM,SIM,SIM,2
+3881609,2023-10-16,NWSL,2023,Angel City,Portland Thorns,5,1,6,SIM,SIM,SIM,1
+3881610,2023-10-16,NWSL,2023,Orlando Pride,Houston Dash,1,0,1,NÃO,NÃO,NÃO,1
+3881611,2023-10-16,NWSL,2023,Chicago Red Stars,Seattle Reign,0,3,3,NÃO,SIM,SIM,2
+3881613,2023-10-16,NWSL,2023,Washington Spirit,North Carolina Courage,0,1,1,NÃO,NÃO,NÃO,2
+3881614,2023-10-16,NWSL,2023,San Diego Wave,Racing Louisville FC,2,0,2,NÃO,SIM,NÃO,1
+3911772,2023-10-16,Frauen Bundesliga,2023/2024,Duisburg WFC,SGS Essen 19/68,0,1,1,NÃO,NÃO,NÃO,2
+3911773,2023-10-20,Frauen Bundesliga,2023/2024,Köln,TSV Bayer 04 Leverkusen,0,1,1,NÃO,NÃO,NÃO,2
+3895113,2023-10-21,1. Bundesliga,2023/2024,Wolfsburg,Bayer Leverkusen,1,2,3,SIM,SIM,SIM,2
+3910955,2023-10-21,Liga F,2023/2024,Barcelona WFC,Granada W,6,1,7,SIM,SIM,SIM,1
+3910958,2023-10-21,Liga F,2023/2024,Real Betis Balompié,Valencia CF,2,2,4,SIM,SIM,SIM,X
+3910959,2023-10-21,Liga F,2023/2024,SD Eibar,Villarreal,0,0,0,NÃO,NÃO,NÃO,X
+3910960,2023-10-21,Liga F,2023/2024,CD Sporting de Huelva,Atletico Madrid W,0,2,2,NÃO,SIM,NÃO,2
+3911774,2023-10-21,Frauen Bundesliga,2023/2024,SGS Essen 19/68,SV Werder Bremen,1,1,2,SIM,SIM,NÃO,X
+3911775,2023-10-21,Frauen Bundesliga,2023/2024,SC Freiburg,Nürnberg W,0,2,2,NÃO,SIM,NÃO,2
+3912489,2023-10-21,Serie A Women,2023/2024,FC Internazionale Milano W,Napoli W,2,0,2,NÃO,SIM,NÃO,1
+3912491,2023-10-21,Serie A Women,2023/2024,Sassuolo W,Como W,1,2,3,SIM,SIM,SIM,2
+3913075,2023-10-21,FA Women's Super League,2023/2024,Aston Villa W,Tottenham Hotspur Women,2,4,6,SIM,SIM,SIM,2
+3913076,2023-10-21,FA Women's Super League,2023/2024,Leicester City WFC,Manchester City WFC,0,1,1,NÃO,NÃO,NÃO,2
+3914644,2023-10-21,NWSL,2023,Seattle Reign,Angel City,1,0,1,NÃO,NÃO,NÃO,1
+3877194,2023-10-22,Major League Soccer,2023,Charlotte,Inter Miami,1,0,1,NÃO,NÃO,NÃO,1
+3910956,2023-10-22,Liga F,2023/2024,FC Levante Badalona,Sevilla FC,1,2,3,SIM,SIM,SIM,2
+3910957,2023-10-22,Liga F,2023/2024,Madrid CFF,Costa Adeje Tenerife,3,2,5,SIM,SIM,SIM,1
+3910961,2023-10-22,Liga F,2023/2024,Real Madrid CF W,Levante UD Femenino,1,2,3,SIM,SIM,SIM,2
+3910962,2023-10-22,Liga F,2023/2024,Athletic Club Bilbao,Real Sociedad de Fútbol,2,1,3,SIM,SIM,SIM,1
+3911776,2023-10-22,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,Hoffenheim W,2,2,4,SIM,SIM,SIM,X
+3911777,2023-10-22,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,Duisburg WFC,5,1,6,SIM,SIM,SIM,1
+3911778,2023-10-22,Frauen Bundesliga,2023/2024,RB Leipzig W,Bayern München W,0,3,3,NÃO,SIM,SIM,2
+3912487,2023-10-22,Serie A Women,2023/2024,Sampdoria W,AS Roma W,0,5,5,NÃO,SIM,SIM,2
+3912488,2023-10-22,Serie A Women,2023/2024,AC Milan W,Pomigliano,4,1,5,SIM,SIM,SIM,1
+3912490,2023-10-22,Serie A Women,2023/2024,Fiorentina W,Juventus W,1,2,3,SIM,SIM,SIM,2
+3913077,2023-10-22,FA Women's Super League,2023/2024,Chelsea FCW,Brighton & Hove Albion WFC,4,2,6,SIM,SIM,SIM,1
+3913078,2023-10-22,FA Women's Super League,2023/2024,Everton LFC,Manchester United W,0,5,5,NÃO,SIM,SIM,2
+3913079,2023-10-22,FA Women's Super League,2023/2024,Bristol City WFC,Arsenal WFC,1,2,3,SIM,SIM,SIM,2
+3913080,2023-10-22,FA Women's Super League,2023/2024,West Ham United LFC,Liverpool WFC,1,1,2,SIM,SIM,NÃO,X
+3914645,2023-10-23,NWSL,2023,North Carolina Courage,NJ/NY Gotham FC,0,2,2,NÃO,SIM,NÃO,2
+3895121,2023-10-29,1. Bundesliga,2023/2024,Bayer Leverkusen,Freiburg,2,1,3,SIM,SIM,SIM,1
+3911781,2023-11-03,Frauen Bundesliga,2023/2024,Duisburg WFC,RB Leipzig W,1,1,2,SIM,SIM,NÃO,X
+3895134,2023-11-04,1. Bundesliga,2023/2024,Hoffenheim,Bayer Leverkusen,2,3,5,SIM,SIM,SIM,2
+3910965,2023-11-04,Liga F,2023/2024,Real Sociedad de Fútbol,Villarreal,1,0,1,NÃO,NÃO,NÃO,1
+3910966,2023-11-04,Liga F,2023/2024,SD Eibar,Real Madrid CF W,0,1,1,NÃO,NÃO,NÃO,2
+3910967,2023-11-04,Liga F,2023/2024,Real Betis Balompié,Athletic Club Bilbao,1,0,1,NÃO,NÃO,NÃO,1
+3910970,2023-11-04,Liga F,2023/2024,Valencia CF,CD Sporting de Huelva,2,0,2,NÃO,SIM,NÃO,1
+3911779,2023-11-04,Frauen Bundesliga,2023/2024,Hoffenheim W,SC Freiburg,2,3,5,SIM,SIM,SIM,2
+3911782,2023-11-04,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,SGS Essen 19/68,0,0,0,NÃO,NÃO,NÃO,X
+3912492,2023-11-04,Serie A Women,2023/2024,Fiorentina W,AC Milan W,1,0,1,NÃO,NÃO,NÃO,1
+3912495,2023-11-04,Serie A Women,2023/2024,Pomigliano,Sampdoria W,0,1,1,NÃO,NÃO,NÃO,2
+3913081,2023-11-04,FA Women's Super League,2023/2024,Aston Villa W,Chelsea FCW,0,6,6,NÃO,SIM,SIM,2
+3910963,2023-11-05,Liga F,2023/2024,Granada W,FC Levante Badalona,0,1,1,NÃO,NÃO,NÃO,2
+3910964,2023-11-05,Liga F,2023/2024,Barcelona WFC,Sevilla FC,8,0,8,NÃO,SIM,SIM,1
+3910968,2023-11-05,Liga F,2023/2024,Costa Adeje Tenerife,Atletico Madrid W,2,1,3,SIM,SIM,SIM,1
+3910969,2023-11-05,Liga F,2023/2024,Madrid CFF,Levante UD Femenino,0,1,1,NÃO,NÃO,NÃO,2
+3911783,2023-11-05,Frauen Bundesliga,2023/2024,Bayern München W,VfL Wolfsburg WFC,2,1,3,SIM,SIM,SIM,1
+3911784,2023-11-05,Frauen Bundesliga,2023/2024,Nürnberg W,Köln,1,3,4,SIM,SIM,SIM,2
+3912493,2023-11-05,Serie A Women,2023/2024,Juventus W,AS Roma W,1,3,4,SIM,SIM,SIM,2
+3912494,2023-11-05,Serie A Women,2023/2024,Napoli W,Sassuolo W,0,1,1,NÃO,NÃO,NÃO,2
+3912496,2023-11-05,Serie A Women,2023/2024,Como W,FC Internazionale Milano W,2,1,3,SIM,SIM,SIM,1
+3913082,2023-11-05,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,Manchester United W,2,2,4,SIM,SIM,SIM,X
+3913083,2023-11-05,FA Women's Super League,2023/2024,Arsenal WFC,Manchester City WFC,2,1,3,SIM,SIM,SIM,1
+3913084,2023-11-05,FA Women's Super League,2023/2024,Liverpool WFC,Leicester City WFC,2,1,3,SIM,SIM,SIM,1
+3913085,2023-11-05,FA Women's Super League,2023/2024,Tottenham Hotspur Women,Everton LFC,1,1,2,SIM,SIM,NÃO,X
+3913086,2023-11-05,FA Women's Super League,2023/2024,West Ham United LFC,Bristol City WFC,2,3,5,SIM,SIM,SIM,2
+3911780,2023-11-06,Frauen Bundesliga,2023/2024,SV Werder Bremen,Eintracht Frankfurt W,0,1,1,NÃO,NÃO,NÃO,2
+3915110,2023-11-06,NWSL,2023,San Diego Wave,Seattle Reign,0,1,1,NÃO,NÃO,NÃO,2
+3915111,2023-11-06,NWSL,2023,Portland Thorns,NJ/NY Gotham FC,0,1,1,NÃO,NÃO,NÃO,2
+3910974,2023-11-10,Liga F,2023/2024,Real Madrid CF W,Real Sociedad de Fútbol,7,1,8,SIM,SIM,SIM,1
+3911786,2023-11-10,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,TSV Bayer 04 Leverkusen,2,2,4,SIM,SIM,SIM,X
+3910971,2023-11-11,Liga F,2023/2024,Atletico Madrid W,SD Eibar,3,0,3,NÃO,SIM,SIM,1
+3910975,2023-11-11,Liga F,2023/2024,Villarreal,Barcelona WFC,0,6,6,NÃO,SIM,SIM,2
+3910977,2023-11-11,Liga F,2023/2024,CD Sporting de Huelva,Real Betis Balompié,1,3,4,SIM,SIM,SIM,2
+3911787,2023-11-11,Frauen Bundesliga,2023/2024,SGS Essen 19/68,Nürnberg W,5,0,5,NÃO,SIM,SIM,1
+3911790,2023-11-11,Frauen Bundesliga,2023/2024,RB Leipzig W,SV Werder Bremen,0,5,5,NÃO,SIM,SIM,2
+3912497,2023-11-11,Serie A Women,2023/2024,AS Roma W,Napoli W,6,0,6,NÃO,SIM,SIM,1
+3912500,2023-11-11,Serie A Women,2023/2024,AC Milan W,Sassuolo W,1,1,2,SIM,SIM,NÃO,X
+3895139,2023-11-12,1. Bundesliga,2023/2024,Bayer Leverkusen,Union Berlin,4,0,4,NÃO,SIM,SIM,1
+3910972,2023-11-12,Liga F,2023/2024,FC Levante Badalona,Costa Adeje Tenerife,3,1,4,SIM,SIM,SIM,1
+3910973,2023-11-12,Liga F,2023/2024,Levante UD Femenino,Valencia CF,3,1,4,SIM,SIM,SIM,1
+3910976,2023-11-12,Liga F,2023/2024,Sevilla FC,Granada W,1,0,1,NÃO,NÃO,NÃO,1
+3910978,2023-11-12,Liga F,2023/2024,Athletic Club Bilbao,Madrid CFF,1,2,3,SIM,SIM,SIM,2
+3911785,2023-11-12,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,SC Freiburg,4,0,4,NÃO,SIM,SIM,1
+3911788,2023-11-12,Frauen Bundesliga,2023/2024,Bayern München W,Duisburg WFC,2,0,2,NÃO,SIM,NÃO,1
+3912498,2023-11-12,Serie A Women,2023/2024,Como W,Juventus W,0,3,3,NÃO,SIM,SIM,2
+3912499,2023-11-12,Serie A Women,2023/2024,FC Internazionale Milano W,Pomigliano,2,1,3,SIM,SIM,SIM,1
+3912501,2023-11-12,Serie A Women,2023/2024,Sampdoria W,Fiorentina W,0,1,1,NÃO,NÃO,NÃO,2
+3913087,2023-11-12,FA Women's Super League,2023/2024,Bristol City WFC,Aston Villa W,0,2,2,NÃO,SIM,NÃO,2
+3913088,2023-11-12,FA Women's Super League,2023/2024,Manchester City WFC,Brighton & Hove Albion WFC,0,1,1,NÃO,NÃO,NÃO,2
+3913089,2023-11-12,FA Women's Super League,2023/2024,Everton LFC,Chelsea FCW,0,3,3,NÃO,SIM,SIM,2
+3913090,2023-11-12,FA Women's Super League,2023/2024,Manchester United W,West Ham United LFC,5,0,5,NÃO,SIM,SIM,1
+3913091,2023-11-12,FA Women's Super League,2023/2024,Leicester City WFC,Arsenal WFC,2,6,8,SIM,SIM,SIM,2
+3913092,2023-11-12,FA Women's Super League,2023/2024,Tottenham Hotspur Women,Liverpool WFC,1,1,2,SIM,SIM,NÃO,X
+3915998,2023-11-12,NWSL,2023,Seattle Reign,NJ/NY Gotham FC,1,2,3,SIM,SIM,SIM,2
+3911789,2023-11-13,Frauen Bundesliga,2023/2024,Köln,Hoffenheim W,1,2,3,SIM,SIM,SIM,2
+3911793,2023-11-17,Frauen Bundesliga,2023/2024,Hoffenheim W,SGS Essen 19/68,0,3,3,NÃO,SIM,SIM,2
+3910981,2023-11-18,Liga F,2023/2024,Real Sociedad de Fútbol,Sevilla FC,1,2,3,SIM,SIM,SIM,2
+3910982,2023-11-18,Liga F,2023/2024,SD Eibar,CD Sporting de Huelva,1,0,1,NÃO,NÃO,NÃO,1
+3910983,2023-11-18,Liga F,2023/2024,Valencia CF,Athletic Club Bilbao,1,2,3,SIM,SIM,SIM,2
+3910985,2023-11-18,Liga F,2023/2024,Costa Adeje Tenerife,Levante UD Femenino,0,1,1,NÃO,NÃO,NÃO,2
+3911791,2023-11-18,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,Duisburg WFC,2,0,2,NÃO,SIM,NÃO,1
+3911796,2023-11-18,Frauen Bundesliga,2023/2024,Nürnberg W,Eintracht Frankfurt W,0,2,2,NÃO,SIM,NÃO,2
+3912504,2023-11-18,Serie A Women,2023/2024,AC Milan W,Sampdoria W,1,1,2,SIM,SIM,NÃO,X
+3912506,2023-11-18,Serie A Women,2023/2024,Fiorentina W,Como W,3,0,3,NÃO,SIM,SIM,1
+3913093,2023-11-18,FA Women's Super League,2023/2024,Chelsea FCW,Liverpool WFC,5,1,6,SIM,SIM,SIM,1
+3910979,2023-11-19,Liga F,2023/2024,Granada W,Villarreal,1,2,3,SIM,SIM,SIM,2
+3910980,2023-11-19,Liga F,2023/2024,Real Betis Balompié,FC Levante Badalona,1,0,1,NÃO,NÃO,NÃO,1
+3910984,2023-11-19,Liga F,2023/2024,Madrid CFF,Atletico Madrid W,1,4,5,SIM,SIM,SIM,2
+3910986,2023-11-19,Liga F,2023/2024,Barcelona WFC,Real Madrid CF W,5,0,5,NÃO,SIM,SIM,1
+3911794,2023-11-19,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,RB Leipzig W,1,1,2,SIM,SIM,NÃO,X
+3911795,2023-11-19,Frauen Bundesliga,2023/2024,SV Werder Bremen,Bayern München W,0,2,2,NÃO,SIM,NÃO,2
+3912502,2023-11-19,Serie A Women,2023/2024,Sassuolo W,AS Roma W,0,2,2,NÃO,SIM,NÃO,2
+3912503,2023-11-19,Serie A Women,2023/2024,Pomigliano,Napoli W,2,1,3,SIM,SIM,SIM,1
+3912505,2023-11-19,Serie A Women,2023/2024,Juventus W,FC Internazionale Milano W,5,0,5,NÃO,SIM,SIM,1
+3913094,2023-11-19,FA Women's Super League,2023/2024,Everton LFC,Bristol City WFC,2,2,4,SIM,SIM,SIM,X
+3913095,2023-11-19,FA Women's Super League,2023/2024,Leicester City WFC,Tottenham Hotspur Women,1,1,2,SIM,SIM,NÃO,X
+3913096,2023-11-19,FA Women's Super League,2023/2024,West Ham United LFC,Aston Villa W,2,3,5,SIM,SIM,SIM,2
+3913097,2023-11-19,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,Arsenal WFC,0,3,3,NÃO,SIM,SIM,2
+3913098,2023-11-19,FA Women's Super League,2023/2024,Manchester United W,Manchester City WFC,1,3,4,SIM,SIM,SIM,2
+3911792,2023-11-20,Frauen Bundesliga,2023/2024,SC Freiburg,Köln,3,3,6,SIM,SIM,SIM,X
+3895153,2023-11-25,1. Bundesliga,2023/2024,Werder Bremen,Bayer Leverkusen,0,3,3,NÃO,SIM,SIM,2
+3910990,2023-11-25,Liga F,2023/2024,Real Sociedad de Fútbol,Valencia CF,2,0,2,NÃO,SIM,NÃO,1
+3910991,2023-11-25,Liga F,2023/2024,Sevilla FC,Real Betis Balompié,6,0,6,NÃO,SIM,SIM,1
+3910992,2023-11-25,Liga F,2023/2024,Levante UD Femenino,SD Eibar,3,0,3,NÃO,SIM,SIM,1
+3910993,2023-11-25,Liga F,2023/2024,Villarreal,Costa Adeje Tenerife,1,1,2,SIM,SIM,NÃO,X
+3912508,2023-11-25,Serie A Women,2023/2024,Como W,Pomigliano,0,0,0,NÃO,NÃO,NÃO,X
+3912510,2023-11-25,Serie A Women,2023/2024,FC Internazionale Milano W,AC Milan W,1,0,1,NÃO,NÃO,NÃO,1
+3910987,2023-11-26,Liga F,2023/2024,Atletico Madrid W,Granada W,2,0,2,NÃO,SIM,NÃO,1
+3910988,2023-11-26,Liga F,2023/2024,FC Levante Badalona,Madrid CFF,3,4,7,SIM,SIM,SIM,2
+3910989,2023-11-26,Liga F,2023/2024,Real Madrid CF W,CD Sporting de Huelva,5,2,7,SIM,SIM,SIM,1
+3910994,2023-11-26,Liga F,2023/2024,Athletic Club Bilbao,Barcelona WFC,0,4,4,NÃO,SIM,SIM,2
+3912507,2023-11-26,Serie A Women,2023/2024,AS Roma W,Fiorentina W,2,1,3,SIM,SIM,SIM,1
+3912509,2023-11-26,Serie A Women,2023/2024,Sampdoria W,Sassuolo W,0,4,4,NÃO,SIM,SIM,2
+3912511,2023-11-26,Serie A Women,2023/2024,Napoli W,Juventus W,1,3,4,SIM,SIM,SIM,2
+3913099,2023-11-26,FA Women's Super League,2023/2024,Liverpool WFC,Brighton & Hove Albion WFC,4,0,4,NÃO,SIM,SIM,1
+3913100,2023-11-26,FA Women's Super League,2023/2024,Aston Villa W,Everton LFC,1,2,3,SIM,SIM,SIM,2
+3913101,2023-11-26,FA Women's Super League,2023/2024,Arsenal WFC,West Ham United LFC,3,0,3,NÃO,SIM,SIM,1
+3913102,2023-11-26,FA Women's Super League,2023/2024,Manchester City WFC,Tottenham Hotspur Women,7,0,7,NÃO,SIM,SIM,1
+3913103,2023-11-26,FA Women's Super League,2023/2024,Chelsea FCW,Leicester City WFC,5,2,7,SIM,SIM,SIM,1
+3913104,2023-11-26,FA Women's Super League,2023/2024,Bristol City WFC,Manchester United W,0,2,2,NÃO,SIM,NÃO,2
+3895158,2023-12-03,1. Bundesliga,2023/2024,Bayer Leverkusen,Borussia Dortmund,1,1,2,SIM,SIM,NÃO,X
+3911801,2023-12-08,Frauen Bundesliga,2023/2024,RB Leipzig W,Nürnberg W,0,0,0,NÃO,NÃO,NÃO,X
+3910995,2023-12-09,Liga F,2023/2024,Real Madrid CF W,Sevilla FC,1,3,4,SIM,SIM,SIM,2
+3910998,2023-12-09,Liga F,2023/2024,Costa Adeje Tenerife,Granada W,2,0,2,NÃO,SIM,NÃO,1
+3911000,2023-12-09,Liga F,2023/2024,CD Sporting de Huelva,Real Sociedad de Fútbol,1,2,3,SIM,SIM,SIM,2
+3911001,2023-12-09,Liga F,2023/2024,Barcelona WFC,SD Eibar,5,0,5,NÃO,SIM,SIM,1
+3911797,2023-12-09,Frauen Bundesliga,2023/2024,SGS Essen 19/68,SC Freiburg,0,1,1,NÃO,NÃO,NÃO,2
+3911798,2023-12-09,Frauen Bundesliga,2023/2024,Köln,VfL Wolfsburg WFC,1,4,5,SIM,SIM,SIM,2
+3912512,2023-12-09,Serie A Women,2023/2024,FC Internazionale Milano W,Sampdoria W,1,1,2,SIM,SIM,NÃO,X
+3912516,2023-12-09,Serie A Women,2023/2024,Juventus W,Pomigliano,4,0,4,NÃO,SIM,SIM,1
+3913107,2023-12-09,FA Women's Super League,2023/2024,Manchester City WFC,Aston Villa W,2,1,3,SIM,SIM,SIM,1
+3895167,2023-12-10,1. Bundesliga,2023/2024,VfB Stuttgart,Bayer Leverkusen,1,1,2,SIM,SIM,NÃO,X
+3910996,2023-12-10,Liga F,2023/2024,Real Betis Balompié,Atletico Madrid W,0,2,2,NÃO,SIM,NÃO,2
+3910997,2023-12-10,Liga F,2023/2024,Villarreal,FC Levante Badalona,2,2,4,SIM,SIM,SIM,X
+3910999,2023-12-10,Liga F,2023/2024,Valencia CF,Madrid CFF,3,4,7,SIM,SIM,SIM,2
+3911002,2023-12-10,Liga F,2023/2024,Athletic Club Bilbao,Levante UD Femenino,1,0,1,NÃO,NÃO,NÃO,1
+3911799,2023-12-10,Frauen Bundesliga,2023/2024,Duisburg WFC,SV Werder Bremen,0,2,2,NÃO,SIM,NÃO,2
+3911802,2023-12-10,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,Hoffenheim W,3,1,4,SIM,SIM,SIM,1
+3912513,2023-12-10,Serie A Women,2023/2024,Napoli W,Como W,0,0,0,NÃO,NÃO,NÃO,X
+3912515,2023-12-10,Serie A Women,2023/2024,AS Roma W,AC Milan W,2,1,3,SIM,SIM,SIM,1
+3913105,2023-12-10,FA Women's Super League,2023/2024,Arsenal WFC,Chelsea FCW,4,1,5,SIM,SIM,SIM,1
+3913106,2023-12-10,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,Leicester City WFC,2,2,4,SIM,SIM,SIM,X
+3913108,2023-12-10,FA Women's Super League,2023/2024,Liverpool WFC,Bristol City WFC,1,1,2,SIM,SIM,NÃO,X
+3913109,2023-12-10,FA Women's Super League,2023/2024,Tottenham Hotspur Women,Manchester United W,0,4,4,NÃO,SIM,SIM,2
+3913110,2023-12-10,FA Women's Super League,2023/2024,West Ham United LFC,Everton LFC,0,1,1,NÃO,NÃO,NÃO,2
+3911800,2023-12-11,Frauen Bundesliga,2023/2024,Bayern München W,TSV Bayer 04 Leverkusen,3,0,3,NÃO,SIM,SIM,1
+3912514,2023-12-11,Serie A Women,2023/2024,Sassuolo W,Fiorentina W,1,2,3,SIM,SIM,SIM,2
+3913800,2023-12-15,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,Duisburg WFC,4,1,5,SIM,SIM,SIM,1
+3911005,2023-12-16,Liga F,2023/2024,Levante UD Femenino,CD Sporting de Huelva,2,0,2,NÃO,SIM,NÃO,1
+3911006,2023-12-16,Liga F,2023/2024,Madrid CFF,Villarreal,2,0,2,NÃO,SIM,NÃO,1
+3911009,2023-12-16,Liga F,2023/2024,SD Eibar,Real Betis Balompié,3,2,5,SIM,SIM,SIM,1
+3911010,2023-12-16,Liga F,2023/2024,Atletico Madrid W,Real Sociedad de Fútbol,1,1,2,SIM,SIM,NÃO,X
+3912184,2023-12-16,Frauen Bundesliga,2023/2024,SC Freiburg,Eintracht Frankfurt W,0,4,4,NÃO,SIM,SIM,2
+3912185,2023-12-16,Frauen Bundesliga,2023/2024,Köln,SGS Essen 19/68,0,1,1,NÃO,NÃO,NÃO,2
+3912519,2023-12-16,Serie A Women,2023/2024,AC Milan W,Napoli W,1,1,2,SIM,SIM,NÃO,X
+3912520,2023-12-16,Serie A Women,2023/2024,Sampdoria W,Juventus W,1,0,1,NÃO,NÃO,NÃO,1
+3913113,2023-12-16,FA Women's Super League,2023/2024,Tottenham Hotspur Women,Arsenal WFC,1,0,1,NÃO,NÃO,NÃO,1
+3895180,2023-12-17,1. Bundesliga,2023/2024,Bayer Leverkusen,Eintracht Frankfurt,3,0,3,NÃO,SIM,SIM,1
+3911003,2023-12-17,Liga F,2023/2024,FC Levante Badalona,Real Madrid CF W,0,2,2,NÃO,SIM,NÃO,2
+3911004,2023-12-17,Liga F,2023/2024,Granada W,Valencia CF,0,1,1,NÃO,NÃO,NÃO,2
+3911007,2023-12-17,Liga F,2023/2024,Sevilla FC,Athletic Club Bilbao,1,1,2,SIM,SIM,NÃO,X
+3911008,2023-12-17,Liga F,2023/2024,Costa Adeje Tenerife,Barcelona WFC,0,2,2,NÃO,SIM,NÃO,2
+3912183,2023-12-17,Frauen Bundesliga,2023/2024,Hoffenheim W,RB Leipzig W,2,1,3,SIM,SIM,SIM,1
+3912187,2023-12-17,Frauen Bundesliga,2023/2024,Nürnberg W,Bayern München W,1,1,2,SIM,SIM,NÃO,X
+3912517,2023-12-17,Serie A Women,2023/2024,Pomigliano,Sassuolo W,0,2,2,NÃO,SIM,NÃO,2
+3912518,2023-12-17,Serie A Women,2023/2024,Como W,AS Roma W,2,3,5,SIM,SIM,SIM,2
+3913111,2023-12-17,FA Women's Super League,2023/2024,Manchester United W,Liverpool WFC,1,2,3,SIM,SIM,SIM,2
+3913112,2023-12-17,FA Women's Super League,2023/2024,Bristol City WFC,Chelsea FCW,0,3,3,NÃO,SIM,SIM,2
+3913114,2023-12-17,FA Women's Super League,2023/2024,Leicester City WFC,West Ham United LFC,1,1,2,SIM,SIM,NÃO,X
+3913115,2023-12-17,FA Women's Super League,2023/2024,Aston Villa W,Brighton & Hove Albion WFC,1,0,1,NÃO,NÃO,NÃO,1
+3913116,2023-12-17,FA Women's Super League,2023/2024,Everton LFC,Manchester City WFC,1,4,5,SIM,SIM,SIM,2
+3912186,2023-12-18,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,SV Werder Bremen,1,0,1,NÃO,NÃO,NÃO,1
+3912521,2023-12-18,Serie A Women,2023/2024,Fiorentina W,FC Internazionale Milano W,4,2,6,SIM,SIM,SIM,1
+3895182,2023-12-20,1. Bundesliga,2023/2024,Bayer Leverkusen,Bochum,4,0,4,NÃO,SIM,SIM,1
+3911293,2024-01-06,Liga F,2023/2024,Barcelona WFC,FC Levante Badalona,9,1,10,SIM,SIM,SIM,1
+3911295,2024-01-06,Liga F,2023/2024,Villarreal,Levante UD Femenino,0,5,5,NÃO,SIM,SIM,2
+3911292,2024-01-07,Liga F,2023/2024,Real Sociedad de Fútbol,Costa Adeje Tenerife,3,3,6,SIM,SIM,SIM,X
+3911294,2024-01-07,Liga F,2023/2024,Valencia CF,Atletico Madrid W,1,6,7,SIM,SIM,SIM,2
+3911296,2024-01-07,Liga F,2023/2024,Real Madrid CF W,Madrid CFF,2,1,3,SIM,SIM,SIM,1
+3911297,2024-01-07,Liga F,2023/2024,CD Sporting de Huelva,Sevilla FC,1,3,4,SIM,SIM,SIM,2
+3911298,2024-01-07,Liga F,2023/2024,Athletic Club Bilbao,SD Eibar,2,0,2,NÃO,SIM,NÃO,1
+3911299,2024-01-07,Liga F,2023/2024,Real Betis Balompié,Granada W,2,3,5,SIM,SIM,SIM,2
+3895194,2024-01-13,1. Bundesliga,2023/2024,Augsburg,Bayer Leverkusen,0,1,1,NÃO,NÃO,NÃO,2
+3912523,2024-01-13,Serie A Women,2023/2024,Napoli W,Fiorentina W,2,4,6,SIM,SIM,SIM,2
+3912524,2024-01-13,Serie A Women,2023/2024,Juventus W,AC Milan W,2,1,3,SIM,SIM,SIM,1
+3912525,2024-01-13,Serie A Women,2023/2024,AS Roma W,Pomigliano,3,0,3,NÃO,SIM,SIM,1
+3920384,2024-01-13,African Cup of Nations,2023,Côte d'Ivoire,Guinea-Bissau,2,0,2,NÃO,SIM,NÃO,1
+3912522,2024-01-14,Serie A Women,2023/2024,FC Internazionale Milano W,Sassuolo W,0,1,1,NÃO,NÃO,NÃO,2
+3912526,2024-01-14,Serie A Women,2023/2024,Como W,Sampdoria W,0,1,1,NÃO,NÃO,NÃO,2
+3920385,2024-01-14,African Cup of Nations,2023,Egypt,Mozambique,2,2,4,SIM,SIM,SIM,X
+3920386,2024-01-14,African Cup of Nations,2023,Nigeria,Equatorial Guinea,1,1,2,SIM,SIM,NÃO,X
+3920387,2024-01-14,African Cup of Nations,2023,Ghana,Cape Verde Islands,1,2,3,SIM,SIM,SIM,2
+3920388,2024-01-15,African Cup of Nations,2023,Senegal,Gambia,3,0,3,NÃO,SIM,SIM,1
+3920389,2024-01-15,African Cup of Nations,2023,Cameroon,Guinea,1,1,2,SIM,SIM,NÃO,X
+3920390,2024-01-15,African Cup of Nations,2023,Algeria,Angola,1,1,2,SIM,SIM,NÃO,X
+3920391,2024-01-16,African Cup of Nations,2023,Mali,South Africa,2,0,2,NÃO,SIM,NÃO,1
+3920392,2024-01-16,African Cup of Nations,2023,Burkina Faso,Mauritania,1,0,1,NÃO,NÃO,NÃO,1
+3920393,2024-01-16,African Cup of Nations,2023,Tunisia,Namibia,0,1,1,NÃO,NÃO,NÃO,2
+3920394,2024-01-17,African Cup of Nations,2023,Morocco,Tanzania,3,0,3,NÃO,SIM,SIM,1
+3920395,2024-01-17,African Cup of Nations,2023,Congo DR,Zambia,1,1,2,SIM,SIM,NÃO,X
+3920396,2024-01-18,African Cup of Nations,2023,Egypt,Ghana,2,2,4,SIM,SIM,SIM,X
+3920397,2024-01-18,African Cup of Nations,2023,Equatorial Guinea,Guinea-Bissau,4,2,6,SIM,SIM,SIM,1
+3920398,2024-01-18,African Cup of Nations,2023,Côte d'Ivoire,Nigeria,0,1,1,NÃO,NÃO,NÃO,2
+3913119,2024-01-19,FA Women's Super League,2023/2024,Leicester City WFC,Aston Villa W,0,1,1,NÃO,NÃO,NÃO,2
+3920399,2024-01-19,African Cup of Nations,2023,Cape Verde Islands,Mozambique,3,0,3,NÃO,SIM,SIM,1
+3920400,2024-01-19,African Cup of Nations,2023,Senegal,Cameroon,3,1,4,SIM,SIM,SIM,1
+3920401,2024-01-19,African Cup of Nations,2023,Guinea,Gambia,1,0,1,NÃO,NÃO,NÃO,1
+3895202,2024-01-20,1. Bundesliga,2023/2024,RB Leipzig,Bayer Leverkusen,2,3,5,SIM,SIM,SIM,2
+3911300,2024-01-20,Liga F,2023/2024,FC Levante Badalona,Real Sociedad de Fútbol,0,2,2,NÃO,SIM,NÃO,2
+3911301,2024-01-20,Liga F,2023/2024,Madrid CFF,Real Betis Balompié,3,1,4,SIM,SIM,SIM,1
+3911303,2024-01-20,Liga F,2023/2024,Sevilla FC,Villarreal,3,1,4,SIM,SIM,SIM,1
+3912527,2024-01-20,Serie A Women,2023/2024,FC Internazionale Milano W,AS Roma W,2,0,2,NÃO,SIM,NÃO,1
+3912530,2024-01-20,Serie A Women,2023/2024,Sampdoria W,Napoli W,0,0,0,NÃO,NÃO,NÃO,X
+3913117,2024-01-20,FA Women's Super League,2023/2024,Arsenal WFC,Everton LFC,2,1,3,SIM,SIM,SIM,1
+3920402,2024-01-20,African Cup of Nations,2023,Algeria,Burkina Faso,2,2,4,SIM,SIM,SIM,X
+3920403,2024-01-20,African Cup of Nations,2023,Mauritania,Angola,2,3,5,SIM,SIM,SIM,2
+3920404,2024-01-20,African Cup of Nations,2023,Tunisia,Mali,1,1,2,SIM,SIM,NÃO,X
+3911302,2024-01-21,Liga F,2023/2024,Costa Adeje Tenerife,Athletic Club Bilbao,1,1,2,SIM,SIM,NÃO,X
+3911304,2024-01-21,Liga F,2023/2024,SD Eibar,Valencia CF,1,0,1,NÃO,NÃO,NÃO,1
+3911305,2024-01-21,Liga F,2023/2024,Granada W,CD Sporting de Huelva,0,1,1,NÃO,NÃO,NÃO,2
+3912529,2024-01-21,Serie A Women,2023/2024,Sassuolo W,Juventus W,0,1,1,NÃO,NÃO,NÃO,2
+3912531,2024-01-21,Serie A Women,2023/2024,Fiorentina W,Pomigliano,3,1,4,SIM,SIM,SIM,1
+3913118,2024-01-21,FA Women's Super League,2023/2024,West Ham United LFC,Tottenham Hotspur Women,3,4,7,SIM,SIM,SIM,2
+3913120,2024-01-21,FA Women's Super League,2023/2024,Manchester City WFC,Liverpool WFC,5,1,6,SIM,SIM,SIM,1
+3913121,2024-01-21,FA Women's Super League,2023/2024,Chelsea FCW,Manchester United W,3,1,4,SIM,SIM,SIM,1
+3913122,2024-01-21,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,Bristol City WFC,3,2,5,SIM,SIM,SIM,1
+3920405,2024-01-21,African Cup of Nations,2023,Morocco,Congo DR,1,1,2,SIM,SIM,NÃO,X
+3920406,2024-01-21,African Cup of Nations,2023,Zambia,Tanzania,1,1,2,SIM,SIM,NÃO,X
+3920407,2024-01-21,African Cup of Nations,2023,South Africa,Namibia,4,0,4,NÃO,SIM,SIM,1
+3912528,2024-01-22,Serie A Women,2023/2024,AC Milan W,Como W,3,2,5,SIM,SIM,SIM,1
+3920408,2024-01-22,African Cup of Nations,2023,Equatorial Guinea,Côte d'Ivoire,4,0,4,NÃO,SIM,SIM,1
+3920409,2024-01-22,African Cup of Nations,2023,Guinea-Bissau,Nigeria,0,1,1,NÃO,NÃO,NÃO,2
+3920410,2024-01-22,African Cup of Nations,2023,Mozambique,Ghana,2,2,4,SIM,SIM,SIM,X
+3920411,2024-01-22,African Cup of Nations,2023,Cape Verde Islands,Egypt,2,2,4,SIM,SIM,SIM,X
+3920412,2024-01-23,African Cup of Nations,2023,Guinea,Senegal,0,2,2,NÃO,SIM,NÃO,2
+3920413,2024-01-23,African Cup of Nations,2023,Gambia,Cameroon,2,3,5,SIM,SIM,SIM,2
+3920414,2024-01-23,African Cup of Nations,2023,Angola,Burkina Faso,2,0,2,NÃO,SIM,NÃO,1
+3920415,2024-01-23,African Cup of Nations,2023,Mauritania,Algeria,1,0,1,NÃO,NÃO,NÃO,1
+3920416,2024-01-24,African Cup of Nations,2023,South Africa,Tunisia,0,0,0,NÃO,NÃO,NÃO,X
+3920417,2024-01-24,African Cup of Nations,2023,Namibia,Mali,0,0,0,NÃO,NÃO,NÃO,X
+3920418,2024-01-24,African Cup of Nations,2023,Tanzania,Congo DR,0,0,0,NÃO,NÃO,NÃO,X
+3920419,2024-01-24,African Cup of Nations,2023,Zambia,Morocco,0,1,1,NÃO,NÃO,NÃO,2
+3912189,2024-01-26,Frauen Bundesliga,2023/2024,SV Werder Bremen,TSV Bayer 04 Leverkusen,2,1,3,SIM,SIM,SIM,1
+3895210,2024-01-27,1. Bundesliga,2023/2024,Bayer Leverkusen,Borussia Mönchengladbach,0,0,0,NÃO,NÃO,NÃO,X
+3911308,2024-01-27,Liga F,2023/2024,Athletic Club Bilbao,Real Madrid CF W,0,1,1,NÃO,NÃO,NÃO,2
+3911309,2024-01-27,Liga F,2023/2024,Valencia CF,Costa Adeje Tenerife,1,1,2,SIM,SIM,NÃO,X
+3911313,2024-01-27,Liga F,2023/2024,FC Levante Badalona,Atletico Madrid W,1,1,2,SIM,SIM,NÃO,X
+3911314,2024-01-27,Liga F,2023/2024,CD Sporting de Huelva,Villarreal,0,1,1,NÃO,NÃO,NÃO,2
+3912190,2024-01-27,Frauen Bundesliga,2023/2024,Bayern München W,Hoffenheim W,1,0,1,NÃO,NÃO,NÃO,1
+3912191,2024-01-27,Frauen Bundesliga,2023/2024,RB Leipzig W,SC Freiburg,0,2,2,NÃO,SIM,NÃO,2
+3912534,2024-01-27,Serie A Women,2023/2024,Napoli W,FC Internazionale Milano W,2,3,5,SIM,SIM,SIM,2
+3912536,2024-01-27,Serie A Women,2023/2024,AS Roma W,Sampdoria W,2,0,2,NÃO,SIM,NÃO,1
+3913123,2024-01-27,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,Chelsea FCW,0,3,3,NÃO,SIM,SIM,2
+3922237,2024-01-27,African Cup of Nations,2023,Angola,Namibia,3,0,3,NÃO,SIM,SIM,1
+3922238,2024-01-27,African Cup of Nations,2023,Nigeria,Cameroon,2,0,2,NÃO,SIM,NÃO,1
+3911310,2024-01-28,Liga F,2023/2024,Sevilla FC,SD Eibar,3,0,3,NÃO,SIM,SIM,1
+3911311,2024-01-28,Liga F,2023/2024,Real Sociedad de Fútbol,Madrid CFF,1,1,2,SIM,SIM,NÃO,X
+3911312,2024-01-28,Liga F,2023/2024,Levante UD Femenino,Granada W,2,2,4,SIM,SIM,SIM,X
+3911315,2024-01-28,Liga F,2023/2024,Real Betis Balompié,Barcelona WFC,0,6,6,NÃO,SIM,SIM,2
+3912188,2024-01-28,Frauen Bundesliga,2023/2024,Duisburg WFC,Nürnberg W,1,2,3,SIM,SIM,SIM,2
+3912193,2024-01-28,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,Köln,1,0,1,NÃO,NÃO,NÃO,1
+3912532,2024-01-28,Serie A Women,2023/2024,Como W,Sassuolo W,0,1,1,NÃO,NÃO,NÃO,2
+3912535,2024-01-28,Serie A Women,2023/2024,Pomigliano,AC Milan W,0,0,0,NÃO,NÃO,NÃO,X
+3913124,2024-01-28,FA Women's Super League,2023/2024,Bristol City WFC,West Ham United LFC,1,2,3,SIM,SIM,SIM,2
+3913125,2024-01-28,FA Women's Super League,2023/2024,Liverpool WFC,Arsenal WFC,0,2,2,NÃO,SIM,NÃO,2
+3913126,2024-01-28,FA Women's Super League,2023/2024,Tottenham Hotspur Women,Manchester City WFC,0,2,2,NÃO,SIM,NÃO,2
+3913127,2024-01-28,FA Women's Super League,2023/2024,Manchester United W,Aston Villa W,2,1,3,SIM,SIM,SIM,1
+3913128,2024-01-28,FA Women's Super League,2023/2024,Everton LFC,Leicester City WFC,0,1,1,NÃO,NÃO,NÃO,2
+3922239,2024-01-28,African Cup of Nations,2023,Equatorial Guinea,Guinea,0,1,1,NÃO,NÃO,NÃO,2
+3922240,2024-01-28,African Cup of Nations,2023,Egypt,Congo DR,1,1,2,SIM,SIM,NÃO,X
+3912192,2024-01-29,Frauen Bundesliga,2023/2024,SGS Essen 19/68,VfL Wolfsburg WFC,1,3,4,SIM,SIM,SIM,2
+3912533,2024-01-29,Serie A Women,2023/2024,Juventus W,Fiorentina W,2,2,4,SIM,SIM,SIM,X
+3922241,2024-01-29,African Cup of Nations,2023,Cape Verde Islands,Mauritania,1,0,1,NÃO,NÃO,NÃO,1
+3922242,2024-01-29,African Cup of Nations,2023,Senegal,Côte d'Ivoire,1,1,2,SIM,SIM,NÃO,X
+3922243,2024-01-30,African Cup of Nations,2023,Morocco,South Africa,0,2,2,NÃO,SIM,NÃO,2
+3922244,2024-01-30,African Cup of Nations,2023,Mali,Burkina Faso,2,1,3,SIM,SIM,SIM,1
+3912198,2024-02-02,Frauen Bundesliga,2023/2024,Duisburg WFC,Hoffenheim W,0,2,2,NÃO,SIM,NÃO,2
+3922321,2024-02-02,African Cup of Nations,2023,Nigeria,Angola,1,0,1,NÃO,NÃO,NÃO,1
+3922356,2024-02-02,African Cup of Nations,2023,Congo DR,Guinea,3,1,4,SIM,SIM,SIM,1
+3895220,2024-02-03,1. Bundesliga,2023/2024,Darmstadt 98,Bayer Leverkusen,0,2,2,NÃO,SIM,NÃO,2
+3911471,2024-02-03,Liga F,2023/2024,Atletico Madrid W,Levante UD Femenino,0,1,1,NÃO,NÃO,NÃO,2
+3911473,2024-02-03,Liga F,2023/2024,Madrid CFF,Sevilla FC,3,3,6,SIM,SIM,SIM,X
+3911474,2024-02-03,Liga F,2023/2024,Real Madrid CF W,Valencia CF,7,1,8,SIM,SIM,SIM,1
+3911475,2024-02-03,Liga F,2023/2024,Villarreal,Real Betis Balompié,2,1,3,SIM,SIM,SIM,1
+3911477,2024-02-03,Liga F,2023/2024,Granada W,Athletic Club Bilbao,2,0,2,NÃO,SIM,NÃO,1
+3912195,2024-02-03,Frauen Bundesliga,2023/2024,RB Leipzig W,Köln,2,1,3,SIM,SIM,SIM,1
+3912199,2024-02-03,Frauen Bundesliga,2023/2024,SV Werder Bremen,Nürnberg W,4,0,4,NÃO,SIM,SIM,1
+3912537,2024-02-03,Serie A Women,2023/2024,Sassuolo W,Napoli W,2,0,2,NÃO,SIM,NÃO,1
+3912539,2024-02-03,Serie A Women,2023/2024,AC Milan W,Fiorentina W,2,2,4,SIM,SIM,SIM,X
+3912555,2024-02-03,Serie A Women,2023/2024,FC Internazionale Milano W,Como W,2,3,5,SIM,SIM,SIM,2
+3913129,2024-02-03,FA Women's Super League,2023/2024,Aston Villa W,Bristol City WFC,2,2,4,SIM,SIM,SIM,X
+3922658,2024-02-03,African Cup of Nations,2023,Cape Verde Islands,South Africa,0,0,0,NÃO,NÃO,NÃO,X
+3922659,2024-02-03,African Cup of Nations,2023,Mali,Côte d'Ivoire,1,2,3,SIM,SIM,SIM,2
+3911472,2024-02-04,Liga F,2023/2024,Barcelona WFC,CD Sporting de Huelva,4,0,4,NÃO,SIM,SIM,1
+3911476,2024-02-04,Liga F,2023/2024,SD Eibar,Real Sociedad de Fútbol,0,2,2,NÃO,SIM,NÃO,2
+3911478,2024-02-04,Liga F,2023/2024,Costa Adeje Tenerife,FC Levante Badalona,1,1,2,SIM,SIM,NÃO,X
+3912194,2024-02-04,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,SGS Essen 19/68,1,0,1,NÃO,NÃO,NÃO,1
+3912197,2024-02-04,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,VfL Wolfsburg WFC,1,1,2,SIM,SIM,NÃO,X
+3912538,2024-02-04,Serie A Women,2023/2024,AS Roma W,Juventus W,3,1,4,SIM,SIM,SIM,1
+3912556,2024-02-04,Serie A Women,2023/2024,Sampdoria W,Pomigliano,1,0,1,NÃO,NÃO,NÃO,1
+3913130,2024-02-04,FA Women's Super League,2023/2024,West Ham United LFC,Arsenal WFC,2,1,3,SIM,SIM,SIM,1
+3913131,2024-02-04,FA Women's Super League,2023/2024,Liverpool WFC,Tottenham Hotspur Women,1,1,2,SIM,SIM,NÃO,X
+3913132,2024-02-04,FA Women's Super League,2023/2024,Manchester City WFC,Leicester City WFC,2,0,2,NÃO,SIM,NÃO,1
+3913133,2024-02-04,FA Women's Super League,2023/2024,Manchester United W,Brighton & Hove Albion WFC,2,0,2,NÃO,SIM,NÃO,1
+3913134,2024-02-04,FA Women's Super League,2023/2024,Chelsea FCW,Everton LFC,3,0,3,NÃO,SIM,SIM,1
+3912196,2024-02-05,Frauen Bundesliga,2023/2024,Bayern München W,SC Freiburg,4,0,4,NÃO,SIM,SIM,1
+3922837,2024-02-07,African Cup of Nations,2023,Nigeria,South Africa,1,1,2,SIM,SIM,NÃO,X
+3922838,2024-02-07,African Cup of Nations,2023,Côte d'Ivoire,Congo DR,1,0,1,NÃO,NÃO,NÃO,1
+3912204,2024-02-09,Frauen Bundesliga,2023/2024,SGS Essen 19/68,RB Leipzig W,4,4,8,SIM,SIM,SIM,X
+3895232,2024-02-10,1. Bundesliga,2023/2024,Bayer Leverkusen,Bayern Munich,3,0,3,NÃO,SIM,SIM,1
+3911479,2024-02-10,Liga F,2023/2024,Valencia CF,Villarreal,0,1,1,NÃO,NÃO,NÃO,2
+3911480,2024-02-10,Liga F,2023/2024,FC Levante Badalona,SD Eibar,1,1,2,SIM,SIM,NÃO,X
+3911482,2024-02-10,Liga F,2023/2024,Sevilla FC,Barcelona WFC,0,3,3,NÃO,SIM,SIM,2
+3912201,2024-02-10,Frauen Bundesliga,2023/2024,Hoffenheim W,SV Werder Bremen,1,1,2,SIM,SIM,NÃO,X
+3912203,2024-02-10,Frauen Bundesliga,2023/2024,Köln,Bayern München W,0,5,5,NÃO,SIM,SIM,2
+3912541,2024-02-10,Serie A Women,2023/2024,Sassuolo W,AC Milan W,1,0,1,NÃO,NÃO,NÃO,1
+3912543,2024-02-10,Serie A Women,2023/2024,Napoli W,AS Roma W,0,1,1,NÃO,NÃO,NÃO,2
+3923880,2024-02-10,African Cup of Nations,2023,South Africa,Congo DR,0,0,0,NÃO,NÃO,NÃO,X
+3911481,2024-02-11,Liga F,2023/2024,Real Sociedad de Fútbol,Granada W,1,1,2,SIM,SIM,NÃO,X
+3911483,2024-02-11,Liga F,2023/2024,CD Sporting de Huelva,Athletic Club Bilbao,1,2,3,SIM,SIM,SIM,2
+3911484,2024-02-11,Liga F,2023/2024,Real Betis Balompié,Real Madrid CF W,1,4,5,SIM,SIM,SIM,2
+3911485,2024-02-11,Liga F,2023/2024,Levante UD Femenino,Costa Adeje Tenerife,1,0,1,NÃO,NÃO,NÃO,1
+3911486,2024-02-11,Liga F,2023/2024,Atletico Madrid W,Madrid CFF,1,1,2,SIM,SIM,NÃO,X
+3912200,2024-02-11,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,Eintracht Frankfurt W,3,0,3,NÃO,SIM,SIM,1
+3912202,2024-02-11,Frauen Bundesliga,2023/2024,SC Freiburg,Duisburg WFC,1,1,2,SIM,SIM,NÃO,X
+3912540,2024-02-11,Serie A Women,2023/2024,Juventus W,Como W,5,0,5,NÃO,SIM,SIM,1
+3912542,2024-02-11,Serie A Women,2023/2024,Pomigliano,FC Internazionale Milano W,2,6,8,SIM,SIM,SIM,2
+3912544,2024-02-11,Serie A Women,2023/2024,Fiorentina W,Sampdoria W,2,1,3,SIM,SIM,SIM,1
+3923881,2024-02-11,African Cup of Nations,2023,Nigeria,Côte d'Ivoire,1,2,3,SIM,SIM,SIM,2
+3912205,2024-02-12,Frauen Bundesliga,2023/2024,Nürnberg W,TSV Bayer 04 Leverkusen,1,2,3,SIM,SIM,SIM,2
+3912549,2024-02-13,Serie A Women,2023/2024,AS Roma W,Sassuolo W,3,0,3,NÃO,SIM,SIM,1
+3911306,2024-02-14,Liga F,2023/2024,Barcelona WFC,Levante UD Femenino,1,1,2,SIM,SIM,NÃO,X
+3911307,2024-02-14,Liga F,2023/2024,Atletico Madrid W,Real Madrid CF W,1,1,2,SIM,SIM,NÃO,X
+3912545,2024-02-14,Serie A Women,2023/2024,Como W,Fiorentina W,0,1,1,NÃO,NÃO,NÃO,2
+3912546,2024-02-14,Serie A Women,2023/2024,FC Internazionale Milano W,Juventus W,0,2,2,NÃO,SIM,NÃO,2
+3912547,2024-02-14,Serie A Women,2023/2024,Sampdoria W,AC Milan W,1,3,4,SIM,SIM,SIM,2
+3912548,2024-02-15,Serie A Women,2023/2024,Napoli W,Pomigliano,2,0,2,NÃO,SIM,NÃO,1
+3912210,2024-02-16,Frauen Bundesliga,2023/2024,RB Leipzig W,Eintracht Frankfurt W,2,1,3,SIM,SIM,SIM,1
+3913138,2024-02-16,FA Women's Super League,2023/2024,Chelsea FCW,Manchester City WFC,0,1,1,NÃO,NÃO,NÃO,2
+3895244,2024-02-17,1. Bundesliga,2023/2024,FC Heidenheim,Bayer Leverkusen,1,2,3,SIM,SIM,SIM,2
+3911488,2024-02-17,Liga F,2023/2024,Athletic Club Bilbao,Real Betis Balompié,1,0,1,NÃO,NÃO,NÃO,1
+3911490,2024-02-17,Liga F,2023/2024,Granada W,Sevilla FC,2,2,4,SIM,SIM,SIM,X
+3911493,2024-02-17,Liga F,2023/2024,Villarreal,Real Sociedad de Fútbol,1,1,2,SIM,SIM,NÃO,X
+3911494,2024-02-17,Liga F,2023/2024,CD Sporting de Huelva,Valencia CF,1,3,4,SIM,SIM,SIM,2
+3912206,2024-02-17,Frauen Bundesliga,2023/2024,SV Werder Bremen,SC Freiburg,0,3,3,NÃO,SIM,SIM,2
+3912207,2024-02-17,Frauen Bundesliga,2023/2024,Nürnberg W,VfL Wolfsburg WFC,1,9,10,SIM,SIM,SIM,2
+3912551,2024-02-17,Serie A Women,2023/2024,Fiorentina W,AS Roma W,0,1,1,NÃO,NÃO,NÃO,2
+3912552,2024-02-17,Serie A Women,2023/2024,Sassuolo W,Sampdoria W,2,0,2,NÃO,SIM,NÃO,1
+3913135,2024-02-17,FA Women's Super League,2023/2024,Arsenal WFC,Manchester United W,3,1,4,SIM,SIM,SIM,1
+3911487,2024-02-18,Liga F,2023/2024,Madrid CFF,FC Levante Badalona,2,1,3,SIM,SIM,SIM,1
+3911489,2024-02-18,Liga F,2023/2024,Barcelona WFC,Atletico Madrid W,2,0,2,NÃO,SIM,NÃO,1
+3911491,2024-02-18,Liga F,2023/2024,Real Madrid CF W,Costa Adeje Tenerife,2,1,3,SIM,SIM,SIM,1
+3911492,2024-02-18,Liga F,2023/2024,SD Eibar,Levante UD Femenino,0,0,0,NÃO,NÃO,NÃO,X
+3912208,2024-02-18,Frauen Bundesliga,2023/2024,Duisburg WFC,Köln,0,0,0,NÃO,NÃO,NÃO,X
+3912209,2024-02-18,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,Hoffenheim W,1,2,3,SIM,SIM,SIM,2
+3912211,2024-02-18,Frauen Bundesliga,2023/2024,Bayern München W,SGS Essen 19/68,2,0,2,NÃO,SIM,NÃO,1
+3912550,2024-02-18,Serie A Women,2023/2024,Pomigliano,Como W,3,4,7,SIM,SIM,SIM,2
+3912553,2024-02-18,Serie A Women,2023/2024,Juventus W,Napoli W,4,1,5,SIM,SIM,SIM,1
+3912554,2024-02-18,Serie A Women,2023/2024,AC Milan W,FC Internazionale Milano W,2,1,3,SIM,SIM,SIM,1
+3913136,2024-02-18,FA Women's Super League,2023/2024,Everton LFC,West Ham United LFC,2,0,2,NÃO,SIM,NÃO,1
+3913137,2024-02-18,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,Liverpool WFC,0,1,1,NÃO,NÃO,NÃO,2
+3913139,2024-02-18,FA Women's Super League,2023/2024,Tottenham Hotspur Women,Aston Villa W,1,2,3,SIM,SIM,SIM,2
+3913140,2024-02-18,FA Women's Super League,2023/2024,Leicester City WFC,Bristol City WFC,5,2,7,SIM,SIM,SIM,1
+3895250,2024-02-23,1. Bundesliga,2023/2024,Bayer Leverkusen,FSV Mainz 05,2,1,3,SIM,SIM,SIM,1
+3913143,2024-03-02,FA Women's Super League,2023/2024,Manchester City WFC,Everton LFC,2,1,3,SIM,SIM,SIM,1
+3895258,2024-03-03,1. Bundesliga,2023/2024,FC Köln,Bayer Leverkusen,0,2,2,NÃO,SIM,NÃO,2
+3913141,2024-03-03,FA Women's Super League,2023/2024,Aston Villa W,Liverpool WFC,1,4,5,SIM,SIM,SIM,2
+3913142,2024-03-03,FA Women's Super League,2023/2024,Arsenal WFC,Tottenham Hotspur Women,1,0,1,NÃO,NÃO,NÃO,1
+3913144,2024-03-03,FA Women's Super League,2023/2024,West Ham United LFC,Manchester United W,1,1,2,SIM,SIM,NÃO,X
+3913145,2024-03-03,FA Women's Super League,2023/2024,Leicester City WFC,Chelsea FCW,0,4,4,NÃO,SIM,SIM,2
+3913146,2024-03-03,FA Women's Super League,2023/2024,Bristol City WFC,Brighton & Hove Albion WFC,3,7,10,SIM,SIM,SIM,2
+3912214,2024-03-08,Frauen Bundesliga,2023/2024,SGS Essen 19/68,Duisburg WFC,4,1,5,SIM,SIM,SIM,1
+3911495,2024-03-09,Liga F,2023/2024,Madrid CFF,SD Eibar,1,2,3,SIM,SIM,SIM,2
+3911499,2024-03-09,Liga F,2023/2024,FC Levante Badalona,Granada W,1,2,3,SIM,SIM,SIM,2
+3911501,2024-03-09,Liga F,2023/2024,Sevilla FC,Real Madrid CF W,0,1,1,NÃO,NÃO,NÃO,2
+3911502,2024-03-09,Liga F,2023/2024,Costa Adeje Tenerife,Villarreal,1,1,2,SIM,SIM,NÃO,X
+3912215,2024-03-09,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,Bayern München W,1,2,3,SIM,SIM,SIM,2
+3912217,2024-03-09,Frauen Bundesliga,2023/2024,Hoffenheim W,Nürnberg W,2,0,2,NÃO,SIM,NÃO,1
+3895266,2024-03-10,1. Bundesliga,2023/2024,Bayer Leverkusen,Wolfsburg,2,0,2,NÃO,SIM,NÃO,1
+3911496,2024-03-10,Liga F,2023/2024,Atletico Madrid W,CD Sporting de Huelva,1,0,1,NÃO,NÃO,NÃO,1
+3911497,2024-03-10,Liga F,2023/2024,Levante UD Femenino,Athletic Club Bilbao,1,2,3,SIM,SIM,SIM,2
+3911498,2024-03-10,Liga F,2023/2024,Real Sociedad de Fútbol,Barcelona WFC,1,7,8,SIM,SIM,SIM,2
+3911500,2024-03-10,Liga F,2023/2024,Valencia CF,Real Betis Balompié,2,2,4,SIM,SIM,SIM,X
+3912212,2024-03-10,Frauen Bundesliga,2023/2024,SC Freiburg,TSV Bayer 04 Leverkusen,0,0,0,NÃO,NÃO,NÃO,X
+3912213,2024-03-10,Frauen Bundesliga,2023/2024,Köln,SV Werder Bremen,2,1,3,SIM,SIM,SIM,1
+3912216,2024-03-11,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,RB Leipzig W,4,0,4,NÃO,SIM,SIM,1
+3912219,2024-03-15,Frauen Bundesliga,2023/2024,Hoffenheim W,VfL Wolfsburg WFC,2,1,3,SIM,SIM,SIM,1
+3913152,2024-03-15,FA Women's Super League,2023/2024,Chelsea FCW,Arsenal WFC,3,1,4,SIM,SIM,SIM,1
+3911507,2024-03-16,Liga F,2023/2024,Sevilla FC,FC Levante Badalona,3,0,3,NÃO,SIM,SIM,1
+3911508,2024-03-16,Liga F,2023/2024,CD Sporting de Huelva,Levante UD Femenino,1,1,2,SIM,SIM,NÃO,X
+3911509,2024-03-16,Liga F,2023/2024,Villarreal,Madrid CFF,1,4,5,SIM,SIM,SIM,2
+3911510,2024-03-16,Liga F,2023/2024,Real Madrid CF W,SD Eibar,1,0,1,NÃO,NÃO,NÃO,1
+3912218,2024-03-16,Frauen Bundesliga,2023/2024,Bayern München W,RB Leipzig W,5,0,5,NÃO,SIM,SIM,1
+3912221,2024-03-16,Frauen Bundesliga,2023/2024,SV Werder Bremen,SGS Essen 19/68,0,0,0,NÃO,NÃO,NÃO,X
+3913147,2024-03-16,FA Women's Super League,2023/2024,Everton LFC,Aston Villa W,1,2,3,SIM,SIM,SIM,2
+3928984,2024-03-16,Serie A Women,2023/2024,Pomigliano,Sampdoria W,0,5,5,NÃO,SIM,SIM,2
+3928985,2024-03-16,Serie A Women,2023/2024,Sassuolo W,Fiorentina W,1,0,1,NÃO,NÃO,NÃO,1
+3895275,2024-03-17,1. Bundesliga,2023/2024,Freiburg,Bayer Leverkusen,2,3,5,SIM,SIM,SIM,2
+3911503,2024-03-17,Liga F,2023/2024,Athletic Club Bilbao,Valencia CF,2,0,2,NÃO,SIM,NÃO,1
+3911504,2024-03-17,Liga F,2023/2024,Barcelona WFC,Costa Adeje Tenerife,7,0,7,NÃO,SIM,SIM,1
+3911505,2024-03-17,Liga F,2023/2024,Real Betis Balompié,Real Sociedad de Fútbol,0,0,0,NÃO,NÃO,NÃO,X
+3911506,2024-03-17,Liga F,2023/2024,Granada W,Atletico Madrid W,0,1,1,NÃO,NÃO,NÃO,2
+3912222,2024-03-17,Frauen Bundesliga,2023/2024,Nürnberg W,SC Freiburg,0,0,0,NÃO,NÃO,NÃO,X
+3912223,2024-03-17,Frauen Bundesliga,2023/2024,Duisburg WFC,Eintracht Frankfurt W,1,2,3,SIM,SIM,SIM,2
+3913148,2024-03-17,FA Women's Super League,2023/2024,Liverpool WFC,West Ham United LFC,3,1,4,SIM,SIM,SIM,1
+3913149,2024-03-17,FA Women's Super League,2023/2024,Tottenham Hotspur Women,Leicester City WFC,1,0,1,NÃO,NÃO,NÃO,1
+3913150,2024-03-17,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,Manchester City WFC,1,4,5,SIM,SIM,SIM,2
+3913151,2024-03-17,FA Women's Super League,2023/2024,Manchester United W,Bristol City WFC,2,0,2,NÃO,SIM,NÃO,1
+3928986,2024-03-17,Serie A Women,2023/2024,FC Internazionale Milano W,Juventus W,3,3,6,SIM,SIM,SIM,X
+3928987,2024-03-17,Serie A Women,2023/2024,Como W,Napoli W,1,1,2,SIM,SIM,NÃO,X
+3912220,2024-03-18,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,Köln,2,0,2,NÃO,SIM,NÃO,1
+3912227,2024-03-22,Frauen Bundesliga,2023/2024,SC Freiburg,Hoffenheim W,2,4,6,SIM,SIM,SIM,2
+3911513,2024-03-23,Liga F,2023/2024,Real Sociedad de Fútbol,Athletic Club Bilbao,0,1,1,NÃO,NÃO,NÃO,2
+3911516,2024-03-23,Liga F,2023/2024,Valencia CF,Granada W,4,1,5,SIM,SIM,SIM,1
+3911517,2024-03-23,Liga F,2023/2024,Levante UD Femenino,Real Betis Balompié,7,0,7,NÃO,SIM,SIM,1
+3911518,2024-03-23,Liga F,2023/2024,Costa Adeje Tenerife,Sevilla FC,5,0,5,NÃO,SIM,SIM,1
+3912224,2024-03-23,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,Bayern München W,0,4,4,NÃO,SIM,SIM,2
+3912226,2024-03-23,Frauen Bundesliga,2023/2024,Köln,Nürnberg W,3,4,7,SIM,SIM,SIM,2
+3913155,2024-03-23,FA Women's Super League,2023/2024,Manchester City WFC,Manchester United W,3,1,4,SIM,SIM,SIM,1
+3928988,2024-03-23,Serie A Women,2023/2024,Sampdoria W,Como W,1,0,1,NÃO,NÃO,NÃO,1
+3928989,2024-03-23,Serie A Women,2023/2024,AS Roma W,Sassuolo W,3,0,3,NÃO,SIM,SIM,1
+3911511,2024-03-24,Liga F,2023/2024,FC Levante Badalona,Villarreal,1,1,2,SIM,SIM,NÃO,X
+3911512,2024-03-24,Liga F,2023/2024,Madrid CFF,CD Sporting de Huelva,2,1,3,SIM,SIM,SIM,1
+3911514,2024-03-24,Liga F,2023/2024,SD Eibar,Atletico Madrid W,1,1,2,SIM,SIM,NÃO,X
+3911515,2024-03-24,Liga F,2023/2024,Real Madrid CF W,Barcelona WFC,0,3,3,NÃO,SIM,SIM,2
+3912225,2024-03-24,Frauen Bundesliga,2023/2024,SGS Essen 19/68,TSV Bayer 04 Leverkusen,0,0,0,NÃO,NÃO,NÃO,X
+3912228,2024-03-24,Frauen Bundesliga,2023/2024,RB Leipzig W,Duisburg WFC,3,0,3,NÃO,SIM,SIM,1
+3913153,2024-03-24,FA Women's Super League,2023/2024,Everton LFC,Liverpool WFC,0,0,0,NÃO,NÃO,NÃO,X
+3913154,2024-03-24,FA Women's Super League,2023/2024,Bristol City WFC,Tottenham Hotspur Women,0,1,1,NÃO,NÃO,NÃO,2
+3913156,2024-03-24,FA Women's Super League,2023/2024,Aston Villa W,Arsenal WFC,1,3,4,SIM,SIM,SIM,2
+3913157,2024-03-24,FA Women's Super League,2023/2024,Leicester City WFC,Brighton & Hove Albion WFC,2,3,5,SIM,SIM,SIM,2
+3913158,2024-03-24,FA Women's Super League,2023/2024,West Ham United LFC,Chelsea FCW,0,2,2,NÃO,SIM,NÃO,2
+3928990,2024-03-24,Serie A Women,2023/2024,Fiorentina W,FC Internazionale Milano W,0,3,3,NÃO,SIM,SIM,2
+3928991,2024-03-24,Serie A Women,2023/2024,AC Milan W,Pomigliano,4,0,4,NÃO,SIM,SIM,1
+3912229,2024-03-25,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,SV Werder Bremen,2,0,2,NÃO,SIM,NÃO,1
+3928992,2024-03-29,Serie A Women,2023/2024,FC Internazionale Milano W,AS Roma W,1,2,3,SIM,SIM,SIM,2
+3895286,2024-03-30,1. Bundesliga,2023/2024,Bayer Leverkusen,Hoffenheim,2,1,3,SIM,SIM,SIM,1
+3911520,2024-03-30,Liga F,2023/2024,Atletico Madrid W,Valencia CF,1,0,1,NÃO,NÃO,NÃO,1
+3911522,2024-03-30,Liga F,2023/2024,Real Betis Balompié,SD Eibar,0,0,0,NÃO,NÃO,NÃO,X
+3911525,2024-03-30,Liga F,2023/2024,Villarreal,Real Madrid CF W,0,2,2,NÃO,SIM,NÃO,2
+3911526,2024-03-30,Liga F,2023/2024,Sevilla FC,Real Sociedad de Fútbol,4,2,6,SIM,SIM,SIM,1
+3913159,2024-03-30,FA Women's Super League,2023/2024,Aston Villa W,Leicester City WFC,2,2,4,SIM,SIM,SIM,X
+3913162,2024-03-30,FA Women's Super League,2023/2024,Liverpool WFC,Manchester City WFC,1,4,5,SIM,SIM,SIM,2
+3928993,2024-03-30,Serie A Women,2023/2024,Como W,AC Milan W,1,4,5,SIM,SIM,SIM,2
+3928994,2024-03-30,Serie A Women,2023/2024,Juventus W,Fiorentina W,4,0,4,NÃO,SIM,SIM,1
+3928995,2024-03-30,Serie A Women,2023/2024,Napoli W,Sampdoria W,2,0,2,NÃO,SIM,NÃO,1
+3911519,2024-03-31,Liga F,2023/2024,Athletic Club Bilbao,FC Levante Badalona,4,1,5,SIM,SIM,SIM,1
+3911521,2024-03-31,Liga F,2023/2024,Granada W,Madrid CFF,3,0,3,NÃO,SIM,SIM,1
+3911523,2024-03-31,Liga F,2023/2024,CD Sporting de Huelva,Costa Adeje Tenerife,1,2,3,SIM,SIM,SIM,2
+3911524,2024-03-31,Liga F,2023/2024,Levante UD Femenino,Barcelona WFC,0,5,5,NÃO,SIM,SIM,2
+3913161,2024-03-31,FA Women's Super League,2023/2024,Manchester United W,Everton LFC,4,1,5,SIM,SIM,SIM,1
+3913164,2024-03-31,FA Women's Super League,2023/2024,West Ham United LFC,Brighton & Hove Albion WFC,0,0,0,NÃO,NÃO,NÃO,X
+3895292,2024-04-06,1. Bundesliga,2023/2024,Union Berlin,Bayer Leverkusen,0,1,1,NÃO,NÃO,NÃO,2
+3912234,2024-04-12,Frauen Bundesliga,2023/2024,SV Werder Bremen,RB Leipzig W,1,1,2,SIM,SIM,NÃO,X
+3911528,2024-04-13,Liga F,2023/2024,Barcelona WFC,Villarreal,5,1,6,SIM,SIM,SIM,1
+3911529,2024-04-13,Liga F,2023/2024,Real Sociedad de Fútbol,CD Sporting de Huelva,1,1,2,SIM,SIM,NÃO,X
+3911530,2024-04-13,Liga F,2023/2024,SD Eibar,Sevilla FC,3,0,3,NÃO,SIM,SIM,1
+3911534,2024-04-13,Liga F,2023/2024,FC Levante Badalona,Real Betis Balompié,1,2,3,SIM,SIM,SIM,2
+3912231,2024-04-13,Frauen Bundesliga,2023/2024,SC Freiburg,VfL Wolfsburg WFC,1,4,5,SIM,SIM,SIM,2
+3912235,2024-04-13,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,Eintracht Frankfurt W,2,0,2,NÃO,SIM,NÃO,1
+3928998,2024-04-13,Serie A Women,2023/2024,Sassuolo W,FC Internazionale Milano W,2,1,3,SIM,SIM,SIM,1
+3895302,2024-04-14,1. Bundesliga,2023/2024,Bayer Leverkusen,Werder Bremen,5,0,5,NÃO,SIM,SIM,1
+3911527,2024-04-14,Liga F,2023/2024,Athletic Club Bilbao,Atletico Madrid W,1,0,1,NÃO,NÃO,NÃO,1
+3911531,2024-04-14,Liga F,2023/2024,Real Madrid CF W,Granada W,5,0,5,NÃO,SIM,SIM,1
+3911532,2024-04-14,Liga F,2023/2024,Valencia CF,Levante UD Femenino,1,1,2,SIM,SIM,NÃO,X
+3911533,2024-04-14,Liga F,2023/2024,Costa Adeje Tenerife,Madrid CFF,2,2,4,SIM,SIM,SIM,X
+3912230,2024-04-14,Frauen Bundesliga,2023/2024,Nürnberg W,SGS Essen 19/68,0,4,4,NÃO,SIM,SIM,2
+3912233,2024-04-14,Frauen Bundesliga,2023/2024,Duisburg WFC,Bayern München W,1,5,6,SIM,SIM,SIM,2
+3913160,2024-04-14,FA Women's Super League,2023/2024,Arsenal WFC,Bristol City WFC,5,0,5,NÃO,SIM,SIM,1
+3928996,2024-04-14,Serie A Women,2023/2024,AC Milan W,Napoli W,3,2,5,SIM,SIM,SIM,1
+3928999,2024-04-14,Serie A Women,2023/2024,Pomigliano,Como W,1,2,3,SIM,SIM,SIM,2
+3912232,2024-04-15,Frauen Bundesliga,2023/2024,Hoffenheim W,Köln,1,1,2,SIM,SIM,NÃO,X
+3928997,2024-04-15,Serie A Women,2023/2024,AS Roma W,Juventus W,2,1,3,SIM,SIM,SIM,1
+3913165,2024-04-17,FA Women's Super League,2023/2024,Chelsea FCW,Aston Villa W,3,0,3,NÃO,SIM,SIM,1
+3912240,2024-04-19,Frauen Bundesliga,2023/2024,RB Leipzig W,TSV Bayer 04 Leverkusen,1,0,1,NÃO,NÃO,NÃO,1
+3913166,2024-04-19,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,Everton LFC,1,2,3,SIM,SIM,SIM,2
+3911536,2024-04-20,Liga F,2023/2024,Granada W,Costa Adeje Tenerife,2,1,3,SIM,SIM,SIM,1
+3911537,2024-04-20,Liga F,2023/2024,Levante UD Femenino,Real Madrid CF W,2,4,6,SIM,SIM,SIM,2
+3911538,2024-04-20,Liga F,2023/2024,Madrid CFF,Athletic Club Bilbao,2,1,3,SIM,SIM,SIM,1
+3911541,2024-04-20,Liga F,2023/2024,CD Sporting de Huelva,SD Eibar,0,1,1,NÃO,NÃO,NÃO,2
+3912236,2024-04-20,Frauen Bundesliga,2023/2024,SGS Essen 19/68,Hoffenheim W,2,1,3,SIM,SIM,SIM,1
+3912241,2024-04-20,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,Nürnberg W,4,1,5,SIM,SIM,SIM,1
+3913170,2024-04-20,FA Women's Super League,2023/2024,Bristol City WFC,Liverpool WFC,0,1,1,NÃO,NÃO,NÃO,2
+3929000,2024-04-20,Serie A Women,2023/2024,Fiorentina W,AS Roma W,0,0,0,NÃO,NÃO,NÃO,X
+3929003,2024-04-20,Serie A Women,2023/2024,Juventus W,Sassuolo W,2,1,3,SIM,SIM,SIM,1
+3895309,2024-04-21,1. Bundesliga,2023/2024,Borussia Dortmund,Bayer Leverkusen,1,1,2,SIM,SIM,NÃO,X
+3911535,2024-04-21,Liga F,2023/2024,Atletico Madrid W,Real Betis Balompié,5,1,6,SIM,SIM,SIM,1
+3911540,2024-04-21,Liga F,2023/2024,Valencia CF,Real Sociedad de Fútbol,3,0,3,NÃO,SIM,SIM,1
+3911542,2024-04-21,Liga F,2023/2024,Villarreal,Sevilla FC,1,2,3,SIM,SIM,SIM,2
+3912237,2024-04-21,Frauen Bundesliga,2023/2024,Duisburg WFC,VfL Wolfsburg WFC,1,4,5,SIM,SIM,SIM,2
+3912238,2024-04-21,Frauen Bundesliga,2023/2024,Köln,SC Freiburg,2,0,2,NÃO,SIM,NÃO,1
+3913167,2024-04-21,FA Women's Super League,2023/2024,Manchester United W,Tottenham Hotspur Women,2,2,4,SIM,SIM,SIM,X
+3913168,2024-04-21,FA Women's Super League,2023/2024,Manchester City WFC,West Ham United LFC,5,0,5,NÃO,SIM,SIM,1
+3913169,2024-04-21,FA Women's Super League,2023/2024,Arsenal WFC,Leicester City WFC,3,0,3,NÃO,SIM,SIM,1
+3929001,2024-04-21,Serie A Women,2023/2024,Sampdoria W,AC Milan W,1,3,4,SIM,SIM,SIM,2
+3929002,2024-04-21,Serie A Women,2023/2024,Napoli W,Pomigliano,1,1,2,SIM,SIM,NÃO,X
+3912239,2024-04-22,Frauen Bundesliga,2023/2024,Bayern München W,SV Werder Bremen,3,0,3,NÃO,SIM,SIM,1
+3911539,2024-04-24,Liga F,2023/2024,FC Levante Badalona,Barcelona WFC,2,4,6,SIM,SIM,SIM,2
+3929004,2024-04-26,Serie A Women,2023/2024,Juventus W,FC Internazionale Milano W,0,2,2,NÃO,SIM,NÃO,2
+3895320,2024-04-27,1. Bundesliga,2023/2024,Bayer Leverkusen,VfB Stuttgart,2,2,4,SIM,SIM,SIM,X
+3911544,2024-04-27,Liga F,2023/2024,Real Betis Balompié,CD Sporting de Huelva,3,1,4,SIM,SIM,SIM,1
+3911545,2024-04-27,Liga F,2023/2024,Costa Adeje Tenerife,Valencia CF,1,0,1,NÃO,NÃO,NÃO,1
+3911549,2024-04-27,Liga F,2023/2024,Villarreal,Granada W,1,2,3,SIM,SIM,SIM,2
+3911550,2024-04-27,Liga F,2023/2024,Sevilla FC,Levante UD Femenino,1,3,4,SIM,SIM,SIM,2
+3929005,2024-04-27,Serie A Women,2023/2024,Fiorentina W,Sassuolo W,4,4,8,SIM,SIM,SIM,X
+3929006,2024-04-27,Serie A Women,2023/2024,Sampdoria W,Pomigliano,2,2,4,SIM,SIM,SIM,X
+3929007,2024-04-27,Serie A Women,2023/2024,Napoli W,Como W,1,1,2,SIM,SIM,NÃO,X
+3911546,2024-04-28,Liga F,2023/2024,SD Eibar,Athletic Club Bilbao,0,2,2,NÃO,SIM,NÃO,2
+3911547,2024-04-28,Liga F,2023/2024,Real Sociedad de Fútbol,Atletico Madrid W,0,2,2,NÃO,SIM,NÃO,2
+3911548,2024-04-28,Liga F,2023/2024,Real Madrid CF W,FC Levante Badalona,2,1,3,SIM,SIM,SIM,1
+3913171,2024-04-28,FA Women's Super League,2023/2024,Leicester City WFC,Manchester United W,0,1,1,NÃO,NÃO,NÃO,2
+3913172,2024-04-28,FA Women's Super League,2023/2024,Tottenham Hotspur Women,Brighton & Hove Albion WFC,1,1,2,SIM,SIM,NÃO,X
+3913174,2024-04-28,FA Women's Super League,2023/2024,Bristol City WFC,Manchester City WFC,0,4,4,NÃO,SIM,SIM,2
+3913175,2024-04-28,FA Women's Super League,2023/2024,Aston Villa W,West Ham United LFC,1,1,2,SIM,SIM,NÃO,X
+3913176,2024-04-28,FA Women's Super League,2023/2024,Everton LFC,Arsenal WFC,1,1,2,SIM,SIM,NÃO,X
+3911543,2024-05-01,Liga F,2023/2024,Barcelona WFC,Madrid CFF,8,0,8,NÃO,SIM,SIM,1
+3913173,2024-05-01,FA Women's Super League,2023/2024,Liverpool WFC,Chelsea FCW,4,3,7,SIM,SIM,SIM,1
+3929008,2024-05-01,Serie A Women,2023/2024,Sassuolo W,AS Roma W,5,6,11,SIM,SIM,SIM,2
+3929009,2024-05-01,Serie A Women,2023/2024,Pomigliano,AC Milan W,2,2,4,SIM,SIM,SIM,X
+3929010,2024-05-01,Serie A Women,2023/2024,Como W,Sampdoria W,3,1,4,SIM,SIM,SIM,1
+3929011,2024-05-01,Serie A Women,2023/2024,FC Internazionale Milano W,Fiorentina W,2,2,4,SIM,SIM,SIM,X
+3912245,2024-05-03,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,Köln,5,1,6,SIM,SIM,SIM,1
+3911551,2024-05-04,Liga F,2023/2024,Athletic Club Bilbao,Villarreal,1,0,1,NÃO,NÃO,NÃO,1
+3911552,2024-05-04,Liga F,2023/2024,Atletico Madrid W,Costa Adeje Tenerife,1,0,1,NÃO,NÃO,NÃO,1
+3911556,2024-05-04,Liga F,2023/2024,Granada W,Barcelona WFC,1,4,5,SIM,SIM,SIM,2
+3911558,2024-05-04,Liga F,2023/2024,Valencia CF,SD Eibar,0,2,2,NÃO,SIM,NÃO,2
+3912243,2024-05-04,Frauen Bundesliga,2023/2024,Hoffenheim W,Eintracht Frankfurt W,1,3,4,SIM,SIM,SIM,2
+3912247,2024-05-04,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,Bayern München W,1,2,3,SIM,SIM,SIM,2
+3913181,2024-05-04,FA Women's Super League,2023/2024,Everton LFC,Tottenham Hotspur Women,2,2,4,SIM,SIM,SIM,X
+3913182,2024-05-04,FA Women's Super League,2023/2024,Brighton & Hove Albion WFC,Aston Villa W,0,1,1,NÃO,NÃO,NÃO,2
+3895333,2024-05-05,1. Bundesliga,2023/2024,Eintracht Frankfurt,Bayer Leverkusen,1,5,6,SIM,SIM,SIM,2
+3911553,2024-05-05,Liga F,2023/2024,Levante UD Femenino,Real Sociedad de Fútbol,4,3,7,SIM,SIM,SIM,1
+3911554,2024-05-05,Liga F,2023/2024,Madrid CFF,Real Madrid CF W,0,1,1,NÃO,NÃO,NÃO,2
+3911555,2024-05-05,Liga F,2023/2024,Real Betis Balompié,Sevilla FC,1,1,2,SIM,SIM,NÃO,X
+3911557,2024-05-05,Liga F,2023/2024,CD Sporting de Huelva,FC Levante Badalona,1,2,3,SIM,SIM,SIM,2
+3912244,2024-05-05,Frauen Bundesliga,2023/2024,SC Freiburg,SGS Essen 19/68,0,1,1,NÃO,NÃO,NÃO,2
+3912246,2024-05-05,Frauen Bundesliga,2023/2024,SV Werder Bremen,Duisburg WFC,4,2,6,SIM,SIM,SIM,1
+3913177,2024-05-05,FA Women's Super League,2023/2024,Manchester City WFC,Arsenal WFC,1,2,3,SIM,SIM,SIM,2
+3913178,2024-05-05,FA Women's Super League,2023/2024,West Ham United LFC,Leicester City WFC,1,1,2,SIM,SIM,NÃO,X
+3913179,2024-05-05,FA Women's Super League,2023/2024,Liverpool WFC,Manchester United W,1,0,1,NÃO,NÃO,NÃO,1
+3913180,2024-05-05,FA Women's Super League,2023/2024,Chelsea FCW,Bristol City WFC,8,0,8,NÃO,SIM,SIM,1
+3929013,2024-05-05,Serie A Women,2023/2024,AC Milan W,Como W,1,0,1,NÃO,NÃO,NÃO,1
+3929014,2024-05-05,Serie A Women,2023/2024,Sampdoria W,Napoli W,2,0,2,NÃO,SIM,NÃO,1
+3929015,2024-05-05,Serie A Women,2023/2024,AS Roma W,FC Internazionale Milano W,4,3,7,SIM,SIM,SIM,1
+3912242,2024-05-06,Frauen Bundesliga,2023/2024,Nürnberg W,RB Leipzig W,0,1,1,NÃO,NÃO,NÃO,2
+3929012,2024-05-06,Serie A Women,2023/2024,Fiorentina W,Juventus W,0,2,2,NÃO,SIM,NÃO,2
+3911562,2024-05-10,Liga F,2023/2024,Barcelona WFC,Athletic Club Bilbao,7,0,7,NÃO,SIM,SIM,1
+3911566,2024-05-10,Liga F,2023/2024,Villarreal,SD Eibar,1,1,2,SIM,SIM,NÃO,X
+3912248,2024-05-10,Frauen Bundesliga,2023/2024,RB Leipzig W,Hoffenheim W,3,0,3,NÃO,SIM,SIM,1
+3911559,2024-05-11,Liga F,2023/2024,FC Levante Badalona,Levante UD Femenino,1,1,2,SIM,SIM,NÃO,X
+3911563,2024-05-11,Liga F,2023/2024,Real Madrid CF W,Atletico Madrid W,2,3,5,SIM,SIM,SIM,2
+3911564,2024-05-11,Liga F,2023/2024,Granada W,Real Betis Balompié,2,3,5,SIM,SIM,SIM,2
+3912249,2024-05-11,Frauen Bundesliga,2023/2024,SGS Essen 19/68,Köln,2,1,3,SIM,SIM,SIM,1
+3912251,2024-05-11,Frauen Bundesliga,2023/2024,Duisburg WFC,TSV Bayer 04 Leverkusen,1,3,4,SIM,SIM,SIM,2
+3895340,2024-05-12,1. Bundesliga,2023/2024,Bochum,Bayer Leverkusen,0,5,5,NÃO,SIM,SIM,2
+3911560,2024-05-12,Liga F,2023/2024,Madrid CFF,Valencia CF,6,1,7,SIM,SIM,SIM,1
+3911561,2024-05-12,Liga F,2023/2024,Sevilla FC,CD Sporting de Huelva,2,0,2,NÃO,SIM,NÃO,1
+3911565,2024-05-12,Liga F,2023/2024,Costa Adeje Tenerife,Real Sociedad de Fútbol,0,1,1,NÃO,NÃO,NÃO,2
+3912250,2024-05-12,Frauen Bundesliga,2023/2024,SV Werder Bremen,VfL Wolfsburg WFC,0,3,3,NÃO,SIM,SIM,2
+3912252,2024-05-12,Frauen Bundesliga,2023/2024,Bayern München W,Nürnberg W,4,0,4,NÃO,SIM,SIM,1
+3929016,2024-05-12,Serie A Women,2023/2024,Napoli W,AC Milan W,1,1,2,SIM,SIM,NÃO,X
+3929018,2024-05-12,Serie A Women,2023/2024,Como W,Pomigliano,2,0,2,NÃO,SIM,NÃO,1
+3929019,2024-05-12,Serie A Women,2023/2024,FC Internazionale Milano W,Sassuolo W,2,4,6,SIM,SIM,SIM,2
+3912253,2024-05-13,Frauen Bundesliga,2023/2024,Eintracht Frankfurt W,SC Freiburg,4,2,6,SIM,SIM,SIM,1
+3929017,2024-05-13,Serie A Women,2023/2024,Juventus W,AS Roma W,3,1,4,SIM,SIM,SIM,1
+3911629,2024-05-14,Liga F,2023/2024,SD Eibar,Barcelona WFC,0,4,4,NÃO,SIM,SIM,2
+3913163,2024-05-15,FA Women's Super League,2023/2024,Tottenham Hotspur Women,Chelsea FCW,0,1,1,NÃO,NÃO,NÃO,2
+3895348,2024-05-18,1. Bundesliga,2023/2024,Bayer Leverkusen,Augsburg,2,1,3,SIM,SIM,SIM,1
+3913183,2024-05-18,FA Women's Super League,2023/2024,Bristol City WFC,Everton LFC,0,4,4,NÃO,SIM,SIM,2
+3913184,2024-05-18,FA Women's Super League,2023/2024,Aston Villa W,Manchester City WFC,1,2,3,SIM,SIM,SIM,2
+3913185,2024-05-18,FA Women's Super League,2023/2024,Arsenal WFC,Brighton & Hove Albion WFC,5,0,5,NÃO,SIM,SIM,1
+3913186,2024-05-18,FA Women's Super League,2023/2024,Leicester City WFC,Liverpool WFC,0,4,4,NÃO,SIM,SIM,2
+3913187,2024-05-18,FA Women's Super League,2023/2024,Manchester United W,Chelsea FCW,0,6,6,NÃO,SIM,SIM,2
+3913188,2024-05-18,FA Women's Super League,2023/2024,Tottenham Hotspur Women,West Ham United LFC,3,1,4,SIM,SIM,SIM,1
+3929022,2024-05-18,Serie A Women,2023/2024,AC Milan W,Sampdoria W,3,1,4,SIM,SIM,SIM,1
+3929023,2024-05-18,Serie A Women,2023/2024,Sassuolo W,Juventus W,2,3,5,SIM,SIM,SIM,2
+3929020,2024-05-19,Serie A Women,2023/2024,AS Roma W,Fiorentina W,5,0,5,NÃO,SIM,SIM,1
+3929021,2024-05-19,Serie A Women,2023/2024,Pomigliano,Napoli W,3,1,4,SIM,SIM,SIM,1
+3912254,2024-05-20,Frauen Bundesliga,2023/2024,TSV Bayer 04 Leverkusen,SV Werder Bremen,2,3,5,SIM,SIM,SIM,2
+3912255,2024-05-20,Frauen Bundesliga,2023/2024,Nürnberg W,Duisburg WFC,2,1,3,SIM,SIM,SIM,1
+3912256,2024-05-20,Frauen Bundesliga,2023/2024,Hoffenheim W,Bayern München W,1,4,5,SIM,SIM,SIM,2
+3912257,2024-05-20,Frauen Bundesliga,2023/2024,Köln,Eintracht Frankfurt W,0,1,1,NÃO,NÃO,NÃO,2
+3912258,2024-05-20,Frauen Bundesliga,2023/2024,SC Freiburg,RB Leipzig W,2,1,3,SIM,SIM,SIM,1
+3912259,2024-05-20,Frauen Bundesliga,2023/2024,VfL Wolfsburg WFC,SGS Essen 19/68,6,0,6,NÃO,SIM,SIM,1
+3911625,2024-05-24,Liga F,2023/2024,Atletico Madrid W,FC Levante Badalona,3,1,4,SIM,SIM,SIM,1
+3911626,2024-05-24,Liga F,2023/2024,Athletic Club Bilbao,Costa Adeje Tenerife,4,1,5,SIM,SIM,SIM,1
+3911627,2024-05-25,Liga F,2023/2024,Levante UD Femenino,Villarreal,2,1,3,SIM,SIM,SIM,1
+3911630,2024-05-25,Liga F,2023/2024,CD Sporting de Huelva,Granada W,2,1,3,SIM,SIM,SIM,1
+3911628,2024-05-26,Liga F,2023/2024,Real Betis Balompié,Madrid CFF,0,0,0,NÃO,NÃO,NÃO,X
+3911631,2024-05-26,Liga F,2023/2024,Real Sociedad de Fútbol,Real Madrid CF W,1,2,3,SIM,SIM,SIM,2
+3911632,2024-05-26,Liga F,2023/2024,Valencia CF,Sevilla FC,3,1,4,SIM,SIM,SIM,1
+3911633,2024-06-09,Liga F,2023/2024,Villarreal,CD Sporting de Huelva,2,0,2,NÃO,SIM,NÃO,1
+3911634,2024-06-09,Liga F,2023/2024,Sevilla FC,Atletico Madrid W,1,1,2,SIM,SIM,NÃO,X
+3911635,2024-06-09,Liga F,2023/2024,Costa Adeje Tenerife,SD Eibar,1,1,2,SIM,SIM,NÃO,X
+3911636,2024-06-09,Liga F,2023/2024,Barcelona WFC,Real Betis Balompié,5,1,6,SIM,SIM,SIM,1
+3911637,2024-06-09,Liga F,2023/2024,Real Madrid CF W,Athletic Club Bilbao,1,0,1,NÃO,NÃO,NÃO,1
+3911638,2024-06-09,Liga F,2023/2024,Madrid CFF,Real Sociedad de Fútbol,2,3,5,SIM,SIM,SIM,2
+3911639,2024-06-09,Liga F,2023/2024,Granada W,Levante UD Femenino,0,3,3,NÃO,SIM,SIM,2
+3911640,2024-06-09,Liga F,2023/2024,FC Levante Badalona,Valencia CF,3,0,3,NÃO,SIM,SIM,1
+3911641,2024-06-14,Liga F,2023/2024,CD Sporting de Huelva,Real Madrid CF W,1,4,5,SIM,SIM,SIM,2
+3930158,2024-06-14,UEFA Euro,2024,Germany,Scotland,5,1,6,SIM,SIM,SIM,1
+3911642,2024-06-15,Liga F,2023/2024,Real Sociedad de Fútbol,FC Levante Badalona,2,2,4,SIM,SIM,SIM,X
+3911644,2024-06-15,Liga F,2023/2024,SD Eibar,Granada W,0,2,2,NÃO,SIM,NÃO,2
+3911645,2024-06-15,Liga F,2023/2024,Real Betis Balompié,Costa Adeje Tenerife,1,0,1,NÃO,NÃO,NÃO,1
+3911646,2024-06-15,Liga F,2023/2024,Levante UD Femenino,Madrid CFF,3,0,3,NÃO,SIM,SIM,1
+3911647,2024-06-15,Liga F,2023/2024,Atletico Madrid W,Villarreal,1,0,1,NÃO,NÃO,NÃO,1
+3930159,2024-06-15,UEFA Euro,2024,Hungary,Switzerland,1,3,4,SIM,SIM,SIM,2
+3930160,2024-06-15,UEFA Euro,2024,Spain,Croatia,3,0,3,NÃO,SIM,SIM,1
+3930161,2024-06-15,UEFA Euro,2024,Italy,Albania,2,1,3,SIM,SIM,SIM,1
+3911643,2024-06-16,Liga F,2023/2024,Valencia CF,Barcelona WFC,0,3,3,NÃO,SIM,SIM,2
+3911648,2024-06-16,Liga F,2023/2024,Athletic Club Bilbao,Sevilla FC,2,1,3,SIM,SIM,SIM,1
+3930162,2024-06-16,UEFA Euro,2024,Slovenia,Denmark,1,1,2,SIM,SIM,NÃO,X
+3930163,2024-06-16,UEFA Euro,2024,Serbia,England,0,1,1,NÃO,NÃO,NÃO,2
+3938637,2024-06-16,UEFA Euro,2024,Poland,Netherlands,1,2,3,SIM,SIM,SIM,2
+3930164,2024-06-17,UEFA Euro,2024,Belgium,Slovakia,0,1,1,NÃO,NÃO,NÃO,2
+3930165,2024-06-17,UEFA Euro,2024,Austria,France,0,1,1,NÃO,NÃO,NÃO,2
+3938638,2024-06-17,UEFA Euro,2024,Romania,Ukraine,3,0,3,NÃO,SIM,SIM,1
+3930166,2024-06-18,UEFA Euro,2024,Portugal,Czech Republic,2,1,3,SIM,SIM,SIM,1
+3938639,2024-06-18,UEFA Euro,2024,Turkey,Georgia,3,1,4,SIM,SIM,SIM,1
+3930167,2024-06-19,UEFA Euro,2024,Croatia,Albania,2,2,4,SIM,SIM,SIM,X
+3930168,2024-06-19,UEFA Euro,2024,Germany,Hungary,2,0,2,NÃO,SIM,NÃO,1
+3930169,2024-06-19,UEFA Euro,2024,Scotland,Switzerland,1,1,2,SIM,SIM,NÃO,X
+3930170,2024-06-20,UEFA Euro,2024,Slovenia,Serbia,1,1,2,SIM,SIM,NÃO,X
+3930171,2024-06-20,UEFA Euro,2024,Denmark,England,1,1,2,SIM,SIM,NÃO,X
+3930172,2024-06-20,UEFA Euro,2024,Spain,Italy,1,0,1,NÃO,NÃO,NÃO,1
+3930173,2024-06-21,UEFA Euro,2024,Netherlands,France,0,0,0,NÃO,NÃO,NÃO,X
+3938640,2024-06-21,UEFA Euro,2024,Slovakia,Ukraine,1,2,3,SIM,SIM,SIM,2
+3938641,2024-06-21,UEFA Euro,2024,Poland,Austria,1,3,4,SIM,SIM,SIM,2
+3939969,2024-06-21,Copa America,2024,Argentina,Canada,2,0,2,NÃO,SIM,NÃO,1
+3930174,2024-06-22,UEFA Euro,2024,Turkey,Portugal,0,3,3,NÃO,SIM,SIM,2
+3930175,2024-06-22,UEFA Euro,2024,Belgium,Romania,2,0,2,NÃO,SIM,NÃO,1
+3938642,2024-06-22,UEFA Euro,2024,Georgia,Czech Republic,1,1,2,SIM,SIM,NÃO,X
+3939970,2024-06-22,Copa America,2024,Peru,Chile,0,0,0,NÃO,NÃO,NÃO,X
+3939972,2024-06-22,Copa America,2024,Ecuador,Venezuela,1,2,3,SIM,SIM,SIM,2
+3930176,2024-06-23,UEFA Euro,2024,Switzerland,Germany,1,1,2,SIM,SIM,NÃO,X
+3930177,2024-06-23,UEFA Euro,2024,Scotland,Hungary,0,1,1,NÃO,NÃO,NÃO,2
+3939971,2024-06-23,Copa America,2024,Mexico,Jamaica,1,0,1,NÃO,NÃO,NÃO,1
+3939974,2024-06-23,Copa America,2024,United States,Bolivia,2,0,2,NÃO,SIM,NÃO,1
+3930178,2024-06-24,UEFA Euro,2024,Croatia,Italy,1,1,2,SIM,SIM,NÃO,X
+3930179,2024-06-24,UEFA Euro,2024,Albania,Spain,0,1,1,NÃO,NÃO,NÃO,2
+3939973,2024-06-24,Copa America,2024,Uruguay,Panama,3,1,4,SIM,SIM,SIM,1
+3939975,2024-06-24,Copa America,2024,Colombia,Paraguay,2,1,3,SIM,SIM,SIM,1
+3930180,2024-06-25,UEFA Euro,2024,Netherlands,Austria,2,3,5,SIM,SIM,SIM,2
+3930181,2024-06-25,UEFA Euro,2024,England,Slovenia,0,0,0,NÃO,NÃO,NÃO,X
+3930182,2024-06-25,UEFA Euro,2024,Denmark,Serbia,0,0,0,NÃO,NÃO,NÃO,X
+3938643,2024-06-25,UEFA Euro,2024,France,Poland,1,1,2,SIM,SIM,NÃO,X
+3939976,2024-06-25,Copa America,2024,Brazil,Costa Rica,0,0,0,NÃO,NÃO,NÃO,X
+3939978,2024-06-25,Copa America,2024,Peru,Canada,0,1,1,NÃO,NÃO,NÃO,2
+3930183,2024-06-26,UEFA Euro,2024,Slovakia,Romania,1,1,2,SIM,SIM,NÃO,X
+3930184,2024-06-26,UEFA Euro,2024,Czech Republic,Turkey,1,2,3,SIM,SIM,SIM,2
+3938644,2024-06-26,UEFA Euro,2024,Georgia,Portugal,2,0,2,NÃO,SIM,NÃO,1
+3938645,2024-06-26,UEFA Euro,2024,Ukraine,Belgium,0,0,0,NÃO,NÃO,NÃO,X
+3939977,2024-06-26,Copa America,2024,Chile,Argentina,0,1,1,NÃO,NÃO,NÃO,2
+3939980,2024-06-26,Copa America,2024,Ecuador,Jamaica,3,1,4,SIM,SIM,SIM,1
+3939979,2024-06-27,Copa America,2024,Venezuela,Mexico,1,0,1,NÃO,NÃO,NÃO,1
+3939981,2024-06-27,Copa America,2024,Panama,United States,2,1,3,SIM,SIM,SIM,1
+3939982,2024-06-28,Copa America,2024,Uruguay,Bolivia,5,0,5,NÃO,SIM,SIM,1
+3939984,2024-06-28,Copa America,2024,Colombia,Costa Rica,3,0,3,NÃO,SIM,SIM,1
+3939983,2024-06-29,Copa America,2024,Paraguay,Brazil,1,4,5,SIM,SIM,SIM,2
+3940878,2024-06-29,UEFA Euro,2024,Switzerland,Italy,2,0,2,NÃO,SIM,NÃO,1
+3940983,2024-06-29,UEFA Euro,2024,Germany,Denmark,2,0,2,NÃO,SIM,NÃO,1
+3939985,2024-06-30,Copa America,2024,Canada,Chile,0,0,0,NÃO,NÃO,NÃO,X
+3939986,2024-06-30,Copa America,2024,Argentina,Peru,2,0,2,NÃO,SIM,NÃO,1
+3941017,2024-06-30,UEFA Euro,2024,England,Slovakia,2,1,3,SIM,SIM,SIM,1
+3941018,2024-06-30,UEFA Euro,2024,Spain,Georgia,4,1,5,SIM,SIM,SIM,1
+3939987,2024-07-01,Copa America,2024,Jamaica,Venezuela,0,3,3,NÃO,SIM,SIM,2
+3939988,2024-07-01,Copa America,2024,Mexico,Ecuador,0,0,0,NÃO,NÃO,NÃO,X
+3941019,2024-07-01,UEFA Euro,2024,France,Belgium,1,0,1,NÃO,NÃO,NÃO,1
+3941020,2024-07-01,UEFA Euro,2024,Portugal,Slovenia,0,0,0,NÃO,NÃO,NÃO,X
+3939989,2024-07-02,Copa America,2024,Bolivia,Panama,1,3,4,SIM,SIM,SIM,2
+3939990,2024-07-02,Copa America,2024,United States,Uruguay,0,1,1,NÃO,NÃO,NÃO,2
+3941021,2024-07-02,UEFA Euro,2024,Romania,Netherlands,0,3,3,NÃO,SIM,SIM,2
+3941022,2024-07-02,UEFA Euro,2024,Austria,Turkey,1,2,3,SIM,SIM,SIM,2
+3939991,2024-07-03,Copa America,2024,Brazil,Colombia,1,1,2,SIM,SIM,NÃO,X
+3939992,2024-07-03,Copa America,2024,Costa Rica,Paraguay,2,1,3,SIM,SIM,SIM,1
+3942226,2024-07-05,UEFA Euro,2024,Spain,Germany,2,1,3,SIM,SIM,SIM,1
+3942228,2024-07-05,Copa America,2024,Argentina,Ecuador,1,1,2,SIM,SIM,NÃO,X
+3942349,2024-07-05,UEFA Euro,2024,Portugal,France,0,0,0,NÃO,NÃO,NÃO,X
+3942227,2024-07-06,UEFA Euro,2024,England,Switzerland,1,1,2,SIM,SIM,NÃO,X
+3942229,2024-07-06,Copa America,2024,Venezuela,Canada,1,1,2,SIM,SIM,NÃO,X
+3942382,2024-07-06,UEFA Euro,2024,Netherlands,Turkey,2,1,3,SIM,SIM,SIM,1
+3942416,2024-07-06,Copa America,2024,Colombia,Panama,5,0,5,NÃO,SIM,SIM,1
+3942415,2024-07-07,Copa America,2024,Uruguay,Brazil,0,0,0,NÃO,NÃO,NÃO,X
+3942752,2024-07-09,UEFA Euro,2024,Spain,France,2,1,3,SIM,SIM,SIM,1
+3942785,2024-07-10,Copa America,2024,Argentina,Canada,2,0,2,NÃO,SIM,NÃO,1
+3942819,2024-07-10,UEFA Euro,2024,Netherlands,England,1,2,3,SIM,SIM,SIM,2
+3942852,2024-07-11,Copa America,2024,Uruguay,Colombia,0,1,1,NÃO,NÃO,NÃO,2
+3943043,2024-07-14,UEFA Euro,2024,Spain,England,2,1,3,SIM,SIM,SIM,1
+3943076,2024-07-14,Copa America,2024,Canada,Uruguay,2,2,4,SIM,SIM,SIM,X
+3943077,2024-07-15,Copa America,2024,Argentina,Colombia,1,0,1,NÃO,NÃO,NÃO,1
+3998836,2025-07-02,UEFA Women's Euro,2025,Iceland Women's,WNT Finland,0,1,1,NÃO,NÃO,NÃO,2
+3998837,2025-07-02,UEFA Women's Euro,2025,Switzerland Women's,Norway Women's,1,2,3,SIM,SIM,SIM,2
+3998838,2025-07-03,UEFA Women's Euro,2025,Belgium Women's,Italy Women's,0,1,1,NÃO,NÃO,NÃO,2
+3998839,2025-07-03,UEFA Women's Euro,2025,Spain Women's,Portugal Women's,5,0,5,NÃO,SIM,SIM,1
+3998840,2025-07-04,UEFA Women's Euro,2025,Germany Women's,Poland Women's,2,0,2,NÃO,SIM,NÃO,1
+3998841,2025-07-04,UEFA Women's Euro,2025,Denmark Women's,Sweden Women's,0,1,1,NÃO,NÃO,NÃO,2
+3998842,2025-07-05,UEFA Women's Euro,2025,Wales W,Netherlands Women's,0,3,3,NÃO,SIM,SIM,2
+3998843,2025-07-05,UEFA Women's Euro,2025,France Women's,England Women's,2,1,3,SIM,SIM,SIM,1
+3998844,2025-07-06,UEFA Women's Euro,2025,Switzerland Women's,Iceland Women's,2,0,2,NÃO,SIM,NÃO,1
+3998845,2025-07-06,UEFA Women's Euro,2025,Norway Women's,WNT Finland,2,1,3,SIM,SIM,SIM,1
+3998846,2025-07-07,UEFA Women's Euro,2025,Portugal Women's,Italy Women's,1,1,2,SIM,SIM,NÃO,X
+3998847,2025-07-07,UEFA Women's Euro,2025,Spain Women's,Belgium Women's,6,2,8,SIM,SIM,SIM,1
+3998848,2025-07-08,UEFA Women's Euro,2025,Poland Women's,Sweden Women's,0,3,3,NÃO,SIM,SIM,2
+3998849,2025-07-08,UEFA Women's Euro,2025,Germany Women's,Denmark Women's,2,1,3,SIM,SIM,SIM,1
+3998850,2025-07-09,UEFA Women's Euro,2025,France Women's,Wales W,4,1,5,SIM,SIM,SIM,1
+3998851,2025-07-09,UEFA Women's Euro,2025,England Women's,Netherlands Women's,4,0,4,NÃO,SIM,SIM,1
+3998852,2025-07-10,UEFA Women's Euro,2025,WNT Finland,Switzerland Women's,1,1,2,SIM,SIM,NÃO,X
+3998853,2025-07-10,UEFA Women's Euro,2025,Norway Women's,Iceland Women's,4,3,7,SIM,SIM,SIM,1
+3998854,2025-07-11,UEFA Women's Euro,2025,Portugal Women's,Belgium Women's,1,2,3,SIM,SIM,SIM,2
+3998855,2025-07-11,UEFA Women's Euro,2025,Italy Women's,Spain Women's,1,3,4,SIM,SIM,SIM,2
+3998856,2025-07-12,UEFA Women's Euro,2025,Sweden Women's,Germany Women's,4,1,5,SIM,SIM,SIM,1
+3998857,2025-07-12,UEFA Women's Euro,2025,Poland Women's,Denmark Women's,3,2,5,SIM,SIM,SIM,1
+3998858,2025-07-13,UEFA Women's Euro,2025,England Women's,Wales W,6,1,7,SIM,SIM,SIM,1
+3998859,2025-07-13,UEFA Women's Euro,2025,Netherlands Women's,France Women's,2,5,7,SIM,SIM,SIM,2
+4018354,2025-07-16,UEFA Women's Euro,2025,Norway Women's,Italy Women's,1,2,3,SIM,SIM,SIM,2
+4018355,2025-07-17,UEFA Women's Euro,2025,Sweden Women's,England Women's,2,2,4,SIM,SIM,SIM,X
+4018356,2025-07-18,UEFA Women's Euro,2025,Spain Women's,Switzerland Women's,2,0,2,NÃO,SIM,NÃO,1
+4018357,2025-07-19,UEFA Women's Euro,2025,France Women's,Germany Women's,1,1,2,SIM,SIM,NÃO,X
+4020005,2025-07-22,UEFA Women's Euro,2025,England Women's,Italy Women's,2,1,3,SIM,SIM,SIM,1
+4020077,2025-07-23,UEFA Women's Euro,2025,Germany Women's,Spain Women's,0,1,1,NÃO,NÃO,NÃO,2
+4020846,2025-07-27,UEFA Women's Euro,2025,England Women's,Spain Women's,1,1,2,SIM,SIM,NÃO,X

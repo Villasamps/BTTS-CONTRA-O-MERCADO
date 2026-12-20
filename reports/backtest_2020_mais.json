@@ -1,0 +1,41 @@
+{
+  "status_integridade": "APROVADO",
+  "tipo_relatorio": "ANÁLISE HISTÓRICA DESCRITIVA — NÃO É BACKTEST PREDITIVO",
+  "fonte": "JSON",
+  "data_corte": "2020-01-01",
+  "total_registros_origem": 1577,
+  "partidas_validas_2020_mais": 1577,
+  "partidas_anteriores_ao_corte_ignoradas": 0,
+  "erros_de_validacao": [],
+  "ids_duplicados": 0,
+  "periodo": {
+    "inicio": "2020-01-04",
+    "fim": "2025-07-27"
+  },
+  "competicoes": 16,
+  "equipes": 259,
+  "indicadores": {
+    "media_gols_por_jogo": 2.988,
+    "media_gols_mandante": 1.611,
+    "media_gols_visitante": 1.377,
+    "btts_sim": 799,
+    "btts_sim_pct": 50.67,
+    "btts_nao": 778,
+    "btts_nao_pct": 49.33,
+    "over_15": 1232,
+    "over_15_pct": 78.12,
+    "over_25": 877,
+    "over_25_pct": 55.61
+  },
+  "previsoes_pre_jogo": {
+    "arquivos_com_indicios": [],
+    "status": "NÃO VALIDADO: exige previsões por partida e registro temporal comprovando que foram feitas antes do início."
+  },
+  "limites_metodologicos": [
+    "As frequências calculadas descrevem partidas já realizadas; não são previsões pré-jogo.",
+    "Não foi atribuída assertividade nem ROI a palpites que não estejam preservados antes dos jogos.",
+    "O protocolo oficial V3.0 não foi simulado: a base não contém todos os insumos necessários, como qualidade de chances, xG/xGA e contexto detalhado.",
+    "GM e GS históricos não foram tratados como previsão para a própria partida.",
+    "Nenhum xG ou xGA foi estimado ou inventado."
+  ]
+}
