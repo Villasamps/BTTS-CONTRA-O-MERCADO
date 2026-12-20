@@ -1,0 +1,19 @@
+{
+  "projeto": "BTTS CONTRA O MERCADO",
+  "etapa": "Testes automatizados do registro e auditoria pré-jogo",
+  "executado_em": "2026-12-20T04:33:32.015103-03:00",
+  "codigo_retorno": 0,
+  "status": "APROVADO",
+  "saida": "PREVISÃO REGISTRADA.\nID: JOGO-TESTE-001\nRegistrada em: 2026-12-20T04:33:31.993295-03:00\nInício: 2099-12-20T20:00:00-03:00\nBTTS: SIM | Over 1.5: SIM | 1X2: X\nRegistro preservado. Não será sobrescrito.\nPREVISÃO REGISTRADA.\nID: JOGO-TESTE-001\nRegistrada em: 2026-12-20T04:33:31.994074-03:00\nInício: 2099-12-20T20:00:00-03:00\nBTTS: SIM | Over 1.5: SIM | 1X2: X\nRegistro preservado. Não será sobrescrito.\n\nAUDITORIA CONCLUÍDA\n{\n  \"gerado_em\": \"2026-12-20T04:33:31.997217-03:00\",\n  \"previsoes_registradas\": 2,\n  \"partidas_auditadas\": 2,\n  \"partidas_pendentes_ou_sem_placar\": [],\n  \"ids_sem_correspondencia_na_base\": [],\n  \"registros_invalidos_ou_sem_prova_pre_jogo\": [],\n  \"mercados\": {\n    \"BTTS\": {\n      \"partidas_auditadas\": 2,\n      \"acertos\": 2,\n      \"erros\": 0,\n      \"assertividade_pct\": 100.0\n    },\n    \"OVER_1_5\": {\n      \"partidas_auditadas\": 2,\n      \"acertos\": 2,\n      \"erros\": 0,\n      \"assertividade_pct\": 100.0\n    },\n    \"RESULTADO_1X2\": {\n      \"partidas_auditadas\": 2,\n      \"acertos\": 2,\n      \"erros\": 0,\n      \"assertividade_pct\": 100.0\n    }\n  },\n  \"regra_de_auditoria\": \"Acerto significa previsão igual ao resultado real do mercado. BTTS NÃO é acerto quando não houve gols dos dois lados.\",\n  \"observacao\": \"Somente previsões com registro anterior ao início são elegíveis.\"\n}\n\nRelatórios: /tmp/tmpz812ei8c/auditoria.json /tmp/tmpz812ei8c/auditoria.csv /tmp/tmpz812ei8c/auditoria.txt\n\nAUDITORIA CONCLUÍDA\n{\n  \"gerado_em\": \"2026-12-20T04:33:31.998344-03:00\",\n  \"previsoes_registradas\": 1,\n  \"partidas_auditadas\": 0,\n  \"partidas_pendentes_ou_sem_placar\": [],\n  \"ids_sem_correspondencia_na_base\": [],\n  \"registros_invalidos_ou_sem_prova_pre_jogo\": [\n    \"ATRASADO-001\"\n  ],\n  \"mercados\": {\n    \"BTTS\": {\n      \"partidas_auditadas\": 0,\n      \"acertos\": 0,\n      \"erros\": 0,\n      \"assertividade_pct\": null\n    },\n    \"OVER_1_5\": {\n      \"partidas_auditadas\": 0,\n      \"acertos\": 0,\n      \"erros\": 0,\n      \"assertividade_pct\": null\n    },\n    \"RESULTADO_1X2\": {\n      \"partidas_auditadas\": 0,\n      \"acertos\": 0,\n      \"erros\": 0,\n      \"assertividade_pct\": null\n    }\n  },\n  \"regra_de_auditoria\": \"Acerto significa previsão igual ao resultado real do mercado. BTTS NÃO é acerto quando não houve gols dos dois lados.\",\n  \"observacao\": \"Somente previsões com registro anterior ao início são elegíveis.\"\n}\n\nRelatórios: /tmp/tmpnfskz2v7/auditoria.json /tmp/tmpnfskz2v7/auditoria.csv /tmp/tmpnfskz2v7/auditoria.txt\n",
+  "erros": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.006s\n\nOK\n",
+  "testes_cobertos": [
+    "Registro de previsão pré-jogo",
+    "Bloqueio de previsão duplicada",
+    "Bloqueio após horário de início",
+    "Validação de BTTS",
+    "Validação de Over 1.5",
+    "Validação de resultado 1X2",
+    "Auditoria correta de BTTS SIM e BTTS NÃO",
+    "Exclusão de registros feitos após o início"
+  ]
+}
