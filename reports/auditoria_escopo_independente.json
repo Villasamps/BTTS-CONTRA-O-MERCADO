@@ -1,0 +1,12 @@
+{
+  "projeto": "BTTS CONTRA O MERCADO",
+  "executado_em": "2026-12-20T04:36:03.621251-03:00",
+  "independente_dos_agentes_1_a_5": true,
+  "integracao_com_projeto_anterior": false,
+  "motor_presente": true,
+  "base_operacional_json_presente": true,
+  "base_operacional_csv_presente": true,
+  "registro_pre_jogo_presente": true,
+  "escopo_documentado": true,
+  "arquivos_de_integracao_anterior": "Arquivados em archive/fora_do_escopo_agentes quando encontrados."
+}
