@@ -1,0 +1,1 @@
+Coloque aqui cópias dos CSVs originais. Não os edite. O programa calcula hashes para rastreabilidade.
