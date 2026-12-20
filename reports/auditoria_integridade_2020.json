@@ -1,0 +1,30 @@
+{
+  "auditoria": "BTTS CONTRA O MERCADO - BASE 2020+",
+  "status": "APROVADO",
+  "data_execucao": "2026-12-20T07:30:20",
+  "periodo": "2020 em diante",
+  "partidas_json": 1577,
+  "partidas_csv": 1577,
+  "primeira_data": "2020-01-04",
+  "ultima_data": "2025-07-27",
+  "datas_invalidas_json": 0,
+  "datas_invalidas_csv": 0,
+  "partidas_anteriores_2020": 0,
+  "partidas_anteriores_2020_csv": 0,
+  "ids_duplicados": 0,
+  "placares_invalidos": 0,
+  "competicoes": 16,
+  "temporadas": 10,
+  "motor_usa_base_2020": true,
+  "indicadores": {
+    "partidas": 1577,
+    "btts_sim": 799,
+    "btts_nao": 778,
+    "over_1_5": 1232,
+    "under_1_5": 345,
+    "percentual_btts_sim": 50.67,
+    "percentual_btts_nao": 49.33,
+    "percentual_over_1_5": 78.12
+  },
+  "xg_estimado": false
+}
