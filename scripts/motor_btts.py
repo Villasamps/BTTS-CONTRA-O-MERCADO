@@ -2,7 +2,7 @@ import csv, json, os, re, sys
 from collections import defaultdict
 from datetime import datetime
 
-BASE = "reports/base_completa_partidas.csv"
+BASE = "reports/base_operacional_2020.csv"
 OUT = "reports"
 os.makedirs(OUT, exist_ok=True)
 

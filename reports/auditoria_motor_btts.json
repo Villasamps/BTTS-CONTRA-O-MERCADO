@@ -1,9 +1,9 @@
 {
-  "partidas_lidas": 3961,
-  "partidas_validas": 3961,
+  "partidas_lidas": 1577,
+  "partidas_validas": 1577,
   "partidas_ignoradas": 0,
-  "equipes_identificadas": 353,
-  "competicao_temporada": 80,
+  "equipes_identificadas": 259,
+  "competicao_temporada": 22,
   "campos_utilizados": {
     "home": "mandante",
     "away": "visitante",
@@ -15,5 +15,8 @@
     "match_id": "match_id"
   },
   "xg_disponivel": false,
-  "observacao": "xG não foi calculado nem estimado. Indicadores derivados exclusivamente dos placares."
+  "observacao": "xG não foi calculado nem estimado. Indicadores derivados exclusivamente dos placares.",
+  "periodo_inicio": "2020-01-01",
+  "partidas_anteriores_excluidas": 2384,
+  "base_operacional": "reports/base_operacional_2020.csv"
 }

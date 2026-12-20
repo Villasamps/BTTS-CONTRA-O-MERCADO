@@ -1,0 +1,14 @@
+{
+  "status": "APROVADO",
+  "regra_temporal": "Partidas a partir de 2020-01-01",
+  "data_inicio": "2020-01-01",
+  "partidas_originais": 3961,
+  "partidas_mantidas": 1577,
+  "partidas_excluidas": 2384,
+  "primeira_partida": "2020-01-04",
+  "ultima_partida": "2025-07-27",
+  "base_historica_preservada": true,
+  "base_operacional": "reports/base_operacional_2020.csv",
+  "xg_calculado": false,
+  "observacao": "Indicadores calculados exclusivamente dos placares reais. xG não foi estimado."
+}

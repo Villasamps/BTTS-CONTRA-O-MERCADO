@@ -1,0 +1,1578 @@
+﻿match_id;data;horario;pais;competicao;temporada;competition_id;season_id;mandante;visitante;gols_mandante;gols_visitante;status
+303652;2020-01-04;21:00:00.000;Spain;La Liga;2019/2020;11;42;Espanyol;Barcelona;2;2;available
+2275142;2020-01-05;13:00:00.000;England;FA Women's Super League;2019/2020;37;42;Manchester United W;Bristol City WFC;0;1;available
+2275054;2020-01-05;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Brighton & Hove Albion WFC;Liverpool WFC;1;0;available
+2275072;2020-01-05;13:30:00.000;England;FA Women's Super League;2019/2020;37;42;Chelsea FCW;Reading WFC;3;1;available
+2275085;2020-01-05;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Tottenham Hotspur Women;Manchester City WFC;1;4;available
+2275089;2020-01-05;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Arsenal WFC;Birmingham City WFC;2;0;available
+2275078;2020-01-11;18:30:00.000;England;FA Women's Super League;2019/2020;37;42;Manchester City WFC;Everton LFC;3;1;available
+2275077;2020-01-12;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Tottenham Hotspur Women;West Ham United LFC;2;1;available
+2275080;2020-01-12;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Chelsea FCW;Bristol City WFC;6;1;available
+2275098;2020-01-12;13:30:00.000;England;FA Women's Super League;2019/2020;37;42;Brighton & Hove Albion WFC;Arsenal WFC;0;4;available
+2275050;2020-01-12;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Reading WFC;Birmingham City WFC;1;0;available
+2275137;2020-01-19;13:00:00.000;England;FA Women's Super League;2019/2020;37;42;Manchester United W;Tottenham Hotspur Women;3;0;available
+2275113;2020-01-19;16:00:00.000;England;FA Women's Super League;2019/2020;37;42;West Ham United LFC;Brighton & Hove Albion WFC;2;1;available
+2275036;2020-01-19;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Everton LFC;Reading WFC;3;1;available
+2275092;2020-01-19;13:00:00.000;England;FA Women's Super League;2019/2020;37;42;Birmingham City WFC;Manchester City WFC;0;2;available
+2275029;2020-01-19;16:00:00.000;England;FA Women's Super League;2019/2020;37;42;Bristol City WFC;Liverpool WFC;0;1;available
+2275090;2020-01-19;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Arsenal WFC;Chelsea FCW;1;4;available
+303610;2020-01-19;21:00:00.000;Spain;La Liga;2019/2020;11;42;Barcelona;Granada;1;0;available
+303400;2020-01-25;16:00:00.000;Spain;La Liga;2019/2020;11;42;Valencia;Barcelona;2;0;available
+2275153;2020-02-02;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Reading WFC;Manchester United W;1;1;available
+2275057;2020-02-02;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Chelsea FCW;West Ham United LFC;8;0;available
+2275037;2020-02-02;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Manchester City WFC;Arsenal WFC;2;1;available
+2275027;2020-02-02;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Brighton & Hove Albion WFC;Everton LFC;1;0;available
+303682;2020-02-02;21:00:00.000;Spain;La Liga;2019/2020;11;42;Barcelona;Levante UD;2;1;available
+303707;2020-02-09;21:00:00.000;Spain;La Liga;2019/2020;11;42;Real Betis;Barcelona;2;3;available
+2275151;2020-02-12;20:45:00.000;England;FA Women's Super League;2019/2020;37;42;Brighton & Hove Albion WFC;Manchester United W;1;1;available
+2275106;2020-02-12;20:00:00.000;England;FA Women's Super League;2019/2020;37;42;Manchester City WFC;Bristol City WFC;1;0;available
+2275073;2020-02-12;20:30:00.000;England;FA Women's Super League;2019/2020;37;42;Tottenham Hotspur Women;Everton LFC;2;2;available
+2275038;2020-02-12;20:30:00.000;England;FA Women's Super League;2019/2020;37;42;Reading WFC;West Ham United LFC;2;0;available
+2275074;2020-02-12;20:00:00.000;England;FA Women's Super League;2019/2020;37;42;Chelsea FCW;Birmingham City WFC;2;0;available
+2275062;2020-02-13;20:00:00.000;England;FA Women's Super League;2019/2020;37;42;Liverpool WFC;Arsenal WFC;2;3;available
+303377;2020-02-15;16:00:00.000;Spain;La Liga;2019/2020;11;42;Barcelona;Getafe;2;1;available
+303731;2020-02-22;16:00:00.000;Spain;La Liga;2019/2020;11;42;Barcelona;Eibar;5;0;available
+2275144;2020-02-23;13:30:00.000;England;FA Women's Super League;2019/2020;37;42;Everton LFC;Manchester United W;2;3;available
+2275105;2020-02-23;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Manchester City WFC;Chelsea FCW;3;3;available
+2275030;2020-02-23;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Brighton & Hove Albion WFC;Tottenham Hotspur Women;0;1;available
+2275133;2020-02-23;16:00:00.000;England;FA Women's Super League;2019/2020;37;42;West Ham United LFC;Liverpool WFC;4;2;available
+2275083;2020-02-23;15:00:00.000;England;FA Women's Super League;2019/2020;37;42;Birmingham City WFC;Bristol City WFC;0;1;available
+303470;2020-03-01;21:00:00.000;Spain;La Liga;2019/2020;11;42;Real Madrid;Barcelona;2;0;available
+303479;2020-03-07;18:30:00.000;Spain;La Liga;2019/2020;11;42;Barcelona;Real Sociedad;1;0;available
+303548;2020-06-13;22:00:00.000;Spain;La Liga;2019/2020;11;42;Mallorca;Barcelona;0;4;available
+303532;2020-06-16;22:00:00.000;Spain;La Liga;2019/2020;11;42;Barcelona;Leganés;2;0;available
+303674;2020-06-19;22:00:00.000;Spain;La Liga;2019/2020;11;42;Sevilla;Barcelona;0;0;available
+303493;2020-06-23;22:00:00.000;Spain;La Liga;2019/2020;11;42;Barcelona;Athletic Club;1;0;available
+303516;2020-06-27;17:00:00.000;Spain;La Liga;2019/2020;11;42;Celta Vigo;Barcelona;2;2;available
+303696;2020-06-30;22:00:00.000;Spain;La Liga;2019/2020;11;42;Barcelona;Atlético Madrid;2;2;available
+303725;2020-07-05;22:00:00.000;Spain;La Liga;2019/2020;11;42;Villarreal;Barcelona;1;4;available
+303615;2020-07-08;22:00:00.000;Spain;La Liga;2019/2020;11;42;Barcelona;Espanyol;1;0;available
+303680;2020-07-11;19:30:00.000;Spain;La Liga;2019/2020;11;42;Real Valladolid;Barcelona;0;1;available
+303634;2020-07-16;21:00:00.000;Spain;La Liga;2019/2020;11;42;Barcelona;Osasuna;1;2;available
+303421;2020-07-19;17:00:00.000;Spain;La Liga;2019/2020;11;42;Deportivo Alavés;Barcelona;0;5;available
+3764234;2020-09-05;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;Manchester City WFC;0;2;available
+3764240;2020-09-06;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;Everton LFC;0;4;available
+3764233;2020-09-06;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;Reading WFC;6;1;available
+3764232;2020-09-06;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;Chelsea FCW;1;1;available
+3764230;2020-09-06;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Tottenham Hotspur Women;West Ham United LFC;1;1;available
+3764231;2020-09-06;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;Birmingham City WFC;2;0;available
+3764238;2020-09-12;18:20:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Arsenal WFC;1;9;available
+3764237;2020-09-13;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;Manchester United W;2;5;available
+3764241;2020-09-13;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;Brighton & Hove Albion WFC;0;0;available
+3764235;2020-09-13;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;Bristol City WFC;9;0;available
+3764239;2020-09-13;14:00:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;Tottenham Hotspur Women;1;0;available
+3764236;2020-09-13;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;Aston Villa W;3;1;available
+3773593;2020-09-27;21:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Villarreal;4;0;available
+3773466;2020-10-01;21:30:00.000;Spain;La Liga;2020/2021;11;90;Celta Vigo;Barcelona;0;3;available
+3775575;2020-10-03;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;Everton LFC;0;6;available
+3775602;2020-10-04;16:00:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Reading WFC;0;1;available
+3775545;2020-10-04;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;Tottenham Hotspur Women;4;1;available
+3775562;2020-10-04;11:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;Brighton & Hove Albion WFC;3;0;available
+3775572;2020-10-04;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;Chelsea FCW;0;1;available
+3775657;2020-10-04;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;Bristol City WFC;3;1;available
+3773672;2020-10-04;21:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Sevilla;1;1;available
+3775644;2020-10-10;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Tottenham Hotspur Women;Manchester United W;0;1;available
+3775618;2020-10-11;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;Birmingham City WFC;0;1;available
+3775620;2020-10-11;14:00:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;West Ham United LFC;3;1;available
+3775543;2020-10-11;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;Arsenal WFC;0;5;available
+3775611;2020-10-11;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;Manchester City WFC;3;1;available
+3773587;2020-10-17;21:00:00.000;Spain;La Liga;2020/2021;11;90;Getafe;Barcelona;1;0;available
+3775636;2020-10-18;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;Birmingham City WFC;0;4;available
+3775561;2020-10-18;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Manchester United W;2;4;available
+3775582;2020-10-18;14:00:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;Brighton & Hove Albion WFC;2;2;available
+3775586;2020-10-18;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;Tottenham Hotspur Women;6;1;available
+3775659;2020-10-18;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;Manchester City WFC;1;1;available
+3773585;2020-10-24;16:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Real Madrid;1;3;available
+3773386;2020-10-31;21:00:00.000;Spain;La Liga;2020/2021;11;90;Deportivo Alavés;Barcelona;1;1;available
+3775592;2020-11-07;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Tottenham Hotspur Women;Reading WFC;1;1;available
+3775625;2020-11-07;16:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;Bristol City WFC;8;1;available
+3773477;2020-11-07;16:15:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Real Betis;5;2;available
+3775553;2020-11-08;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;West Ham United LFC;1;2;available
+3775551;2020-11-08;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;Arsenal WFC;1;0;available
+3775556;2020-11-08;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;Aston Villa W;0;2;available
+3775645;2020-11-08;13:00:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;Everton LFC;4;0;available
+3775641;2020-11-14;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;Birmingham City WFC;0;1;available
+3775624;2020-11-14;11:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;Manchester City WFC;2;2;available
+3775631;2020-11-14;19:30:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;Tottenham Hotspur Women;2;2;available
+3775554;2020-11-14;17:30:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;Reading WFC;1;1;available
+3775627;2020-11-15;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;Chelsea FCW;1;1;available
+3775623;2020-11-15;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Brighton & Hove Albion WFC;0;1;available
+3773656;2020-11-21;21:00:00.000;Spain;La Liga;2020/2021;11;90;Atlético Madrid;Barcelona;1;0;available
+3773547;2020-11-29;14:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Osasuna;4;0;available
+3775566;2020-12-05;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;Manchester United W;0;2;available
+3773428;2020-12-05;21:00:00.000;Spain;La Liga;2020/2021;11;90;Cádiz;Barcelona;2;1;available
+3775584;2020-12-06;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;Birmingham City WFC;3;0;available
+3775588;2020-12-06;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Tottenham Hotspur Women;Brighton & Hove Albion WFC;3;1;available
+3775621;2020-12-06;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;Bristol City WFC;1;1;available
+3775632;2020-12-06;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;Manchester City WFC;0;3;available
+3775650;2020-12-06;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;West Ham United LFC;3;2;available
+3775637;2020-12-09;20:30:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;Aston Villa W;0;4;available
+3775558;2020-12-13;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;Manchester United W;1;2;available
+3775580;2020-12-13;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;Chelsea FCW;0;1;available
+3775615;2020-12-13;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Tottenham Hotspur Women;Aston Villa W;3;1;available
+3775616;2020-12-13;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;West Ham United LFC;0;4;available
+3775583;2020-12-13;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;Arsenal WFC;2;1;available
+3773660;2020-12-13;21:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Levante UD;1;0;available
+3773523;2020-12-16;21:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Real Sociedad;2;1;available
+3773377;2020-12-19;16:15:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Valencia;2;2;available
+3775559;2020-12-20;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;Everton LFC;4;0;available
+3775610;2020-12-20;11:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;Bristol City WFC;6;1;available
+3775619;2020-12-20;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;Reading WFC;1;3;available
+3773571;2020-12-22;22:00:00.000;Spain;La Liga;2020/2021;11;90;Real Valladolid;Barcelona;0;3;available
+3773552;2021-01-03;21:00:00.000;Spain;La Liga;2020/2021;11;90;Huesca;Barcelona;0;1;available
+3764661;2021-01-06;21:00:00.000;Spain;La Liga;2020/2021;11;90;Athletic Club;Barcelona;2;3;available
+3773565;2021-01-09;18:30:00.000;Spain;La Liga;2020/2021;11;90;Granada;Barcelona;0;4;available
+3775606;2021-01-10;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;Chelsea FCW;0;5;available
+3775567;2021-01-17;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;Manchester United W;2;1;available
+3775589;2021-01-17;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;Arsenal WFC;1;1;available
+3775626;2021-01-17;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;Aston Villa W;7;0;available
+3775647;2021-01-17;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;Brighton & Hove Albion WFC;0;0;available
+3775542;2021-01-17;14:00:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;Bristol City WFC;4;0;available
+3775608;2021-01-17;16:00:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Tottenham Hotspur Women;0;1;available
+3775571;2021-01-23;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;Reading WFC;2;2;available
+3775629;2021-01-24;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;Manchester City WFC;1;7;available
+3775594;2021-01-24;11:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;Birmingham City WFC;2;0;available
+3775646;2021-01-27;20:00:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;Chelsea FCW;0;4;available
+3775595;2021-01-30;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;Brighton & Hove Albion WFC;3;0;available
+3775605;2021-01-31;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;Tottenham Hotspur Women;4;0;available
+3775651;2021-01-31;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;West Ham United LFC;4;0;available
+3775587;2021-01-31;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;Manchester United W;0;2;available
+3773403;2021-01-31;21:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Athletic Club;2;1;available
+3775633;2021-02-06;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;Tottenham Hotspur Women;1;0;available
+3775590;2021-02-07;13:00:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;Birmingham City WFC;1;1;available
+3775600;2021-02-07;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;Manchester City WFC;1;2;available
+3775655;2021-02-07;16:00:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Bristol City WFC;1;1;available
+3775640;2021-02-07;11:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;Reading WFC;0;2;available
+3775652;2021-02-07;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;Brighton & Hove Albion WFC;1;2;available
+3773631;2021-02-07;21:00:00.000;Spain;La Liga;2020/2021;11;90;Real Betis;Barcelona;2;3;available
+3775548;2021-02-10;20:00:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;Arsenal WFC;3;0;available
+3775603;2021-02-10;20:00:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;West Ham United LFC;1;0;available
+3775658;2021-02-12;20:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;Manchester United W;3;0;available
+3773526;2021-02-13;21:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Deportivo Alavés;5;1;available
+3775578;2021-02-14;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;Everton LFC;1;1;available
+3775614;2021-02-14;16:00:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;Chelsea FCW;0;5;available
+3773415;2021-02-21;14:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Cádiz;1;1;available
+3764440;2021-02-24;19:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Elche;3;0;available
+3773625;2021-02-27;16:15:00.000;Spain;La Liga;2020/2021;11;90;Sevilla;Barcelona;0;2;available
+3775648;2021-02-28;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;Arsenal WFC;0;4;available
+3775552;2021-02-28;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Tottenham Hotspur Women;Everton LFC;2;3;available
+3775547;2021-02-28;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;Manchester City WFC;0;4;available
+3773665;2021-03-06;21:00:00.000;Spain;La Liga;2020/2021;11;90;Osasuna;Barcelona;0;2;available
+3775638;2021-03-07;13:00:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;Tottenham Hotspur Women;2;0;available
+3775541;2021-03-07;11:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;Aston Villa W;3;0;available
+3775591;2021-03-07;16:00:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Chelsea FCW;0;2;available
+3775630;2021-03-07;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;Arsenal WFC;0;4;available
+3775639;2021-03-07;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;Everton LFC;1;0;available
+3775607;2021-03-08;21:15:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;Reading WFC;3;2;available
+3775653;2021-03-11;20:00:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;Everton LFC;0;4;available
+3775598;2021-03-14;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;Tottenham Hotspur Women;0;0;available
+3773369;2021-03-15;21:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Huesca;4;1;available
+3775643;2021-03-17;20:30:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Birmingham City WFC;2;2;available
+3775550;2021-03-17;20:00:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;Chelsea FCW;0;3;available
+3775596;2021-03-17;20:30:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;Manchester City WFC;0;3;available
+3775642;2021-03-17;20:30:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;Brighton & Hove Albion WFC;0;2;available
+3775597;2021-03-19;19:30:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;Manchester United W;2;0;available
+3775546;2021-03-21;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Tottenham Hotspur Women;Bristol City WFC;1;1;available
+3773597;2021-03-21;21:00:00.000;Spain;La Liga;2020/2021;11;90;Real Sociedad;Barcelona;1;6;available
+3775628;2021-03-27;10:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;West Ham United LFC;2;0;available
+3775564;2021-03-27;18:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;Reading WFC;1;0;available
+3775613;2021-03-27;16:30:00.000;England;FA Women's Super League;2020/2021;37;90;Tottenham Hotspur Women;Arsenal WFC;0;3;available
+3775570;2021-03-28;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;Everton LFC;0;5;available
+3775581;2021-03-28;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;Aston Villa W;2;0;available
+3775654;2021-03-28;17:00:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;Bristol City WFC;1;1;available
+3775649;2021-04-03;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;West Ham United LFC;0;5;available
+3775569;2021-04-04;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;Arsenal WFC;0;4;available
+3775604;2021-04-04;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Tottenham Hotspur Women;Manchester City WFC;0;3;available
+3775634;2021-04-04;14:00:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;Aston Villa W;3;1;available
+3775617;2021-04-04;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;Manchester United W;1;0;available
+3775565;2021-04-04;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;Birmingham City WFC;6;0;available
+3773474;2021-04-05;21:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Real Valladolid;1;0;available
+3773497;2021-04-10;21:00:00.000;Spain;La Liga;2020/2021;11;90;Real Madrid;Barcelona;2;1;available
+3775599;2021-04-20;19:00:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Aston Villa W;0;0;available
+3775576;2021-04-21;19:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;Chelsea FCW;2;2;available
+3773661;2021-04-22;22:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Getafe;5;2;available
+3775540;2021-04-24;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;Bristol City WFC;2;2;available
+3775622;2021-04-25;11:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;Tottenham Hotspur Women;4;1;available
+3775557;2021-04-25;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;Brighton & Hove Albion WFC;2;0;available
+3775612;2021-04-25;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;Reading WFC;1;1;available
+3775635;2021-04-25;16:00:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Everton LFC;0;0;available
+3773689;2021-04-25;16:15:00.000;Spain;La Liga;2020/2021;11;90;Villarreal;Barcelona;1;2;available
+3775568;2021-04-28;20:00:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;Aston Villa W;1;1;available
+3775609;2021-04-28;20:30:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;West Ham United LFC;2;0;available
+3773586;2021-04-29;19:00:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Granada;1;2;available
+3775579;2021-05-02;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Reading WFC;Brighton & Hove Albion WFC;3;2;available
+3775544;2021-05-02;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Aston Villa W;West Ham United LFC;0;0;available
+3775577;2021-05-02;14:00:00.000;England;FA Women's Super League;2020/2021;37;90;Everton LFC;Arsenal WFC;1;2;available
+3775574;2021-05-02;16:00:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester City WFC;Birmingham City WFC;4;0;available
+3775601;2021-05-02;15:00:00.000;England;FA Women's Super League;2020/2021;37;90;Bristol City WFC;Manchester United W;0;1;available
+3773695;2021-05-02;21:00:00.000;Spain;La Liga;2020/2021;11;90;Valencia;Barcelona;2;3;available
+3775555;2021-05-05;18:30:00.000;England;FA Women's Super League;2020/2021;37;90;Tottenham Hotspur Women;Chelsea FCW;0;2;available
+3773372;2021-05-08;16:15:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Atlético Madrid;0;0;available
+3775563;2021-05-09;13:30:00.000;England;FA Women's Super League;2020/2021;37;90;Manchester United W;Everton LFC;2;0;available
+3775560;2021-05-09;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Arsenal WFC;Aston Villa W;0;0;available
+3775585;2021-05-09;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Brighton & Hove Albion WFC;Bristol City WFC;3;1;available
+3775593;2021-05-09;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Chelsea FCW;Reading WFC;5;0;available
+3775549;2021-05-09;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;Birmingham City WFC;Tottenham Hotspur Women;0;1;available
+3775573;2021-05-09;15:30:00.000;England;FA Women's Super League;2020/2021;37;90;West Ham United LFC;Manchester City WFC;0;1;available
+3773387;2021-05-11;22:00:00.000;Spain;La Liga;2020/2021;11;90;Levante UD;Barcelona;3;3;available
+3773457;2021-05-16;18:30:00.000;Spain;La Liga;2020/2021;11;90;Barcelona;Celta Vigo;1;2;available
+3788741;2021-06-11;21:00:00.000;Europe;UEFA Euro;2020;55;43;Turkey;Italy;0;3;available
+3788742;2021-06-12;18:00:00.000;Europe;UEFA Euro;2020;55;43;Denmark;Finland;0;1;available
+3788743;2021-06-12;19:00:00.000;Europe;UEFA Euro;2020;55;43;Belgium;Russia;3;0;available
+3788744;2021-06-12;13:00:00.000;Europe;UEFA Euro;2020;55;43;Wales;Switzerland;1;1;available
+3788747;2021-06-13;16:00:00.000;Europe;UEFA Euro;2020;55;43;Austria;North Macedonia;3;1;available
+3788745;2021-06-13;15:00:00.000;Europe;UEFA Euro;2020;55;43;England;Croatia;1;0;available
+3788746;2021-06-13;21:00:00.000;Europe;UEFA Euro;2020;55;43;Netherlands;Ukraine;3;2;available
+3788749;2021-06-14;16:00:00.000;Europe;UEFA Euro;2020;55;43;Poland;Slovakia;1;2;available
+3788750;2021-06-14;21:00:00.000;Europe;UEFA Euro;2020;55;43;Spain;Sweden;0;0;available
+3788748;2021-06-14;15:00:00.000;Europe;UEFA Euro;2020;55;43;Scotland;Czech Republic;0;2;available
+3788751;2021-06-15;21:00:00.000;Europe;UEFA Euro;2020;55;43;France;Germany;1;0;available
+3788752;2021-06-15;18:00:00.000;Europe;UEFA Euro;2020;55;43;Hungary;Portugal;0;3;available
+3788755;2021-06-16;16:00:00.000;Europe;UEFA Euro;2020;55;43;Turkey;Wales;0;2;available
+3788754;2021-06-16;21:00:00.000;Europe;UEFA Euro;2020;55;43;Italy;Switzerland;3;0;available
+3788753;2021-06-16;13:00:00.000;Europe;UEFA Euro;2020;55;43;Finland;Russia;0;1;available
+3788758;2021-06-17;13:00:00.000;Europe;UEFA Euro;2020;55;43;Ukraine;North Macedonia;2;1;available
+3788757;2021-06-17;18:00:00.000;Europe;UEFA Euro;2020;55;43;Denmark;Belgium;1;2;available
+3788756;2021-06-17;21:00:00.000;Europe;UEFA Euro;2020;55;43;Netherlands;Austria;2;0;available
+3788761;2021-06-18;13:00:00.000;Europe;UEFA Euro;2020;55;43;Sweden;Slovakia;1;0;available
+3788760;2021-06-18;16:00:00.000;Europe;UEFA Euro;2020;55;43;Croatia;Czech Republic;1;1;available
+3788759;2021-06-18;21:00:00.000;Europe;UEFA Euro;2020;55;43;England;Scotland;0;0;available
+3788763;2021-06-19;13:00:00.000;Europe;UEFA Euro;2020;55;43;Hungary;France;1;1;available
+3788764;2021-06-19;18:00:00.000;Europe;UEFA Euro;2020;55;43;Portugal;Germany;2;4;available
+3788762;2021-06-19;21:00:00.000;Europe;UEFA Euro;2020;55;43;Spain;Poland;1;1;available
+3788765;2021-06-20;16:00:00.000;Europe;UEFA Euro;2020;55;43;Switzerland;Turkey;3;1;available
+3788766;2021-06-20;18:00:00.000;Europe;UEFA Euro;2020;55;43;Italy;Wales;1;0;available
+3788769;2021-06-21;21:00:00.000;Europe;UEFA Euro;2020;55;43;Russia;Denmark;1;4;available
+3788770;2021-06-21;18:00:00.000;Europe;UEFA Euro;2020;55;43;North Macedonia;Netherlands;0;3;available
+3788768;2021-06-21;19:00:00.000;Europe;UEFA Euro;2020;55;43;Finland;Belgium;0;2;available
+3788767;2021-06-21;16:00:00.000;Europe;UEFA Euro;2020;55;43;Ukraine;Austria;0;1;available
+3788771;2021-06-22;21:00:00.000;Europe;UEFA Euro;2020;55;43;Croatia;Scotland;3;1;available
+3788772;2021-06-22;21:00:00.000;Europe;UEFA Euro;2020;55;43;Czech Republic;England;0;1;available
+3788773;2021-06-23;19:00:00.000;Europe;UEFA Euro;2020;55;43;Portugal;France;2;2;available
+3788774;2021-06-23;21:00:00.000;Europe;UEFA Euro;2020;55;43;Germany;Hungary;2;2;available
+3788775;2021-06-23;18:00:00.000;Europe;UEFA Euro;2020;55;43;Slovakia;Spain;0;5;available
+3788776;2021-06-23;16:00:00.000;Europe;UEFA Euro;2020;55;43;Sweden;Poland;3;2;available
+3794685;2021-06-26;19:00:00.000;Europe;UEFA Euro;2020;55;43;Italy;Austria;2;1;available
+3794689;2021-06-26;16:00:00.000;Europe;UEFA Euro;2020;55;43;Wales;Denmark;0;4;available
+3794687;2021-06-27;19:00:00.000;Europe;UEFA Euro;2020;55;43;Belgium;Portugal;1;0;available
+3794690;2021-06-27;16:00:00.000;Europe;UEFA Euro;2020;55;43;Netherlands;Czech Republic;0;2;available
+3794686;2021-06-28;16:00:00.000;Europe;UEFA Euro;2020;55;43;Croatia;Spain;3;5;available
+3794691;2021-06-28;19:00:00.000;Europe;UEFA Euro;2020;55;43;France;Switzerland;3;3;available
+3794692;2021-06-29;19:00:00.000;Europe;UEFA Euro;2020;55;43;Sweden;Ukraine;1;2;available
+3794688;2021-06-29;18:00:00.000;Europe;UEFA Euro;2020;55;43;England;Germany;2;0;available
+3795108;2021-07-02;16:00:00.000;Europe;UEFA Euro;2020;55;43;Switzerland;Spain;1;1;available
+3795107;2021-07-02;19:00:00.000;Europe;UEFA Euro;2020;55;43;Belgium;Italy;1;2;available
+3795187;2021-07-03;19:00:00.000;Europe;UEFA Euro;2020;55;43;Ukraine;England;0;4;available
+3795109;2021-07-03;16:00:00.000;Europe;UEFA Euro;2020;55;43;Czech Republic;Denmark;1;2;available
+3795220;2021-07-06;19:00:00.000;Europe;UEFA Euro;2020;55;43;Italy;Spain;1;1;available
+3795221;2021-07-07;21:00:00.000;Europe;UEFA Euro;2020;55;43;England;Denmark;2;1;available
+3795506;2021-07-11;21:00:00.000;Europe;UEFA Euro;2020;55;43;Italy;England;1;1;available
+3802696;2021-08-29;20:45:00.000;France;Ligue 1;2021/2022;7;108;Stade de Reims;Paris Saint-Germain;0;2;available
+3802752;2021-09-19;20:45:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Lyon;2;1;available
+3802809;2021-10-03;13:00:00.000;France;Ligue 1;2021/2022;7;108;Rennes;Paris Saint-Germain;2;0;available
+3802902;2021-10-24;18:45:00.000;France;Ligue 1;2021/2022;7;108;Olympique de Marseille;Paris Saint-Germain;0;0;available
+3802699;2021-10-29;21:00:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Lille;2;1;available
+3813314;2021-11-19;14:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;Kerala Blasters;4;2;available
+3813297;2021-11-20;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Bengaluru;NorthEast United;4;2;available
+3802984;2021-11-20;18:00:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Nantes;3;1;available
+3813298;2021-11-21;16:00:00.000;India;Indian Super league;2021/2022;1238;108;East Bengal;Jamshedpur;1;1;available
+3813270;2021-11-22;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Mumbai City;Goa;3;0;available
+3813309;2021-11-23;16:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;Chennaiyin;0;1;available
+3813289;2021-11-24;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Odisha;Bengaluru;3;1;available
+3813296;2021-11-25;16:00:00.000;India;Indian Super league;2021/2022;1238;108;NorthEast United;Kerala Blasters;0;0;available
+3813315;2021-11-26;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Goa;Jamshedpur;1;3;available
+3813291;2021-11-27;16:00:00.000;India;Indian Super league;2021/2022;1238;108;East Bengal;Mohun Bagan Super Giant;0;3;available
+3813277;2021-11-27;18:00:00.000;India;Indian Super league;2021/2022;1238;108;Mumbai City;SC Delhi;1;3;available
+3813292;2021-11-28;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Bengaluru;Kerala Blasters;1;1;available
+3802837;2021-11-28;14:00:00.000;France;Ligue 1;2021/2022;7;108;Saint-Étienne;Paris Saint-Germain;1;3;available
+3813294;2021-11-29;16:00:00.000;India;Indian Super league;2021/2022;1238;108;NorthEast United;Chennaiyin;1;2;available
+3813317;2021-11-30;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Odisha;East Bengal;6;4;available
+3813312;2021-12-01;14:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;Mumbai City;1;5;available
+3802793;2021-12-01;22:05:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;OGC Nice;0;0;available
+3813288;2021-12-02;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;SC Delhi;1;1;available
+3813280;2021-12-03;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Chennaiyin;East Bengal;0;0;available
+3813274;2021-12-04;18:00:00.000;India;Indian Super league;2021/2022;1238;108;Bengaluru;Mumbai City;1;3;available
+3813316;2021-12-04;16:00:00.000;India;Indian Super league;2021/2022;1238;108;NorthEast United;Goa;2;1;available
+3802685;2021-12-04;22:00:00.000;France;Ligue 1;2021/2022;7;108;Lens;Paris Saint-Germain;1;1;available
+3813300;2021-12-05;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;Odisha;2;1;available
+3813268;2021-12-06;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;Mohun Bagan Super Giant;2;1;available
+3813267;2021-12-07;16:00:00.000;India;Indian Super league;2021/2022;1238;108;East Bengal;Goa;3;4;available
+3813299;2021-12-08;16:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;Bengaluru;1;0;available
+3813284;2021-12-09;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Mumbai City;Jamshedpur;4;2;available
+3813301;2021-12-10;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Odisha;NorthEast United;1;0;available
+3813281;2021-12-11;14:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;Chennaiyin;1;1;available
+3813285;2021-12-11;18:00:00.000;India;Indian Super league;2021/2022;1238;108;Goa;Bengaluru;2;1;available
+3813310;2021-12-12;16:00:00.000;India;Indian Super league;2021/2022;1238;108;East Bengal;Kerala Blasters;1;1;available
+3802683;2021-12-12;21:45:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;AS Monaco;2;0;available
+3813290;2021-12-13;16:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;NorthEast United;5;1;available
+3813269;2021-12-14;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Odisha;Jamshedpur;0;4;available
+3813286;2021-12-15;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Mumbai City;Chennaiyin;1;0;available
+3813287;2021-12-16;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Bengaluru;Mohun Bagan Super Giant;3;3;available
+3813276;2021-12-17;16:00:00.000;India;Indian Super league;2021/2022;1238;108;NorthEast United;East Bengal;2;0;available
+3813279;2021-12-18;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Chennaiyin;Odisha;2;1;available
+3813272;2021-12-18;18:00:00.000;India;Indian Super league;2021/2022;1238;108;Goa;SC Delhi;1;1;available
+3813282;2021-12-19;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Mumbai City;Kerala Blasters;0;3;available
+3813307;2021-12-20;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;Bengaluru;0;0;available
+3813306;2021-12-21;16:00:00.000;India;Indian Super league;2021/2022;1238;108;NorthEast United;Mohun Bagan Super Giant;2;3;available
+3813278;2021-12-22;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Chennaiyin;Kerala Blasters;0;3;available
+3802690;2021-12-22;22:00:00.000;France;Ligue 1;2021/2022;7;108;Lorient;Paris Saint-Germain;1;1;available
+3813304;2021-12-23;16:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;East Bengal;1;1;available
+3813308;2021-12-24;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Odisha;Goa;1;1;available
+3813275;2021-12-26;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;Jamshedpur;1;1;available
+3813318;2021-12-27;16:00:00.000;India;Indian Super league;2021/2022;1238;108;NorthEast United;Mumbai City;3;3;available
+3813295;2021-12-28;16:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;Odisha;6;1;available
+3813303;2021-12-29;14:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;Goa;2;1;available
+3813283;2021-12-30;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Chennaiyin;Bengaluru;2;4;available
+3813271;2022-01-02;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;Goa;2;2;available
+3813311;2022-01-02;18:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;Chennaiyin;0;1;available
+3813273;2022-01-03;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Odisha;Mumbai City;4;2;available
+3813293;2022-01-04;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Bengaluru;East Bengal;1;1;available
+3813264;2022-01-05;14:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;SC Delhi;2;2;available
+3813302;2022-01-06;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;NorthEast United;3;2;available
+3813265;2022-01-07;16:00:00.000;India;Indian Super league;2021/2022;1238;108;East Bengal;Mumbai City;0;0;available
+3813266;2022-01-08;18:00:00.000;India;Indian Super league;2021/2022;1238;108;Goa;Chennaiyin;1;0;available
+3813305;2022-01-09;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;SC Delhi;1;0;available
+3817849;2022-01-10;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Mumbai City;Bengaluru;0;3;available
+3817850;2022-01-11;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;East Bengal;1;0;available
+3817851;2022-01-12;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Odisha;Kerala Blasters;0;2;available
+3817879;2022-01-13;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Chennaiyin;SC Delhi;1;1;available
+3817890;2022-01-14;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Goa;NorthEast United;1;1;available
+3817865;2022-01-18;16:00:00.000;India;Indian Super league;2021/2022;1238;108;NorthEast United;Odisha;0;2;available
+3817853;2022-01-19;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Goa;East Bengal;1;2;available
+3817876;2022-01-22;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Chennaiyin;NorthEast United;2;1;available
+3813313;2022-01-23;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;Odisha;0;0;available
+3817874;2022-01-23;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Bengaluru;Goa;1;1;available
+3802802;2022-01-23;21:45:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Stade de Reims;4;0;available
+3817878;2022-01-24;16:00:00.000;India;Indian Super league;2021/2022;1238;108;East Bengal;SC Delhi;0;4;available
+3817867;2022-01-25;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Mumbai City;NorthEast United;1;1;available
+3817868;2022-01-26;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Bengaluru;Chennaiyin;3;0;available
+3817860;2022-01-27;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Odisha;SC Delhi;2;3;available
+3817875;2022-01-28;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;Goa;1;0;available
+3817888;2022-01-29;14:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;East Bengal;3;1;available
+3817861;2022-01-30;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;Bengaluru;0;1;available
+3817871;2022-01-31;16:00:00.000;India;Indian Super league;2021/2022;1238;108;NorthEast United;SC Delhi;0;5;available
+3817894;2022-02-01;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Goa;Odisha;1;1;available
+3817882;2022-02-02;16:00:00.000;India;Indian Super league;2021/2022;1238;108;East Bengal;Chennaiyin;2;2;available
+3817864;2022-02-03;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Mumbai City;Mohun Bagan Super Giant;1;1;available
+3817886;2022-02-04;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;NorthEast United;2;1;available
+3817883;2022-02-05;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Bengaluru;Jamshedpur;3;1;available
+3817852;2022-02-06;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Chennaiyin;Mumbai City;0;1;available
+3802907;2022-02-06;21:45:00.000;France;Ligue 1;2021/2022;7;108;Lille;Paris Saint-Germain;1;5;available
+3817896;2022-02-07;16:00:00.000;India;Indian Super league;2021/2022;1238;108;East Bengal;Odisha;1;2;available
+3817884;2022-02-08;16:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;Mohun Bagan Super Giant;1;2;available
+3817895;2022-02-09;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Chennaiyin;Goa;0;5;available
+3817881;2022-02-10;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;Kerala Blasters;3;0;available
+3817869;2022-02-11;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Bengaluru;SC Delhi;1;2;available
+3802795;2022-02-11;22:00:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Rennes;1;0;available
+3817873;2022-02-12;14:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;NorthEast United;3;1;available
+3817862;2022-02-13;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Mumbai City;Odisha;4;1;available
+3817902;2022-02-14;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;East Bengal;1;0;available
+3817848;2022-02-15;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Goa;Mohun Bagan Super Giant;0;2;available
+3817880;2022-02-16;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Odisha;Chennaiyin;2;2;available
+3817901;2022-02-17;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;Mumbai City;3;2;available
+3817877;2022-02-18;16:00:00.000;India;Indian Super league;2021/2022;1238;108;NorthEast United;Bengaluru;2;1;available
+3817855;2022-02-19;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;Mohun Bagan Super Giant;2;2;available
+3817863;2022-02-19;18:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;Goa;3;2;available
+3802839;2022-02-19;22:00:00.000;France;Ligue 1;2021/2022;7;108;Nantes;Paris Saint-Germain;3;1;available
+3817900;2022-02-20;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Chennaiyin;Jamshedpur;1;4;available
+3817872;2022-02-21;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Bengaluru;Odisha;2;1;available
+3817885;2022-02-22;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Mumbai City;East Bengal;1;0;available
+3817897;2022-02-23;16:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;Kerala Blasters;2;1;available
+3817892;2022-02-24;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Odisha;Mohun Bagan Super Giant;1;1;available
+3817859;2022-02-25;16:00:00.000;India;Indian Super league;2021/2022;1238;108;NorthEast United;Jamshedpur;2;3;available
+3817898;2022-02-26;18:00:00.000;India;Indian Super league;2021/2022;1238;108;Goa;Mumbai City;0;2;available
+3817858;2022-02-26;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;Chennaiyin;3;0;available
+3802709;2022-02-26;22:00:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Saint-Étienne;3;1;available
+3817854;2022-02-27;14:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;Bengaluru;2;0;available
+3817893;2022-02-28;16:00:00.000;India;Indian Super league;2021/2022;1238;108;East Bengal;NorthEast United;1;1;available
+3817857;2022-03-01;16:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;Jamshedpur;0;3;available
+3817866;2022-03-02;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;Mumbai City;3;1;available
+3817889;2022-03-03;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Chennaiyin;Mohun Bagan Super Giant;0;1;available
+3817899;2022-03-04;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;Odisha;5;1;available
+3817891;2022-03-05;16:00:00.000;India;Indian Super league;2021/2022;1238;108;East Bengal;Bengaluru;0;1;available
+3817887;2022-03-05;18:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;Mumbai City;2;1;available
+3802805;2022-03-05;22:00:00.000;France;Ligue 1;2021/2022;7;108;OGC Nice;Paris Saint-Germain;1;0;available
+3817870;2022-03-06;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Goa;Kerala Blasters;4;4;available
+3817856;2022-03-07;14:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;Jamshedpur;0;1;available
+3827337;2022-03-11;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Jamshedpur;Kerala Blasters;0;1;available
+3827338;2022-03-12;16:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;Mohun Bagan Super Giant;3;1;available
+3802904;2022-03-13;14:00:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Bordeaux;3;0;available
+3827335;2022-03-15;16:00:00.000;India;Indian Super league;2021/2022;1238;108;Kerala Blasters;Jamshedpur;1;1;available
+3827336;2022-03-16;14:00:00.000;India;Indian Super league;2021/2022;1238;108;Mohun Bagan Super Giant;SC Delhi;1;0;available
+3827767;2022-03-20;16:00:00.000;India;Indian Super league;2021/2022;1238;108;SC Delhi;Kerala Blasters;1;1;available
+3802818;2022-04-03;20:45:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Lorient;5;1;available
+3803000;2022-04-09;21:00:00.000;France;Ligue 1;2021/2022;7;108;Clermont Foot;Paris Saint-Germain;1;6;available
+3802983;2022-04-17;18:45:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Olympique de Marseille;2;1;available
+3802676;2022-04-23;21:00:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Lens;1;1;available
+3802643;2022-04-29;21:00:00.000;France;Ligue 1;2021/2022;7;108;Strasbourg;Paris Saint-Germain;3;3;available
+3802930;2022-05-08;20:45:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Troyes;2;2;available
+3802665;2022-05-14;21:00:00.000;France;Ligue 1;2021/2022;7;108;Montpellier;Paris Saint-Germain;0;4;available
+3802948;2022-05-21;21:00:00.000;France;Ligue 1;2021/2022;7;108;Paris Saint-Germain;Metz;5;0;available
+3835319;2022-07-06;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;England Women's;Austria Women's;1;0;available
+3835320;2022-07-07;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Norway Women's;Northern Ireland W;4;1;available
+3835321;2022-07-08;16:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Spain Women's;WNT Finland;4;1;available
+3835322;2022-07-08;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Germany Women's;Denmark Women's;4;0;available
+3835324;2022-07-09;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Netherlands Women's;Sweden Women's;1;1;available
+3835323;2022-07-09;16:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Portugal Women's;Switzerland Women's;2;2;available
+3835326;2022-07-10;16:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Belgium Women's;Iceland Women's;1;1;available
+3835325;2022-07-10;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;France Women's;Italy Women's;5;1;available
+3835327;2022-07-11;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;England Women's;Norway Women's;8;0;available
+3835328;2022-07-11;16:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Austria Women's;Northern Ireland W;2;0;available
+3835330;2022-07-12;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Germany Women's;Spain Women's;2;0;available
+3835329;2022-07-12;16:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Denmark Women's;WNT Finland;1;0;available
+3835331;2022-07-13;16:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Sweden Women's;Switzerland Women's;2;1;available
+3835332;2022-07-13;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Netherlands Women's;Portugal Women's;3;2;available
+3835334;2022-07-14;16:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Italy Women's;Iceland Women's;1;1;available
+3835333;2022-07-14;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;France Women's;Belgium Women's;2;1;available
+3835336;2022-07-15;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Austria Women's;Norway Women's;1;0;available
+3835335;2022-07-15;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Northern Ireland W;England Women's;0;5;available
+3835337;2022-07-16;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Denmark Women's;Spain Women's;0;1;available
+3835338;2022-07-16;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;WNT Finland;Germany Women's;0;3;available
+3835339;2022-07-17;16:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Switzerland Women's;Netherlands Women's;1;4;available
+3835340;2022-07-17;16:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Sweden Women's;Portugal Women's;5;0;available
+3835342;2022-07-18;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Iceland Women's;France Women's;1;1;available
+3835341;2022-07-18;21:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Italy Women's;Belgium Women's;0;1;available
+3844384;2022-07-20;21:00:00.000;Europe;UEFA Women's Euro;2022;53;106;England Women's;Spain Women's;2;1;available
+3844385;2022-07-21;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Germany Women's;Austria Women's;2;0;available
+3844386;2022-07-22;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Sweden Women's;Belgium Women's;1;0;available
+3844387;2022-07-23;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;France Women's;Netherlands Women's;1;0;available
+3845506;2022-07-26;21:00:00.000;Europe;UEFA Women's Euro;2022;53;106;England Women's;Sweden Women's;4;0;available
+3845507;2022-07-27;19:00:00.000;Europe;UEFA Women's Euro;2022;53;106;Germany Women's;France Women's;2;1;available
+3847567;2022-07-31;18:00:00.000;Europe;UEFA Women's Euro;2022;53;106;England Women's;Germany Women's;2;1;available
+3837650;2022-08-06;21:00:00.000;France;Ligue 1;2022/2023;7;235;Clermont Foot;Paris Saint-Germain;0;5;available
+3837659;2022-08-13;21:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Montpellier;5;2;available
+3837662;2022-08-21;20:45:00.000;France;Ligue 1;2022/2023;7;235;Lille;Paris Saint-Germain;1;7;available
+3837680;2022-08-28;20:45:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;AS Monaco;1;1;available
+3837683;2022-08-31;21:00:00.000;France;Ligue 1;2022/2023;7;235;Toulouse;Paris Saint-Germain;0;3;available
+3837695;2022-09-03;21:00:00.000;France;Ligue 1;2022/2023;7;235;Nantes;Paris Saint-Germain;0;3;available
+3837706;2022-09-10;17:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Stade Brestois;1;0;available
+3837717;2022-09-18;20:45:00.000;France;Ligue 1;2022/2023;7;235;Lyon;Paris Saint-Germain;0;1;available
+3837727;2022-10-01;21:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;OGC Nice;2;1;available
+3837747;2022-10-16;20:45:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Olympique de Marseille;1;0;available
+3837752;2022-10-21;21:00:00.000;France;Ligue 1;2022/2023;7;235;AC Ajaccio;Paris Saint-Germain;0;3;available
+3837771;2022-10-29;17:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Troyes;4;3;available
+3837785;2022-11-13;14:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Auxerre;5;0;available
+3857286;2022-11-20;16:00:00.000;International;FIFA World Cup;2022;43;106;Qatar;Ecuador;0;2;available
+3857271;2022-11-21;13:00:00.000;International;FIFA World Cup;2022;43;106;England;Iran;6;2;available
+3857285;2022-11-21;16:00:00.000;International;FIFA World Cup;2022;43;106;Senegal;Netherlands;0;2;available
+3857282;2022-11-21;19:00:00.000;International;FIFA World Cup;2022;43;106;United States;Wales;1;1;available
+3857254;2022-11-22;13:00:00.000;International;FIFA World Cup;2022;43;106;Denmark;Tunisia;0;0;available
+3857265;2022-11-22;16:00:00.000;International;FIFA World Cup;2022;43;106;Mexico;Poland;0;0;available
+3857300;2022-11-22;10:00:00.000;International;FIFA World Cup;2022;43;106;Argentina;Saudi Arabia;1;2;available
+3857279;2022-11-22;19:00:00.000;International;FIFA World Cup;2022;43;106;France;Australia;4;1;available
+3857277;2022-11-23;10:00:00.000;International;FIFA World Cup;2022;43;106;Morocco;Croatia;0;0;available
+3857284;2022-11-23;13:00:00.000;International;FIFA World Cup;2022;43;106;Germany;Japan;1;2;available
+3857268;2022-11-23;19:00:00.000;International;FIFA World Cup;2022;43;106;Belgium;Canada;1;0;available
+3857291;2022-11-23;16:00:00.000;International;FIFA World Cup;2022;43;106;Spain;Costa Rica;7;0;available
+3857290;2022-11-24;10:00:00.000;International;FIFA World Cup;2022;43;106;Switzerland;Cameroon;1;0;available
+3857298;2022-11-24;16:00:00.000;International;FIFA World Cup;2022;43;106;Portugal;Ghana;3;2;available
+3857258;2022-11-24;19:00:00.000;International;FIFA World Cup;2022;43;106;Brazil;Serbia;2;0;available
+3857287;2022-11-24;13:00:00.000;International;FIFA World Cup;2022;43;106;Uruguay;South Korea;0;0;available
+3857274;2022-11-25;16:00:00.000;International;FIFA World Cup;2022;43;106;Netherlands;Ecuador;1;1;available
+3857272;2022-11-25;19:00:00.000;International;FIFA World Cup;2022;43;106;England;United States;0;0;available
+3857273;2022-11-25;10:00:00.000;International;FIFA World Cup;2022;43;106;Wales;Iran;0;2;available
+3857301;2022-11-25;13:00:00.000;International;FIFA World Cup;2022;43;106;Qatar;Senegal;1;3;available
+3857297;2022-11-26;13:00:00.000;International;FIFA World Cup;2022;43;106;Poland;Saudi Arabia;2;0;available
+3857266;2022-11-26;16:00:00.000;International;FIFA World Cup;2022;43;106;France;Denmark;2;1;available
+3857288;2022-11-26;10:00:00.000;International;FIFA World Cup;2022;43;106;Tunisia;Australia;0;1;available
+3857289;2022-11-26;19:00:00.000;International;FIFA World Cup;2022;43;106;Argentina;Mexico;2;0;available
+3857295;2022-11-27;10:00:00.000;International;FIFA World Cup;2022;43;106;Japan;Costa Rica;0;1;available
+3857263;2022-11-27;19:00:00.000;International;FIFA World Cup;2022;43;106;Spain;Germany;1;1;available
+3857283;2022-11-27;13:00:00.000;International;FIFA World Cup;2022;43;106;Belgium;Morocco;0;2;available
+3857281;2022-11-27;16:00:00.000;International;FIFA World Cup;2022;43;106;Croatia;Canada;4;1;available
+3857269;2022-11-28;16:00:00.000;International;FIFA World Cup;2022;43;106;Brazil;Switzerland;1;0;available
+3857270;2022-11-28;19:00:00.000;International;FIFA World Cup;2022;43;106;Portugal;Uruguay;2;0;available
+3857259;2022-11-28;10:00:00.000;International;FIFA World Cup;2022;43;106;Cameroon;Serbia;3;3;available
+3857299;2022-11-28;13:00:00.000;International;FIFA World Cup;2022;43;106;South Korea;Ghana;2;3;available
+3857278;2022-11-29;19:00:00.000;International;FIFA World Cup;2022;43;106;Iran;United States;0;1;available
+3857261;2022-11-29;19:00:00.000;International;FIFA World Cup;2022;43;106;Wales;England;0;3;available
+3857294;2022-11-29;15:00:00.000;International;FIFA World Cup;2022;43;106;Netherlands;Qatar;2;0;available
+3857267;2022-11-29;15:00:00.000;International;FIFA World Cup;2022;43;106;Ecuador;Senegal;1;2;available
+3857275;2022-11-30;15:00:00.000;International;FIFA World Cup;2022;43;106;Tunisia;France;1;0;available
+3857257;2022-11-30;15:00:00.000;International;FIFA World Cup;2022;43;106;Australia;Denmark;1;0;available
+3857260;2022-11-30;19:00:00.000;International;FIFA World Cup;2022;43;106;Saudi Arabia;Mexico;1;2;available
+3857264;2022-11-30;19:00:00.000;International;FIFA World Cup;2022;43;106;Poland;Argentina;0;2;available
+3857276;2022-12-01;15:00:00.000;International;FIFA World Cup;2022;43;106;Canada;Morocco;1;2;available
+3857296;2022-12-01;15:00:00.000;International;FIFA World Cup;2022;43;106;Croatia;Belgium;0;0;available
+3857255;2022-12-01;19:00:00.000;International;FIFA World Cup;2022;43;106;Japan;Spain;2;1;available
+3857292;2022-12-01;19:00:00.000;International;FIFA World Cup;2022;43;106;Costa Rica;Germany;2;4;available
+3857256;2022-12-02;19:00:00.000;International;FIFA World Cup;2022;43;106;Serbia;Switzerland;2;3;available
+3857293;2022-12-02;15:00:00.000;International;FIFA World Cup;2022;43;106;Ghana;Uruguay;0;2;available
+3857280;2022-12-02;19:00:00.000;International;FIFA World Cup;2022;43;106;Cameroon;Brazil;1;0;available
+3857262;2022-12-02;15:00:00.000;International;FIFA World Cup;2022;43;106;South Korea;Portugal;2;1;available
+3869151;2022-12-03;21:00:00.000;International;FIFA World Cup;2022;43;106;Argentina;Australia;2;1;available
+3869117;2022-12-03;17:00:00.000;International;FIFA World Cup;2022;43;106;Netherlands;United States;3;1;available
+3869118;2022-12-04;21:00:00.000;International;FIFA World Cup;2022;43;106;England;Senegal;3;0;available
+3869152;2022-12-04;17:00:00.000;International;FIFA World Cup;2022;43;106;France;Poland;3;1;available
+3869219;2022-12-05;17:00:00.000;International;FIFA World Cup;2022;43;106;Japan;Croatia;1;1;available
+3869253;2022-12-05;21:00:00.000;International;FIFA World Cup;2022;43;106;Brazil;South Korea;4;1;available
+3869254;2022-12-06;21:00:00.000;International;FIFA World Cup;2022;43;106;Portugal;Switzerland;6;1;available
+3869220;2022-12-06;17:00:00.000;International;FIFA World Cup;2022;43;106;Morocco;Spain;0;0;available
+3869321;2022-12-09;19:00:00.000;International;FIFA World Cup;2022;43;106;Netherlands;Argentina;2;2;available
+3869420;2022-12-09;17:00:00.000;International;FIFA World Cup;2022;43;106;Croatia;Brazil;1;1;available
+3869486;2022-12-10;17:00:00.000;International;FIFA World Cup;2022;43;106;Morocco;Portugal;1;0;available
+3869354;2022-12-10;21:00:00.000;International;FIFA World Cup;2022;43;106;England;France;1;2;available
+3869519;2022-12-13;21:00:00.000;International;FIFA World Cup;2022;43;106;Argentina;Croatia;3;0;available
+3869552;2022-12-14;21:00:00.000;International;FIFA World Cup;2022;43;106;France;Morocco;2;0;available
+3869684;2022-12-17;17:00:00.000;International;FIFA World Cup;2022;43;106;Croatia;Morocco;2;1;available
+3869685;2022-12-18;17:00:00.000;International;FIFA World Cup;2022;43;106;Argentina;France;3;3;available
+3837818;2023-01-11;22:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Angers;2;0;available
+3837827;2023-01-15;21:45:00.000;France;Ligue 1;2022/2023;7;235;Rennes;Paris Saint-Germain;1;0;available
+3837839;2023-01-29;21:45:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Stade de Reims;1;1;available
+3837844;2023-02-01;22:00:00.000;France;Ligue 1;2022/2023;7;235;Montpellier;Paris Saint-Germain;1;3;available
+3837859;2023-02-04;18:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Toulouse;2;1;available
+3837876;2023-02-19;14:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Lille;4;3;available
+3837885;2023-02-26;19:45:00.000;France;Ligue 1;2022/2023;7;235;Olympique de Marseille;Paris Saint-Germain;0;3;available
+3837896;2023-03-04;22:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Nantes;4;2;available
+3837902;2023-03-11;22:00:00.000;France;Ligue 1;2022/2023;7;235;Stade Brestois;Paris Saint-Germain;1;2;available
+3837918;2023-03-19;18:05:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Rennes;0;2;available
+3881483;2023-03-25;18:00:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;KC Current;1;0;available
+3881486;2023-03-26;23:00:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;Orlando Pride;4;0;available
+3881485;2023-03-26;22:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;Seattle Reign;1;0;available
+3881484;2023-03-26;04:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;Chicago Red Stars;3;2;available
+3881488;2023-03-27;03:00:00.000;United States of America;NWSL;2023;49;107;Angel City;NJ/NY Gotham FC;1;2;available
+3881487;2023-03-27;01:00:00.000;United States of America;NWSL;2023;49;107;Houston Dash;Racing Louisville FC;0;0;available
+3881491;2023-04-01;21:00:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;Washington Spirit;2;2;available
+3881490;2023-04-01;20:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;Houston Dash;1;2;available
+3881489;2023-04-01;16:30:00.000;United States of America;NWSL;2023;49;107;KC Current;Portland Thorns;1;4;available
+3837928;2023-04-02;20:45:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Lyon;0;1;available
+3881494;2023-04-02;23:30:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;Angel City;1;2;available
+3881493;2023-04-02;04:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;North Carolina Courage;3;1;available
+3881492;2023-04-02;01:30:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;Seattle Reign;0;2;available
+3837938;2023-04-08;21:00:00.000;France;Ligue 1;2022/2023;7;235;OGC Nice;Paris Saint-Germain;0;2;available
+3837947;2023-04-15;21:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Lens;3;1;available
+3881495;2023-04-15;04:30:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;Houston Dash;1;1;available
+3881500;2023-04-16;04:00:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;San Diego Wave;1;0;available
+3881499;2023-04-16;04:00:00.000;United States of America;NWSL;2023;49;107;Angel City;Racing Louisville FC;2;2;available
+3881498;2023-04-16;00:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;KC Current;4;2;available
+3881497;2023-04-16;01:00:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;NJ/NY Gotham FC;0;2;available
+3881496;2023-04-16;01:00:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;Washington Spirit;1;2;available
+3837954;2023-04-21;21:00:00.000;France;Ligue 1;2022/2023;7;235;Angers;Paris Saint-Germain;1;2;available
+3881502;2023-04-22;21:30:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;Chicago Red Stars;5;2;available
+3881501;2023-04-23;21:00:00.000;United States of America;NWSL;2023;49;107;KC Current;Orlando Pride;2;0;available
+3881505;2023-04-23;01:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;Houston Dash;0;0;available
+3881504;2023-04-23;04:30:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;Racing Louisville FC;2;0;available
+3881503;2023-04-23;01:30:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;North Carolina Courage;1;0;available
+3881506;2023-04-24;02:00:00.000;United States of America;NWSL;2023;49;107;Angel City;San Diego Wave;0;2;available
+3881507;2023-04-29;03:30:00.000;United States of America;NWSL;2023;49;107;Houston Dash;North Carolina Courage;0;1;available
+3837963;2023-04-30;18:05:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Lorient;1;3;available
+3881512;2023-04-30;22:00:00.000;United States of America;NWSL;2023;49;107;KC Current;NJ/NY Gotham FC;2;0;available
+3881508;2023-04-30;02:30:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;Seattle Reign;2;2;available
+3881511;2023-04-30;03:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;Washington Spirit;1;1;available
+3881510;2023-04-30;05:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;Orlando Pride;1;3;available
+3881509;2023-04-30;05:30:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;Angel City;3;3;available
+3881513;2023-05-06;20:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;San Diego Wave;3;1;available
+3881515;2023-05-07;02:00:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;Racing Louisville FC;1;0;available
+3881516;2023-05-07;02:00:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;Portland Thorns;3;3;available
+3881514;2023-05-07;05:00:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;Houston Dash;2;0;available
+3881517;2023-05-08;00:00:00.000;United States of America;NWSL;2023;49;107;Angel City;KC Current;3;2;available
+3881518;2023-05-08;01:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;NJ/NY Gotham FC;1;2;available
+3837987;2023-05-13;22:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;AC Ajaccio;5;0;available
+3881519;2023-05-13;03:30:00.000;United States of America;NWSL;2023;49;107;Houston Dash;Portland Thorns;2;1;available
+3881520;2023-05-13;02:30:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;Chicago Red Stars;3;0;available
+3881524;2023-05-14;22:00:00.000;United States of America;NWSL;2023;49;107;KC Current;San Diego Wave;0;2;available
+3881522;2023-05-14;05:00:00.000;United States of America;NWSL;2023;49;107;Angel City;Washington Spirit;0;1;available
+3881521;2023-05-14;22:00:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;Seattle Reign;1;0;available
+3881523;2023-05-15;00:30:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;Orlando Pride;0;0;available
+3837998;2023-05-21;21:45:00.000;France;Ligue 1;2022/2023;7;235;Auxerre;Paris Saint-Germain;1;2;available
+3881529;2023-05-21;03:30:00.000;United States of America;NWSL;2023;49;107;Houston Dash;San Diego Wave;0;3;available
+3881528;2023-05-21;00:00:00.000;United States of America;NWSL;2023;49;107;KC Current;Racing Louisville FC;0;2;available
+3881526;2023-05-21;02:00:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;Angel City;0;0;available
+3881527;2023-05-21;02:00:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;Washington Spirit;2;1;available
+3881525;2023-05-22;00:00:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;Chicago Red Stars;4;0;available
+3881530;2023-05-22;01:00:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;NJ/NY Gotham FC;1;4;available
+3838004;2023-05-27;22:00:00.000;France;Ligue 1;2022/2023;7;235;Strasbourg;Paris Saint-Germain;1;1;available
+3881531;2023-05-27;00:00:00.000;United States of America;NWSL;2023;49;107;KC Current;Houston Dash;0;2;available
+3881532;2023-05-27;05:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;Portland Thorns;1;1;available
+3881533;2023-05-27;22:30:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;Angel City;4;1;available
+3881535;2023-05-28;03:00:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;North Carolina Courage;1;2;available
+3881534;2023-05-28;03:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;Orlando Pride;1;0;available
+3881536;2023-05-29;00:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;NJ/NY Gotham FC;1;1;available
+3838017;2023-06-03;22:00:00.000;France;Ligue 1;2022/2023;7;235;Paris Saint-Germain;Clermont Foot;2;3;available
+3881540;2023-06-04;00:30:00.000;United States of America;NWSL;2023;49;107;KC Current;North Carolina Courage;1;0;available
+3881537;2023-06-04;03:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;Racing Louisville FC;1;1;available
+3881541;2023-06-04;03:30:00.000;United States of America;NWSL;2023;49;107;Houston Dash;Orlando Pride;2;0;available
+3881538;2023-06-04;03:00:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;Portland Thorns;0;2;available
+3881539;2023-06-05;01:00:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;San Diego Wave;0;1;available
+3881542;2023-06-06;05:00:00.000;United States of America;NWSL;2023;49;107;Angel City;Chicago Red Stars;1;2;available
+3881544;2023-06-10;03:00:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;San Diego Wave;0;0;available
+3881546;2023-06-11;02:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;Angel City;2;1;available
+3881545;2023-06-11;02:00:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;KC Current;2;1;available
+3881543;2023-06-11;03:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;North Carolina Courage;0;5;available
+3881548;2023-06-12;02:00:00.000;United States of America;NWSL;2023;49;107;Houston Dash;NJ/NY Gotham FC;1;1;available
+3881547;2023-06-12;02:00:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;Portland Thorns;3;1;available
+3881549;2023-06-17;23:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;Angel City;1;2;available
+3881551;2023-06-18;02:00:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;Orlando Pride;3;0;available
+3881550;2023-06-18;23:00:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;NJ/NY Gotham FC;2;0;available
+3881553;2023-06-18;23:00:00.000;United States of America;NWSL;2023;49;107;KC Current;Washington Spirit;2;3;available
+3881552;2023-06-18;03:30:00.000;United States of America;NWSL;2023;49;107;Houston Dash;Seattle Reign;0;0;available
+3881554;2023-06-19;01:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;Portland Thorns;2;3;available
+3881558;2023-06-24;23:00:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;KC Current;1;2;available
+3881555;2023-06-24;05:30:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;Washington Spirit;4;2;available
+3881557;2023-06-25;02:00:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;Racing Louisville FC;1;0;available
+3881556;2023-06-25;05:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;Seattle Reign;1;2;available
+3881560;2023-06-26;03:00:00.000;United States of America;NWSL;2023;49;107;Angel City;Houston Dash;0;0;available
+3881559;2023-06-26;00:30:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;Chicago Red Stars;2;1;available
+3881561;2023-07-01;22:30:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;Racing Louisville FC;2;2;available
+3881566;2023-07-02;02:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;Orlando Pride;0;3;available
+3881565;2023-07-02;02:30:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;Houston Dash;1;0;available
+3881563;2023-07-02;02:00:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;KC Current;0;1;available
+3881564;2023-07-02;03:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;San Diego Wave;1;0;available
+3881562;2023-07-03;00:30:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;Angel City;0;0;available
+3881569;2023-07-08;02:00:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;Seattle Reign;1;0;available
+3881568;2023-07-08;00:00:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;KC Current;2;1;available
+3881567;2023-07-08;03:30:00.000;United States of America;NWSL;2023;49;107;Houston Dash;Chicago Red Stars;0;1;available
+3881571;2023-07-09;05:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;Washington Spirit;2;2;available
+3881572;2023-07-10;03:00:00.000;United States of America;NWSL;2023;49;107;Angel City;North Carolina Courage;2;1;available
+3881570;2023-07-10;00:30:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;Portland Thorns;2;1;available
+3893787;2023-07-20;10:00:00.000;International;Women's World Cup;2023;72;107;New Zealand Women's;Norway Women's;1;0;available
+3893788;2023-07-20;13:00:00.000;International;Women's World Cup;2023;72;107;Australia Women's;Republic of Ireland Women's;1;0;available
+3893790;2023-07-21;02:30:00.000;International;Women's World Cup;2023;72;107;Nigeria Women's;Canada Women's;0;0;available
+3893791;2023-07-21;07:30:00.000;International;Women's World Cup;2023;72;107;Spain Women's;Costa Rica Women's;3;0;available
+3893789;2023-07-21;05:00:00.000;International;Women's World Cup;2023;72;107;Philippines Women's;Switzerland Women's;0;2;available
+3893795;2023-07-22;12:00:00.000;International;Women's World Cup;2023;72;107;Denmark Women's;China PR Women's;1;0;available
+3893793;2023-07-22;07:00:00.000;International;Women's World Cup;2023;72;107;Zambia W;Japan Women's;0;5;available
+3893794;2023-07-22;09:30:00.000;International;Women's World Cup;2023;72;107;England Women's;Haiti Women's;1;0;available
+3893792;2023-07-22;01:00:00.000;International;Women's World Cup;2023;72;107;United States Women's;Vietnam Women's;3;0;available
+3893798;2023-07-23;10:00:00.000;International;Women's World Cup;2023;72;107;France Women's;Jamaica Women's;0;0;available
+3893796;2023-07-23;05:00:00.000;International;Women's World Cup;2023;72;107;Sweden Women's;South Africa Women's;2;1;available
+3893797;2023-07-23;07:30:00.000;International;Women's World Cup;2023;72;107;Netherlands Women's;Portugal Women's;1;0;available
+3893799;2023-07-24;08:30:00.000;International;Women's World Cup;2023;72;107;Germany Women's;Morocco Women's;6;0;available
+3893800;2023-07-24;06:00:00.000;International;Women's World Cup;2023;72;107;Italy Women's;Argentina Women's;1;0;available
+3893801;2023-07-24;11:00:00.000;International;Women's World Cup;2023;72;107;Brazil Women's;Panama Women's;4;0;available
+3893802;2023-07-25;02:00:00.000;International;Women's World Cup;2023;72;107;Colombia Women's;Korea Republic Women's;2;0;available
+3893804;2023-07-25;08:00:00.000;International;Women's World Cup;2023;72;107;Switzerland Women's;Norway Women's;0;0;available
+3893803;2023-07-25;08:30:00.000;International;Women's World Cup;2023;72;107;New Zealand Women's;Philippines Women's;0;1;available
+3893805;2023-07-26;05:00:00.000;International;Women's World Cup;2023;72;107;Japan Women's;Costa Rica Women's;2;0;available
+3893806;2023-07-26;07:30:00.000;International;Women's World Cup;2023;72;107;Spain Women's;Zambia W;5;0;available
+3893807;2023-07-26;12:00:00.000;International;Women's World Cup;2023;72;107;Canada Women's;Republic of Ireland Women's;2;1;available
+3893808;2023-07-27;01:00:00.000;International;Women's World Cup;2023;72;107;United States Women's;Netherlands Women's;1;1;available
+3893810;2023-07-27;07:30:00.000;International;Women's World Cup;2023;72;107;Portugal Women's;Vietnam Women's;2;0;available
+3893809;2023-07-27;13:00:00.000;International;Women's World Cup;2023;72;107;Australia Women's;Nigeria Women's;2;3;available
+3893813;2023-07-28;11:00:00.000;International;Women's World Cup;2023;72;107;China PR Women's;Haiti Women's;1;0;available
+3893811;2023-07-28;08:30:00.000;International;Women's World Cup;2023;72;107;England Women's;Denmark Women's;1;0;available
+3893812;2023-07-28;00:00:00.000;International;Women's World Cup;2023;72;107;Argentina Women's;South Africa Women's;2;2;available
+3893815;2023-07-29;10:00:00.000;International;Women's World Cup;2023;72;107;France Women's;Brazil Women's;2;1;available
+3893816;2023-07-29;12:30:00.000;International;Women's World Cup;2023;72;107;Panama Women's;Jamaica Women's;0;1;available
+3893814;2023-07-29;07:30:00.000;International;Women's World Cup;2023;72;107;Sweden Women's;Italy Women's;5;0;available
+3893818;2023-07-30;09:30:00.000;International;Women's World Cup;2023;72;107;Germany Women's;Colombia Women's;1;2;available
+3893819;2023-07-30;04:30:00.000;International;Women's World Cup;2023;72;107;Korea Republic Women's;Morocco Women's;0;1;available
+3893820;2023-07-30;07:00:00.000;International;Women's World Cup;2023;72;107;Norway Women's;Philippines Women's;6;0;available
+3893817;2023-07-30;10:00:00.000;International;Women's World Cup;2023;72;107;Switzerland Women's;New Zealand Women's;0;0;available
+3893824;2023-07-31;10:00:00.000;International;Women's World Cup;2023;72;107;Republic of Ireland Women's;Nigeria Women's;0;0;available
+3893823;2023-07-31;07:00:00.000;International;Women's World Cup;2023;72;107;Costa Rica Women's;Zambia W;1;3;available
+3893821;2023-07-31;13:00:00.000;International;Women's World Cup;2023;72;107;Canada Women's;Australia Women's;0;4;available
+3893822;2023-07-31;07:00:00.000;International;Women's World Cup;2023;72;107;Japan Women's;Spain Women's;4;0;available
+3893825;2023-08-01;11:00:00.000;International;Women's World Cup;2023;72;107;Haiti Women's;Denmark Women's;0;2;available
+3893827;2023-08-01;07:00:00.000;International;Women's World Cup;2023;72;107;Vietnam Women's;Netherlands Women's;0;7;available
+3893826;2023-08-01;07:00:00.000;International;Women's World Cup;2023;72;107;Portugal Women's;United States Women's;0;0;available
+3893828;2023-08-01;11:00:00.000;International;Women's World Cup;2023;72;107;China PR Women's;England Women's;1;6;available
+3893832;2023-08-02;10:00:00.000;International;Women's World Cup;2023;72;107;Jamaica Women's;Brazil Women's;0;0;available
+3893829;2023-08-02;10:00:00.000;International;Women's World Cup;2023;72;107;Panama Women's;France Women's;3;6;available
+3893830;2023-08-02;07:00:00.000;International;Women's World Cup;2023;72;107;Argentina Women's;Sweden Women's;0;2;available
+3893831;2023-08-02;07:00:00.000;International;Women's World Cup;2023;72;107;South Africa Women's;Italy Women's;3;2;available
+3893834;2023-08-03;10:00:00.000;International;Women's World Cup;2023;72;107;Morocco Women's;Colombia Women's;1;0;available
+3893833;2023-08-03;10:00:00.000;International;Women's World Cup;2023;72;107;Korea Republic Women's;Germany Women's;1;1;available
+3901734;2023-08-05;08:00:00.000;International;Women's World Cup;2023;72;107;Japan Women's;Norway Women's;3;1;available
+3901733;2023-08-05;05:00:00.000;International;Women's World Cup;2023;72;107;Switzerland Women's;Spain Women's;1;5;available
+3901797;2023-08-06;09:00:00.000;International;Women's World Cup;2023;72;107;Sweden Women's;United States Women's;0;0;available
+3901796;2023-08-06;02:00:00.000;International;Women's World Cup;2023;72;107;Netherlands Women's;South Africa Women's;2;0;available
+3901736;2023-08-07;10:30:00.000;International;Women's World Cup;2023;72;107;Australia Women's;Denmark Women's;2;0;available
+3901735;2023-08-07;07:30:00.000;International;Women's World Cup;2023;72;107;England Women's;Nigeria Women's;0;0;available
+3901833;2023-08-08;11:00:00.000;International;Women's World Cup;2023;72;107;France Women's;Morocco Women's;4;0;available
+3901832;2023-08-08;08:00:00.000;International;Women's World Cup;2023;72;107;Colombia Women's;Jamaica Women's;1;0;available
+3902240;2023-08-11;01:00:00.000;International;Women's World Cup;2023;72;107;Spain Women's;Netherlands Women's;2;1;available
+3902239;2023-08-11;07:30:00.000;International;Women's World Cup;2023;72;107;Japan Women's;Sweden Women's;1;2;available
+3902968;2023-08-12;07:00:00.000;International;Women's World Cup;2023;72;107;Australia Women's;France Women's;0;0;available
+3902967;2023-08-12;10:30:00.000;International;Women's World Cup;2023;72;107;England Women's;Colombia Women's;2;1;available
+3904628;2023-08-15;08:00:00.000;International;Women's World Cup;2023;72;107;Spain Women's;Sweden Women's;2;1;available
+3904629;2023-08-16;13:00:00.000;International;Women's World Cup;2023;72;107;Australia Women's;England Women's;1;3;available
+3895052;2023-08-19;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;RB Leipzig;3;2;available
+3881573;2023-08-19;00:00:00.000;United States of America;NWSL;2023;49;107;KC Current;Seattle Reign;1;0;available
+3906389;2023-08-19;11:00:00.000;International;Women's World Cup;2023;72;107;Sweden Women's;Australia Women's;2;0;available
+3881574;2023-08-20;03:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;NJ/NY Gotham FC;2;1;available
+3881576;2023-08-20;02:30:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;Angel City;1;1;available
+3881575;2023-08-20;03:30:00.000;United States of America;NWSL;2023;49;107;Houston Dash;Washington Spirit;1;1;available
+3906390;2023-08-20;13:00:00.000;International;Women's World Cup;2023;72;107;Spain Women's;England Women's;1;0;available
+3881578;2023-08-21;05:30:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;North Carolina Courage;2;1;available
+3881577;2023-08-21;02:00:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;Chicago Red Stars;5;0;available
+3895060;2023-08-26;19:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Borussia Mönchengladbach;Bayer Leverkusen;0;3;available
+3881579;2023-08-26;02:00:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;San Diego Wave;1;2;available
+3877060;2023-08-27;02:39:00.000;United States of America;Major League Soccer;2023;44;107;New York Red Bulls;Inter Miami;0;2;available
+3881583;2023-08-27;00:30:00.000;United States of America;NWSL;2023;49;107;Houston Dash;KC Current;1;1;available
+3881582;2023-08-27;21:00:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;Chicago Red Stars;1;1;available
+3881584;2023-08-28;03:00:00.000;United States of America;NWSL;2023;49;107;Angel City;Seattle Reign;2;1;available
+3881581;2023-08-28;00:30:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;Racing Louisville FC;0;0;available
+3881580;2023-08-28;00:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;Portland Thorns;1;1;available
+3877072;2023-08-31;02:39:00.000;United States of America;Major League Soccer;2023;44;107;Inter Miami;Nashville SC;0;0;available
+3895067;2023-09-02;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Darmstadt 98;5;1;available
+3881585;2023-09-02;00:00:00.000;United States of America;NWSL;2023;49;107;KC Current;Angel City;0;1;available
+3881588;2023-09-03;02:30:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;NJ/NY Gotham FC;3;3;available
+3881586;2023-09-03;02:30:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;Portland Thorns;2;1;available
+3877090;2023-09-04;05:09:00.000;United States of America;Major League Soccer;2023;44;107;LAFC;Inter Miami;1;3;available
+3881589;2023-09-04;03:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;Houston Dash;1;0;available
+3881590;2023-09-04;01:00:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;Orlando Pride;1;0;available
+3881587;2023-09-04;00:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;Chicago Red Stars;0;2;available
+3895074;2023-09-15;21:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayern Munich;Bayer Leverkusen;2;2;available
+3910730;2023-09-15;16:15:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;Bayern München W;2;2;available
+3910744;2023-09-15;19:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Real Madrid CF W;0;2;available
+3910732;2023-09-16;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;SV Werder Bremen;1;5;available
+3910731;2023-09-16;10:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;Duisburg WFC;9;0;available
+3910748;2023-09-16;20:00:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Barcelona WFC;0;2;available
+3910747;2023-09-16;13:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;FC Levante Badalona;1;2;available
+3910746;2023-09-16;10:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Athletic Club Bilbao;3;0;available
+3910745;2023-09-16;18:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Villarreal;1;0;available
+3881591;2023-09-16;02:30:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;Houston Dash;0;1;available
+3910623;2023-09-16;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;Juventus W;2;3;available
+3910621;2023-09-16;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;Sassuolo W;2;1;available
+3910735;2023-09-17;16:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;Eintracht Frankfurt W;2;0;available
+3910734;2023-09-17;17:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;TSV Bayer 04 Leverkusen;3;0;available
+3910733;2023-09-17;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;RB Leipzig W;2;1;available
+3910751;2023-09-17;22:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Sevilla FC;2;0;available
+3910750;2023-09-17;20:00:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Real Sociedad de Fútbol;2;1;available
+3910749;2023-09-17;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;CD Sporting de Huelva;2;0;available
+3881594;2023-09-17;02:30:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;Washington Spirit;2;0;available
+3881593;2023-09-17;05:30:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;Seattle Reign;2;0;available
+3881592;2023-09-17;02:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;KC Current;1;2;available
+3910622;2023-09-17;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;AS Roma W;2;4;available
+3910624;2023-09-17;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;FC Internazionale Milano W;0;2;available
+3910620;2023-09-17;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;Napoli W;2;1;available
+3881596;2023-09-18;01:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;Angel City;2;2;available
+3881595;2023-09-18;02:00:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;North Carolina Courage;2;1;available
+3877115;2023-09-21;02:39:00.000;United States of America;Major League Soccer;2023;44;107;Inter Miami;Toronto FC;4;0;available
+3895086;2023-09-24;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;FC Heidenheim;4;1;available
+3911755;2023-09-29;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;SGS Essen 19/68;3;2;available
+3895095;2023-09-30;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;FSV Mainz 05;Bayer Leverkusen;0;3;available
+3911757;2023-09-30;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;Hoffenheim W;1;3;available
+3911756;2023-09-30;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;Nürnberg W;6;0;available
+3910934;2023-09-30;10:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Atletico Madrid W;1;1;available
+3910933;2023-09-30;12:00:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Madrid CFF;1;5;available
+3910932;2023-09-30;13:00:00.000;Spain;Liga F;2023/2024;182;281;Granada W;SD Eibar;1;2;available
+3910931;2023-09-30;20:00:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Valencia CF;1;2;available
+3881599;2023-09-30;23:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;KC Current;2;1;available
+3911869;2023-09-30;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;Como W;4;1;available
+3912594;2023-10-01;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;Leicester City WFC;2;4;available
+3912593;2023-10-01;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Manchester City WFC;0;2;available
+3912597;2023-10-01;19:30:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;Tottenham Hotspur Women;2;1;available
+3912592;2023-10-01;11:30:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;Manchester United W;1;2;available
+3912595;2023-10-01;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;Liverpool WFC;0;1;available
+3912596;2023-10-01;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;Brighton & Hove Albion WFC;1;2;available
+3911758;2023-10-01;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;SC Freiburg;2;2;available
+3911759;2023-10-01;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;VfL Wolfsburg WFC;2;4;available
+3910937;2023-10-01;10:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Real Madrid CF W;1;2;available
+3910938;2023-10-01;18:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Athletic Club Bilbao;2;1;available
+3910936;2023-10-01;20:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Barcelona WFC;1;2;available
+3910935;2023-10-01;13:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Real Betis Balompié;2;1;available
+3881600;2023-10-01;05:30:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;San Diego Wave;0;2;available
+3881598;2023-10-01;03:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;Racing Louisville FC;1;0;available
+3911870;2023-10-01;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;AC Milan W;0;1;available
+3911871;2023-10-01;12:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;Pomigliano;1;1;available
+3911872;2023-10-01;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;Sampdoria W;4;1;available
+3911760;2023-10-02;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;Köln;2;0;available
+3881602;2023-10-02;03:00:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;North Carolina Courage;1;1;available
+3881601;2023-10-02;01:30:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;Houston Dash;0;2;available
+3911873;2023-10-02;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;Fiorentina W;1;1;available
+3910743;2023-10-03;19:00:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Atletico Madrid W;1;3;available
+3881597;2023-10-03;05:00:00.000;United States of America;NWSL;2023;49;107;Angel City;Orlando Pride;0;1;available
+3910741;2023-10-04;20:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Levante UD Femenino;1;1;available
+3910739;2023-10-04;19:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Granada W;1;0;available
+3910738;2023-10-04;21:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Madrid CFF;1;6;available
+3910737;2023-10-04;18:00:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Real Betis Balompié;5;1;available
+3910736;2023-10-04;19:00:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Costa Adeje Tenerife;5;1;available
+3910742;2023-10-05;19:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;CD Sporting de Huelva;1;1;available
+3910740;2023-10-05;21:00:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Valencia CF;6;0;available
+3912598;2023-10-06;18:30:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;Arsenal WFC;2;2;available
+3911761;2023-10-06;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;Nürnberg W;1;0;available
+3911762;2023-10-07;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;RB Leipzig W;3;1;available
+3911763;2023-10-07;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;Duisburg WFC;4;1;available
+3910942;2023-10-07;10:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Sevilla FC;2;1;available
+3910945;2023-10-07;18:30:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Villarreal;1;0;available
+3881605;2023-10-07;03:00:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;Washington Spirit;0;0;available
+3881604;2023-10-07;02:30:00.000;United States of America;NWSL;2023;49;107;Racing Louisville FC;Orlando Pride;3;2;available
+3912479;2023-10-07;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Juventus W;0;1;available
+3912477;2023-10-07;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;AS Roma W;0;5;available
+3912478;2023-10-07;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;Como W;1;2;available
+3895107;2023-10-08;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;FC Köln;3;0;available
+3912603;2023-10-08;17:45:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;Aston Villa W;2;0;available
+3912599;2023-10-08;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;West Ham United LFC;0;2;available
+3912602;2023-10-08;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;Everton LFC;1;0;available
+3912600;2023-10-08;14:30:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;Chelsea FCW;1;1;available
+3912601;2023-10-08;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;Bristol City WFC;3;1;available
+3911764;2023-10-08;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;Bayern München W;0;2;available
+3911765;2023-10-08;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;SV Werder Bremen;2;1;available
+3910944;2023-10-08;14:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Levante UD Femenino;0;4;available
+3910943;2023-10-08;19:30:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Real Sociedad de Fútbol;3;0;available
+3910940;2023-10-08;13:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Costa Adeje Tenerife;0;1;available
+3910939;2023-10-08;17:30:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Granada W;1;0;available
+3877170;2023-10-08;02:39:00.000;United States of America;Major League Soccer;2023;44;107;Inter Miami;Cincinnati;0;1;available
+3881606;2023-10-08;02:00:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;San Diego Wave;0;0;available
+3881607;2023-10-08;00:00:00.000;United States of America;NWSL;2023;49;107;KC Current;Chicago Red Stars;6;3;available
+3881603;2023-10-08;00:00:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;NJ/NY Gotham FC;1;0;available
+3912480;2023-10-08;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;FC Internazionale Milano W;1;2;available
+3912481;2023-10-08;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;Napoli W;2;0;available
+3911766;2023-10-09;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;TSV Bayer 04 Leverkusen;2;2;available
+3910946;2023-10-09;21:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;FC Levante Badalona;1;1;available
+3910941;2023-10-09;19:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;CD Sporting de Huelva;3;0;available
+3881608;2023-10-09;02:00:00.000;United States of America;NWSL;2023;49;107;Houston Dash;Angel City;1;2;available
+3911767;2023-10-13;16:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;Hoffenheim W;0;3;available
+3913069;2023-10-14;19:30:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;West Ham United LFC;2;0;available
+3911768;2023-10-14;15:55:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;Eintracht Frankfurt W;0;0;available
+3911769;2023-10-14;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;Köln;3;0;available
+3910953;2023-10-14;19:30:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;SD Eibar;3;1;available
+3910949;2023-10-14;13:00:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Athletic Club Bilbao;3;0;available
+3910948;2023-10-14;21:30:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Valencia CF;1;2;available
+3910947;2023-10-14;14:30:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Real Madrid CF W;2;5;available
+3912483;2023-10-14;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;AC Milan W;0;0;available
+3912485;2023-10-14;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;Sampdoria W;0;2;available
+3913071;2023-10-15;11:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;Leicester City WFC;1;1;available
+3913073;2023-10-15;13:00:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;Aston Villa W;2;1;available
+3913072;2023-10-15;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;Bristol City WFC;5;0;available
+3913074;2023-10-15;18:00:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;Tottenham Hotspur Women;1;3;available
+3913070;2023-10-15;18:30:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;Everton LFC;0;1;available
+3911771;2023-10-15;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;SC Freiburg;3;0;available
+3911770;2023-10-15;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;VfL Wolfsburg WFC;0;2;available
+3910954;2023-10-15;16:30:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Barcelona WFC;0;1;available
+3910952;2023-10-15;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Real Betis Balompié;1;0;available
+3910951;2023-10-15;13:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Madrid CFF;1;3;available
+3910950;2023-10-15;17:30:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;FC Levante Badalona;1;1;available
+3881612;2023-10-15;21:00:00.000;United States of America;NWSL;2023;49;107;NJ/NY Gotham FC;KC Current;2;2;available
+3912482;2023-10-15;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;FC Internazionale Milano W;2;0;available
+3912484;2023-10-15;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;Sassuolo W;4;0;available
+3912486;2023-10-15;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;Fiorentina W;1;4;available
+3911772;2023-10-16;20:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;SGS Essen 19/68;0;1;available
+3881613;2023-10-16;00:00:00.000;United States of America;NWSL;2023;49;107;Washington Spirit;North Carolina Courage;0;1;available
+3881609;2023-10-16;00:00:00.000;United States of America;NWSL;2023;49;107;Angel City;Portland Thorns;5;1;available
+3881614;2023-10-16;00:00:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;Racing Louisville FC;2;0;available
+3881611;2023-10-16;00:00:00.000;United States of America;NWSL;2023;49;107;Chicago Red Stars;Seattle Reign;0;3;available
+3881610;2023-10-16;00:00:00.000;United States of America;NWSL;2023;49;107;Orlando Pride;Houston Dash;1;0;available
+3911773;2023-10-20;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;TSV Bayer 04 Leverkusen;0;1;available
+3895113;2023-10-21;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Wolfsburg;Bayer Leverkusen;1;2;available
+3913075;2023-10-21;11:30:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;Tottenham Hotspur Women;2;4;available
+3913076;2023-10-21;19:15:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;Manchester City WFC;0;1;available
+3911774;2023-10-21;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;SV Werder Bremen;1;1;available
+3911775;2023-10-21;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;Nürnberg W;0;2;available
+3910958;2023-10-21;13:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Valencia CF;2;2;available
+3910955;2023-10-21;19:30:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Granada W;6;1;available
+3910960;2023-10-21;14:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Atletico Madrid W;0;2;available
+3910959;2023-10-21;13:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Villarreal;0;0;available
+3914644;2023-10-21;05:00:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;Angel City;1;0;available
+3912491;2023-10-21;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;Como W;1;2;available
+3912489;2023-10-21;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;Napoli W;2;0;available
+3913079;2023-10-22;20:45:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;Arsenal WFC;1;2;available
+3913077;2023-10-22;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;Brighton & Hove Albion WFC;4;2;available
+3913078;2023-10-22;12:00:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;Manchester United W;0;5;available
+3913080;2023-10-22;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Liverpool WFC;1;1;available
+3911778;2023-10-22;16:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;Bayern München W;0;3;available
+3911777;2023-10-22;14:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;Duisburg WFC;5;1;available
+3911776;2023-10-22;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;Hoffenheim W;2;2;available
+3910956;2023-10-22;17:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Sevilla FC;1;2;available
+3910962;2023-10-22;13:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Real Sociedad de Fútbol;2;1;available
+3910961;2023-10-22;16:30:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Levante UD Femenino;1;2;available
+3910957;2023-10-22;13:00:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Costa Adeje Tenerife;3;2;available
+3877194;2023-10-22;01:09:00.000;United States of America;Major League Soccer;2023;44;107;Charlotte;Inter Miami;1;0;available
+3912488;2023-10-22;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Pomigliano;4;1;available
+3912487;2023-10-22;15:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;AS Roma W;0;5;available
+3912490;2023-10-22;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;Juventus W;1;2;available
+3914645;2023-10-23;02:00:00.000;United States of America;NWSL;2023;49;107;North Carolina Courage;NJ/NY Gotham FC;0;2;available
+3895121;2023-10-29;18:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Freiburg;2;1;available
+3911781;2023-11-03;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;RB Leipzig W;1;1;available
+3895134;2023-11-04;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Hoffenheim;Bayer Leverkusen;2;3;available
+3913081;2023-11-04;12:30:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;Chelsea FCW;0;6;available
+3911779;2023-11-04;11:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;SC Freiburg;2;3;available
+3911782;2023-11-04;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;SGS Essen 19/68;0;0;available
+3910970;2023-11-04;17:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;CD Sporting de Huelva;2;0;available
+3910967;2023-11-04;14:30:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Athletic Club Bilbao;1;0;available
+3910965;2023-11-04;13:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Villarreal;1;0;available
+3910966;2023-11-04;17:30:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Real Madrid CF W;0;1;available
+3912492;2023-11-04;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;AC Milan W;1;0;available
+3912495;2023-11-04;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;Sampdoria W;0;1;available
+3913082;2023-11-05;18:45:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;Manchester United W;2;2;available
+3913086;2023-11-05;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Bristol City WFC;2;3;available
+3913085;2023-11-05;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;Everton LFC;1;1;available
+3913084;2023-11-05;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;Leicester City WFC;2;1;available
+3913083;2023-11-05;14:30:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;Manchester City WFC;2;1;available
+3911783;2023-11-05;14:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;VfL Wolfsburg WFC;2;1;available
+3911784;2023-11-05;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;Köln;1;3;available
+3910968;2023-11-05;11:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Atletico Madrid W;2;1;available
+3910969;2023-11-05;19:30:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Levante UD Femenino;0;1;available
+3910964;2023-11-05;17:00:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Sevilla FC;8;0;available
+3910963;2023-11-05;14:30:00.000;Spain;Liga F;2023/2024;182;281;Granada W;FC Levante Badalona;0;1;available
+3912493;2023-11-05;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;AS Roma W;1;3;available
+3912496;2023-11-05;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;FC Internazionale Milano W;2;1;available
+3912494;2023-11-05;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;Sassuolo W;0;1;available
+3911780;2023-11-06;18:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;Eintracht Frankfurt W;0;1;available
+3915111;2023-11-06;02:00:00.000;United States of America;NWSL;2023;49;107;Portland Thorns;NJ/NY Gotham FC;0;1;available
+3915110;2023-11-06;04:30:00.000;United States of America;NWSL;2023;49;107;San Diego Wave;Seattle Reign;0;1;available
+3911786;2023-11-10;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;TSV Bayer 04 Leverkusen;2;2;available
+3910974;2023-11-10;19:00:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Real Sociedad de Fútbol;7;1;available
+3911787;2023-11-11;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;Nürnberg W;5;0;available
+3911790;2023-11-11;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;SV Werder Bremen;0;5;available
+3910971;2023-11-11;11:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;SD Eibar;3;0;available
+3910977;2023-11-11;19:30:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Real Betis Balompié;1;3;available
+3910975;2023-11-11;17:30:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Barcelona WFC;0;6;available
+3912500;2023-11-11;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Sassuolo W;1;1;available
+3912497;2023-11-11;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;Napoli W;6;0;available
+3895139;2023-11-12;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Union Berlin;4;0;available
+3913092;2023-11-12;14:30:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;Liverpool WFC;1;1;available
+3913091;2023-11-12;20:45:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;Arsenal WFC;2;6;available
+3913090;2023-11-12;12:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;West Ham United LFC;5;0;available
+3913089;2023-11-12;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;Chelsea FCW;0;3;available
+3913088;2023-11-12;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;Brighton & Hove Albion WFC;0;1;available
+3913087;2023-11-12;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;Aston Villa W;0;2;available
+3911788;2023-11-12;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;Duisburg WFC;2;0;available
+3911785;2023-11-12;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;SC Freiburg;4;0;available
+3910978;2023-11-12;19:30:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Madrid CFF;1;2;available
+3910976;2023-11-12;13:00:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Granada W;1;0;available
+3910973;2023-11-12;17:30:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Valencia CF;3;1;available
+3910972;2023-11-12;13:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Costa Adeje Tenerife;3;1;available
+3915998;2023-11-12;03:00:00.000;United States of America;NWSL;2023;49;107;Seattle Reign;NJ/NY Gotham FC;1;2;available
+3912501;2023-11-12;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;Fiorentina W;0;1;available
+3912499;2023-11-12;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;Pomigliano;2;1;available
+3912498;2023-11-12;19:30:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;Juventus W;0;3;available
+3911789;2023-11-13;18:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;Hoffenheim W;1;2;available
+3911793;2023-11-17;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;SGS Essen 19/68;0;3;available
+3913093;2023-11-18;15:30:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;Liverpool WFC;5;1;available
+3911796;2023-11-18;11:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;Eintracht Frankfurt W;0;2;available
+3911791;2023-11-18;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;Duisburg WFC;2;0;available
+3910981;2023-11-18;17:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Sevilla FC;1;2;available
+3910985;2023-11-18;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Levante UD Femenino;0;1;available
+3910983;2023-11-18;21:30:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Athletic Club Bilbao;1;2;available
+3910982;2023-11-18;19:30:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;CD Sporting de Huelva;1;0;available
+3912504;2023-11-18;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Sampdoria W;1;1;available
+3912506;2023-11-18;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;Como W;3;0;available
+3913098;2023-11-19;16:30:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;Manchester City WFC;1;3;available
+3913097;2023-11-19;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;Arsenal WFC;0;3;available
+3913096;2023-11-19;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Aston Villa W;2;3;available
+3913095;2023-11-19;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;Tottenham Hotspur Women;1;1;available
+3913094;2023-11-19;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;Bristol City WFC;2;2;available
+3911795;2023-11-19;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;Bayern München W;0;2;available
+3911794;2023-11-19;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;RB Leipzig W;1;1;available
+3910984;2023-11-19;15:00:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Atletico Madrid W;1;4;available
+3910980;2023-11-19;19:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;FC Levante Badalona;1;0;available
+3910986;2023-11-19;11:00:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Real Madrid CF W;5;0;available
+3910979;2023-11-19;15:00:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Villarreal;1;2;available
+3912502;2023-11-19;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;AS Roma W;0;2;available
+3912505;2023-11-19;15:00:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;FC Internazionale Milano W;5;0;available
+3912503;2023-11-19;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;Napoli W;2;1;available
+3911792;2023-11-20;20:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;Köln;3;3;available
+3895153;2023-11-25;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Werder Bremen;Bayer Leverkusen;0;3;available
+3910991;2023-11-25;21:30:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Real Betis Balompié;6;0;available
+3910993;2023-11-25;13:00:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Costa Adeje Tenerife;1;1;available
+3910992;2023-11-25;17:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;SD Eibar;3;0;available
+3910990;2023-11-25;13:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Valencia CF;2;0;available
+3912510;2023-11-25;12:45:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;AC Milan W;1;0;available
+3912508;2023-11-25;13:30:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;Pomigliano;0;0;available
+3913103;2023-11-26;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;Leicester City WFC;5;2;available
+3913104;2023-11-26;12:30:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;Manchester United W;0;2;available
+3913102;2023-11-26;20:45:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;Tottenham Hotspur Women;7;0;available
+3913101;2023-11-26;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;West Ham United LFC;3;0;available
+3913100;2023-11-26;16:30:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;Everton LFC;1;2;available
+3913099;2023-11-26;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;Brighton & Hove Albion WFC;4;0;available
+3910987;2023-11-26;11:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Granada W;2;0;available
+3910994;2023-11-26;19:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Barcelona WFC;0;4;available
+3910989;2023-11-26;13:00:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;CD Sporting de Huelva;5;2;available
+3910988;2023-11-26;17:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Madrid CFF;3;4;available
+3912509;2023-11-26;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;Sassuolo W;0;4;available
+3912511;2023-11-26;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;Juventus W;1;3;available
+3912507;2023-11-26;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;Fiorentina W;2;1;available
+3895158;2023-12-03;18:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Borussia Dortmund;1;1;available
+3911801;2023-12-08;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;Nürnberg W;0;0;available
+3913107;2023-12-09;12:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;Aston Villa W;2;1;available
+3911798;2023-12-09;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;VfL Wolfsburg WFC;1;4;available
+3911797;2023-12-09;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;SC Freiburg;0;1;available
+3910995;2023-12-09;17:30:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Sevilla FC;1;3;available
+3910998;2023-12-09;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Granada W;2;0;available
+3911000;2023-12-09;15:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Real Sociedad de Fútbol;1;2;available
+3911001;2023-12-09;17:30:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;SD Eibar;5;0;available
+3912512;2023-12-09;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;Sampdoria W;1;1;available
+3912516;2023-12-09;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;Pomigliano;4;0;available
+3895167;2023-12-10;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;VfB Stuttgart;Bayer Leverkusen;1;1;available
+3913110;2023-12-10;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Everton LFC;0;1;available
+3913106;2023-12-10;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;Leicester City WFC;2;2;available
+3913105;2023-12-10;14:30:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;Chelsea FCW;4;1;available
+3913109;2023-12-10;18:45:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;Manchester United W;0;4;available
+3913108;2023-12-10;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;Bristol City WFC;1;1;available
+3911802;2023-12-10;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;Hoffenheim W;3;1;available
+3911799;2023-12-10;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;SV Werder Bremen;0;2;available
+3910996;2023-12-10;15:30:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Atletico Madrid W;0;2;available
+3911002;2023-12-10;13:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Levante UD Femenino;1;0;available
+3910999;2023-12-10;19:30:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Madrid CFF;3;4;available
+3910997;2023-12-10;15:00:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;FC Levante Badalona;2;2;available
+3912515;2023-12-10;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;AC Milan W;2;1;available
+3912513;2023-12-10;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;Como W;0;0;available
+3911800;2023-12-11;18:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;TSV Bayer 04 Leverkusen;3;0;available
+3912514;2023-12-11;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;Fiorentina W;1;2;available
+3913800;2023-12-15;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;Duisburg WFC;4;1;available
+3913113;2023-12-16;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;Arsenal WFC;1;0;available
+3912184;2023-12-16;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;Eintracht Frankfurt W;0;4;available
+3912185;2023-12-16;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;SGS Essen 19/68;0;1;available
+3911010;2023-12-16;11:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Real Sociedad de Fútbol;1;1;available
+3911009;2023-12-16;19:30:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Real Betis Balompié;3;2;available
+3911006;2023-12-16;15:00:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Villarreal;2;0;available
+3911005;2023-12-16;17:30:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;CD Sporting de Huelva;2;0;available
+3912519;2023-12-16;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Napoli W;1;1;available
+3912520;2023-12-16;13:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;Juventus W;1;0;available
+3895180;2023-12-17;18:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Eintracht Frankfurt;3;0;available
+3913115;2023-12-17;18:45:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;Brighton & Hove Albion WFC;1;0;available
+3913112;2023-12-17;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;Chelsea FCW;0;3;available
+3913111;2023-12-17;12:15:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;Liverpool WFC;1;2;available
+3913116;2023-12-17;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;Manchester City WFC;1;4;available
+3913114;2023-12-17;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;West Ham United LFC;1;1;available
+3912187;2023-12-17;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;Bayern München W;1;1;available
+3912183;2023-12-17;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;RB Leipzig W;2;1;available
+3911003;2023-12-17;13:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Real Madrid CF W;0;2;available
+3911004;2023-12-17;17:30:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Valencia CF;0;1;available
+3911008;2023-12-17;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Barcelona WFC;0;2;available
+3911007;2023-12-17;19:30:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Athletic Club Bilbao;1;1;available
+3912518;2023-12-17;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;AS Roma W;2;3;available
+3912517;2023-12-17;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;Sassuolo W;0;2;available
+3912186;2023-12-18;20:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;SV Werder Bremen;1;0;available
+3912521;2023-12-18;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;FC Internazionale Milano W;4;2;available
+3895182;2023-12-20;21:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Bochum;4;0;available
+3911293;2024-01-06;19:30:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;FC Levante Badalona;9;1;available
+3911295;2024-01-06;21:30:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Levante UD Femenino;0;5;available
+3911296;2024-01-07;17:00:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Madrid CFF;2;1;available
+3911294;2024-01-07;15:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Atletico Madrid W;1;6;available
+3911297;2024-01-07;21:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Sevilla FC;1;3;available
+3911299;2024-01-07;15:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Granada W;2;3;available
+3911298;2024-01-07;13:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;SD Eibar;2;0;available
+3911292;2024-01-07;13:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Costa Adeje Tenerife;3;3;available
+3895194;2024-01-13;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Augsburg;Bayer Leverkusen;0;1;available
+3920384;2024-01-13;22:00:00.000;Africa;African Cup of Nations;2023;1267;107;Côte d'Ivoire;Guinea-Bissau;2;0;available
+3912525;2024-01-13;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;Pomigliano;3;0;available
+3912524;2024-01-13;15:15:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;AC Milan W;2;1;available
+3912523;2024-01-13;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;Fiorentina W;2;4;available
+3920386;2024-01-14;14:00:00.000;Africa;African Cup of Nations;2023;1267;107;Nigeria;Equatorial Guinea;1;1;available
+3920385;2024-01-14;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Egypt;Mozambique;2;2;available
+3920387;2024-01-14;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Ghana;Cape Verde Islands;1;2;available
+3912526;2024-01-14;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;Sampdoria W;0;1;available
+3912522;2024-01-14;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;Sassuolo W;0;1;available
+3920389;2024-01-15;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Cameroon;Guinea;1;1;available
+3920390;2024-01-15;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Algeria;Angola;1;1;available
+3920388;2024-01-15;14:00:00.000;Africa;African Cup of Nations;2023;1267;107;Senegal;Gambia;3;0;available
+3920393;2024-01-16;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Tunisia;Namibia;0;1;available
+3920392;2024-01-16;14:00:00.000;Africa;African Cup of Nations;2023;1267;107;Burkina Faso;Mauritania;1;0;available
+3920391;2024-01-16;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Mali;South Africa;2;0;available
+3920395;2024-01-17;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Congo DR;Zambia;1;1;available
+3920394;2024-01-17;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Morocco;Tanzania;3;0;available
+3920397;2024-01-18;14:00:00.000;Africa;African Cup of Nations;2023;1267;107;Equatorial Guinea;Guinea-Bissau;4;2;available
+3920396;2024-01-18;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Egypt;Ghana;2;2;available
+3920398;2024-01-18;19:00:00.000;Africa;African Cup of Nations;2023;1267;107;Côte d'Ivoire;Nigeria;0;1;available
+3920399;2024-01-19;14:00:00.000;Africa;African Cup of Nations;2023;1267;107;Cape Verde Islands;Mozambique;3;0;available
+3920400;2024-01-19;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Senegal;Cameroon;3;1;available
+3920401;2024-01-19;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Guinea;Gambia;1;0;available
+3913119;2024-01-19;19:00:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;Aston Villa W;0;1;available
+3895202;2024-01-20;19:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;RB Leipzig;Bayer Leverkusen;2;3;available
+3920404;2024-01-20;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Tunisia;Mali;1;1;available
+3920403;2024-01-20;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Mauritania;Angola;2;3;available
+3920402;2024-01-20;14:00:00.000;Africa;African Cup of Nations;2023;1267;107;Algeria;Burkina Faso;2;2;available
+3913117;2024-01-20;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;Everton LFC;2;1;available
+3911300;2024-01-20;15:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Real Sociedad de Fútbol;0;2;available
+3911301;2024-01-20;17:30:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Real Betis Balompié;3;1;available
+3911303;2024-01-20;13:00:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Villarreal;3;1;available
+3912530;2024-01-20;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;Napoli W;0;0;available
+3912527;2024-01-20;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;AS Roma W;2;0;available
+3920407;2024-01-21;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;South Africa;Namibia;4;0;available
+3920405;2024-01-21;14:00:00.000;Africa;African Cup of Nations;2023;1267;107;Morocco;Congo DR;1;1;available
+3920406;2024-01-21;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Zambia;Tanzania;1;1;available
+3913121;2024-01-21;12:30:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;Manchester United W;3;1;available
+3913122;2024-01-21;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;Bristol City WFC;3;2;available
+3913120;2024-01-21;16:30:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;Liverpool WFC;5;1;available
+3913118;2024-01-21;20:45:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Tottenham Hotspur Women;3;4;available
+3911305;2024-01-21;15:00:00.000;Spain;Liga F;2023/2024;182;281;Granada W;CD Sporting de Huelva;0;1;available
+3911302;2024-01-21;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Athletic Club Bilbao;1;1;available
+3911304;2024-01-21;17:30:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Valencia CF;1;0;available
+3912529;2024-01-21;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;Juventus W;0;1;available
+3912531;2024-01-21;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;Pomigliano;3;1;available
+3920409;2024-01-22;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Guinea-Bissau;Nigeria;0;1;available
+3920408;2024-01-22;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Equatorial Guinea;Côte d'Ivoire;4;0;available
+3920410;2024-01-22;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Mozambique;Ghana;2;2;available
+3920411;2024-01-22;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Cape Verde Islands;Egypt;2;2;available
+3912528;2024-01-22;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Como W;3;2;available
+3920413;2024-01-23;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Gambia;Cameroon;2;3;available
+3920412;2024-01-23;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Guinea;Senegal;0;2;available
+3920415;2024-01-23;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Mauritania;Algeria;1;0;available
+3920414;2024-01-23;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Angola;Burkina Faso;2;0;available
+3920417;2024-01-24;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Namibia;Mali;0;0;available
+3920416;2024-01-24;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;South Africa;Tunisia;0;0;available
+3920419;2024-01-24;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Zambia;Morocco;0;1;available
+3920418;2024-01-24;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Tanzania;Congo DR;0;0;available
+3912189;2024-01-26;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;TSV Bayer 04 Leverkusen;2;1;available
+3895210;2024-01-27;19:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Borussia Mönchengladbach;0;0;available
+3922237;2024-01-27;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Angola;Namibia;3;0;available
+3922238;2024-01-27;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Nigeria;Cameroon;2;0;available
+3913123;2024-01-27;19:30:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;Chelsea FCW;0;3;available
+3912190;2024-01-27;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;Hoffenheim W;1;0;available
+3912191;2024-01-27;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;SC Freiburg;0;2;available
+3911308;2024-01-27;17:30:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Real Madrid CF W;0;1;available
+3911309;2024-01-27;11:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Costa Adeje Tenerife;1;1;available
+3911314;2024-01-27;17:30:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Villarreal;0;1;available
+3911313;2024-01-27;13:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Atletico Madrid W;1;1;available
+3912536;2024-01-27;13:30:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;Sampdoria W;2;0;available
+3912534;2024-01-27;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;FC Internazionale Milano W;2;3;available
+3922240;2024-01-28;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Egypt;Congo DR;1;1;available
+3922239;2024-01-28;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Equatorial Guinea;Guinea;0;1;available
+3913128;2024-01-28;14:30:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;Leicester City WFC;0;1;available
+3913125;2024-01-28;18:30:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;Arsenal WFC;0;2;available
+3913127;2024-01-28;12:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;Aston Villa W;2;1;available
+3913126;2024-01-28;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;Manchester City WFC;0;2;available
+3913124;2024-01-28;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;West Ham United LFC;1;2;available
+3912193;2024-01-28;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;Köln;1;0;available
+3912188;2024-01-28;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;Nürnberg W;1;2;available
+3911312;2024-01-28;13:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Granada W;2;2;available
+3911311;2024-01-28;17:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Madrid CFF;1;1;available
+3911315;2024-01-28;15:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Barcelona WFC;0;6;available
+3911310;2024-01-28;21:30:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;SD Eibar;3;0;available
+3912535;2024-01-28;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;AC Milan W;0;0;available
+3912532;2024-01-28;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;Sassuolo W;0;1;available
+3922242;2024-01-29;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Senegal;Côte d'Ivoire;1;1;available
+3922241;2024-01-29;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Cape Verde Islands;Mauritania;1;0;available
+3912192;2024-01-29;20:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;VfL Wolfsburg WFC;1;3;available
+3912533;2024-01-29;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;Fiorentina W;2;2;available
+3922244;2024-01-30;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Mali;Burkina Faso;2;1;available
+3922243;2024-01-30;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Morocco;South Africa;0;2;available
+3922356;2024-02-02;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Congo DR;Guinea;3;1;available
+3922321;2024-02-02;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Nigeria;Angola;1;0;available
+3912198;2024-02-02;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;Hoffenheim W;0;2;available
+3895220;2024-02-03;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Darmstadt 98;Bayer Leverkusen;0;2;available
+3922658;2024-02-03;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Cape Verde Islands;South Africa;0;0;available
+3922659;2024-02-03;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Mali;Côte d'Ivoire;1;2;available
+3913129;2024-02-03;12:30:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;Bristol City WFC;2;2;available
+3912199;2024-02-03;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;Nürnberg W;4;0;available
+3912195;2024-02-03;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;Köln;2;1;available
+3911475;2024-02-03;19:30:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Real Betis Balompié;2;1;available
+3911477;2024-02-03;13:00:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Athletic Club Bilbao;2;0;available
+3911474;2024-02-03;19:30:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Valencia CF;7;1;available
+3911473;2024-02-03;15:00:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Sevilla FC;3;3;available
+3911471;2024-02-03;15:30:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Levante UD Femenino;0;1;available
+3912539;2024-02-03;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Fiorentina W;2;2;available
+3912555;2024-02-03;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;Como W;2;3;available
+3912537;2024-02-03;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;Napoli W;2;0;available
+3913134;2024-02-04;18:45:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;Everton LFC;3;0;available
+3913131;2024-02-04;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;Tottenham Hotspur Women;1;1;available
+3913130;2024-02-04;14:30:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Arsenal WFC;2;1;available
+3913133;2024-02-04;12:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;Brighton & Hove Albion WFC;2;0;available
+3913132;2024-02-04;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;Leicester City WFC;2;0;available
+3912197;2024-02-04;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;VfL Wolfsburg WFC;1;1;available
+3912194;2024-02-04;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;SGS Essen 19/68;1;0;available
+3911472;2024-02-04;19:00:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;CD Sporting de Huelva;4;0;available
+3911478;2024-02-04;15:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;FC Levante Badalona;1;1;available
+3911476;2024-02-04;13:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Real Sociedad de Fútbol;0;2;available
+3912556;2024-02-04;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;Pomigliano;1;0;available
+3912538;2024-02-04;15:00:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;Juventus W;3;1;available
+3912196;2024-02-05;18:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;SC Freiburg;4;0;available
+3922838;2024-02-07;22:00:00.000;Africa;African Cup of Nations;2023;1267;107;Côte d'Ivoire;Congo DR;1;0;available
+3922837;2024-02-07;17:00:00.000;Africa;African Cup of Nations;2023;1267;107;Nigeria;South Africa;1;1;available
+3912204;2024-02-09;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;RB Leipzig W;4;4;available
+3895232;2024-02-10;19:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Bayern Munich;3;0;available
+3923880;2024-02-10;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;South Africa;Congo DR;0;0;available
+3912203;2024-02-10;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;Bayern München W;0;5;available
+3912201;2024-02-10;11:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;SV Werder Bremen;1;1;available
+3911482;2024-02-10;19:30:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Barcelona WFC;0;3;available
+3911480;2024-02-10;13:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;SD Eibar;1;1;available
+3911479;2024-02-10;15:30:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Villarreal;0;1;available
+3912543;2024-02-10;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;AS Roma W;0;1;available
+3912541;2024-02-10;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;AC Milan W;1;0;available
+3923881;2024-02-11;20:00:00.000;Africa;African Cup of Nations;2023;1267;107;Nigeria;Côte d'Ivoire;1;2;available
+3912200;2024-02-11;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;Eintracht Frankfurt W;3;0;available
+3912202;2024-02-11;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;Duisburg WFC;1;1;available
+3911486;2024-02-11;15:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Madrid CFF;1;1;available
+3911485;2024-02-11;13:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Costa Adeje Tenerife;1;0;available
+3911484;2024-02-11;13:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Real Madrid CF W;1;4;available
+3911483;2024-02-11;19:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Athletic Club Bilbao;1;2;available
+3911481;2024-02-11;13:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Granada W;1;1;available
+3912542;2024-02-11;11:00:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;FC Internazionale Milano W;2;6;available
+3912540;2024-02-11;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;Como W;5;0;available
+3912544;2024-02-11;14:15:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;Sampdoria W;2;1;available
+3912205;2024-02-12;20:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;TSV Bayer 04 Leverkusen;1;2;available
+3912549;2024-02-13;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;Sassuolo W;3;0;available
+3911306;2024-02-14;19:00:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Levante UD Femenino;1;1;available
+3911307;2024-02-14;19:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Real Madrid CF W;1;1;available
+3912547;2024-02-14;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;AC Milan W;1;3;available
+3912545;2024-02-14;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;Fiorentina W;0;1;available
+3912546;2024-02-14;18:00:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;Juventus W;0;2;available
+3912548;2024-02-15;19:30:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;Pomigliano;2;0;available
+3913138;2024-02-16;21:15:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;Manchester City WFC;0;1;available
+3912210;2024-02-16;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;Eintracht Frankfurt W;2;1;available
+3895244;2024-02-17;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;FC Heidenheim;Bayer Leverkusen;1;2;available
+3913135;2024-02-17;12:30:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;Manchester United W;3;1;available
+3912207;2024-02-17;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;VfL Wolfsburg WFC;1;9;available
+3912206;2024-02-17;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;SC Freiburg;0;3;available
+3911494;2024-02-17;13:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Valencia CF;1;3;available
+3911493;2024-02-17;17:30:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Real Sociedad de Fútbol;1;1;available
+3911490;2024-02-17;15:00:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Sevilla FC;2;2;available
+3911488;2024-02-17;15:30:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Real Betis Balompié;1;0;available
+3912551;2024-02-17;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;AS Roma W;0;1;available
+3912552;2024-02-17;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;Sampdoria W;2;0;available
+3913137;2024-02-18;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;Liverpool WFC;0;1;available
+3913140;2024-02-18;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;Bristol City WFC;5;2;available
+3913139;2024-02-18;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;Aston Villa W;1;2;available
+3913136;2024-02-18;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;West Ham United LFC;2;0;available
+3912209;2024-02-18;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;Hoffenheim W;1;2;available
+3912211;2024-02-18;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;SGS Essen 19/68;2;0;available
+3912208;2024-02-18;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;Köln;0;0;available
+3911491;2024-02-18;15:00:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Costa Adeje Tenerife;2;1;available
+3911492;2024-02-18;13:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Levante UD Femenino;0;0;available
+3911489;2024-02-18;12:30:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Atletico Madrid W;2;0;available
+3911487;2024-02-18;19:00:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;FC Levante Badalona;2;1;available
+3912554;2024-02-18;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;FC Internazionale Milano W;2;1;available
+3912550;2024-02-18;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;Como W;3;4;available
+3912553;2024-02-18;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;Napoli W;4;1;available
+3895250;2024-02-23;21:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;FSV Mainz 05;2;1;available
+3913143;2024-03-02;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;Everton LFC;2;1;available
+3895258;2024-03-03;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;FC Köln;Bayer Leverkusen;0;2;available
+3913144;2024-03-03;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Manchester United W;1;1;available
+3913146;2024-03-03;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;Brighton & Hove Albion WFC;3;7;available
+3913141;2024-03-03;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;Liverpool WFC;1;4;available
+3913145;2024-03-03;20:00:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;Chelsea FCW;0;4;available
+3913142;2024-03-03;14:30:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;Tottenham Hotspur Women;1;0;available
+3912214;2024-03-08;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;Duisburg WFC;4;1;available
+3912217;2024-03-09;14:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;Nürnberg W;2;0;available
+3912215;2024-03-09;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;Bayern München W;1;2;available
+3911495;2024-03-09;17:30:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;SD Eibar;1;2;available
+3911499;2024-03-09;15:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Granada W;1;2;available
+3911501;2024-03-09;17:30:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Real Madrid CF W;0;1;available
+3911502;2024-03-09;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Villarreal;1;1;available
+3895266;2024-03-10;20:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Wolfsburg;2;0;available
+3912213;2024-03-10;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;SV Werder Bremen;2;1;available
+3912212;2024-03-10;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;TSV Bayer 04 Leverkusen;0;0;available
+3911496;2024-03-10;17:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;CD Sporting de Huelva;1;0;available
+3911498;2024-03-10;15:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Barcelona WFC;1;7;available
+3911500;2024-03-10;17:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Real Betis Balompié;2;2;available
+3911497;2024-03-10;13:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Athletic Club Bilbao;1;2;available
+3912216;2024-03-11;20:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;RB Leipzig W;4;0;available
+3913152;2024-03-15;21:00:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;Arsenal WFC;3;1;available
+3912219;2024-03-15;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;VfL Wolfsburg WFC;2;1;available
+3913147;2024-03-16;13:00:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;Aston Villa W;1;2;available
+3912218;2024-03-16;11:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;RB Leipzig W;5;0;available
+3912221;2024-03-16;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;SGS Essen 19/68;0;0;available
+3911510;2024-03-16;19:00:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;SD Eibar;1;0;available
+3911508;2024-03-16;17:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Levante UD Femenino;1;1;available
+3911509;2024-03-16;13:00:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Madrid CFF;1;4;available
+3911507;2024-03-16;19:00:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;FC Levante Badalona;3;0;available
+3928984;2024-03-16;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;Sampdoria W;0;5;available
+3928985;2024-03-16;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;Fiorentina W;1;0;available
+3895275;2024-03-17;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Freiburg;Bayer Leverkusen;2;3;available
+3913150;2024-03-17;14:30:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;Manchester City WFC;1;4;available
+3913151;2024-03-17;12:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;Bristol City WFC;2;0;available
+3913148;2024-03-17;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;West Ham United LFC;3;1;available
+3913149;2024-03-17;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;Leicester City WFC;1;0;available
+3912222;2024-03-17;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;SC Freiburg;0;0;available
+3912223;2024-03-17;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;Eintracht Frankfurt W;1;2;available
+3911506;2024-03-17;11:00:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Atletico Madrid W;0;1;available
+3911503;2024-03-17;17:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Valencia CF;2;0;available
+3911504;2024-03-17;15:00:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Costa Adeje Tenerife;7;0;available
+3911505;2024-03-17;15:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Real Sociedad de Fútbol;0;0;available
+3928986;2024-03-17;15:00:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;Juventus W;3;3;available
+3928987;2024-03-17;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;Napoli W;1;1;available
+3912220;2024-03-18;20:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;Köln;2;0;available
+3912227;2024-03-22;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;Hoffenheim W;2;4;available
+3913155;2024-03-23;12:30:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;Manchester United W;3;1;available
+3912224;2024-03-23;16:45:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;Bayern München W;0;4;available
+3912226;2024-03-23;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;Nürnberg W;3;4;available
+3911513;2024-03-23;19:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Athletic Club Bilbao;0;1;available
+3911518;2024-03-23;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Sevilla FC;5;0;available
+3911517;2024-03-23;17:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Real Betis Balompié;7;0;available
+3911516;2024-03-23;21:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Granada W;4;1;available
+3928989;2024-03-23;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;Sassuolo W;3;0;available
+3928988;2024-03-23;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;Como W;1;0;available
+3913157;2024-03-24;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;Brighton & Hove Albion WFC;2;3;available
+3913153;2024-03-24;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;Liverpool WFC;0;0;available
+3913156;2024-03-24;19:30:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;Arsenal WFC;1;3;available
+3913158;2024-03-24;18:30:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Chelsea FCW;0;2;available
+3913154;2024-03-24;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;Tottenham Hotspur Women;0;1;available
+3912228;2024-03-24;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;Duisburg WFC;3;0;available
+3912225;2024-03-24;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;TSV Bayer 04 Leverkusen;0;0;available
+3911515;2024-03-24;17:00:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Barcelona WFC;0;3;available
+3911514;2024-03-24;11:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Atletico Madrid W;1;1;available
+3911512;2024-03-24;17:00:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;CD Sporting de Huelva;2;1;available
+3911511;2024-03-24;15:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Villarreal;1;1;available
+3928991;2024-03-24;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Pomigliano;4;0;available
+3928990;2024-03-24;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;FC Internazionale Milano W;0;3;available
+3912229;2024-03-25;18:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;SV Werder Bremen;2;0;available
+3928992;2024-03-29;17:30:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;AS Roma W;1;2;available
+3895286;2024-03-30;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Hoffenheim;2;1;available
+3913162;2024-03-30;14:30:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;Manchester City WFC;1;4;available
+3913159;2024-03-30;12:30:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;Leicester City WFC;2;2;available
+3911525;2024-03-30;18:00:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Real Madrid CF W;0;2;available
+3911526;2024-03-30;13:00:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Real Sociedad de Fútbol;4;2;available
+3911520;2024-03-30;15:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Valencia CF;1;0;available
+3911522;2024-03-30;15:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;SD Eibar;0;0;available
+3928994;2024-03-30;14:00:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;Fiorentina W;4;0;available
+3928993;2024-03-30;17:00:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;AC Milan W;1;4;available
+3928995;2024-03-30;11:30:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;Sampdoria W;2;0;available
+3913161;2024-03-31;11:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;Everton LFC;4;1;available
+3913164;2024-03-31;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Brighton & Hove Albion WFC;0;0;available
+3911521;2024-03-31;14:00:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Madrid CFF;3;0;available
+3911523;2024-03-31;12:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Costa Adeje Tenerife;1;2;available
+3911524;2024-03-31;18:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Barcelona WFC;0;5;available
+3911519;2024-03-31;16:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;FC Levante Badalona;4;1;available
+3895292;2024-04-06;15:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Union Berlin;Bayer Leverkusen;0;1;available
+3912234;2024-04-12;18:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;RB Leipzig W;1;1;available
+3912235;2024-04-13;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;Eintracht Frankfurt W;2;0;available
+3912231;2024-04-13;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;VfL Wolfsburg WFC;1;4;available
+3911530;2024-04-13;14:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Sevilla FC;3;0;available
+3911529;2024-04-13;12:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;CD Sporting de Huelva;1;1;available
+3911528;2024-04-13;18:30:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Villarreal;5;1;available
+3911534;2024-04-13;16:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Real Betis Balompié;1;2;available
+3928998;2024-04-13;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;FC Internazionale Milano W;2;1;available
+3895302;2024-04-14;17:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Werder Bremen;5;0;available
+3913160;2024-04-14;19:45:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;Bristol City WFC;5;0;available
+3912233;2024-04-14;16:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;Bayern München W;1;5;available
+3912230;2024-04-14;14:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;SGS Essen 19/68;0;4;available
+3911532;2024-04-14;15:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Levante UD Femenino;1;1;available
+3911533;2024-04-14;14:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Madrid CFF;2;2;available
+3911531;2024-04-14;17:00:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Granada W;5;0;available
+3911527;2024-04-14;10:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Atletico Madrid W;1;0;available
+3928996;2024-04-14;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Napoli W;3;2;available
+3928999;2024-04-14;12:30:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;Como W;1;2;available
+3912232;2024-04-15;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;Köln;1;1;available
+3928997;2024-04-15;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;Juventus W;2;1;available
+3913165;2024-04-17;18:00:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;Aston Villa W;3;0;available
+3913166;2024-04-19;20:00:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;Everton LFC;1;2;available
+3912240;2024-04-19;18:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;TSV Bayer 04 Leverkusen;1;0;available
+3913170;2024-04-20;13:30:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;Liverpool WFC;0;1;available
+3912241;2024-04-20;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;Nürnberg W;4;1;available
+3912236;2024-04-20;10:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;Hoffenheim W;2;1;available
+3911538;2024-04-20;18:00:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Athletic Club Bilbao;2;1;available
+3911536;2024-04-20;14:00:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Costa Adeje Tenerife;2;1;available
+3911537;2024-04-20;10:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Real Madrid CF W;2;4;available
+3911541;2024-04-20;16:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;SD Eibar;0;1;available
+3929003;2024-04-20;12:30:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;Sassuolo W;2;1;available
+3929000;2024-04-20;14:15:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;AS Roma W;0;0;available
+3895309;2024-04-21;17:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Borussia Dortmund;Bayer Leverkusen;1;1;available
+3913167;2024-04-21;11:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;Tottenham Hotspur Women;2;2;available
+3913168;2024-04-21;15:15:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;West Ham United LFC;5;0;available
+3913169;2024-04-21;15:00:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;Leicester City WFC;3;0;available
+3912238;2024-04-21;14:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;SC Freiburg;2;0;available
+3912237;2024-04-21;18:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;VfL Wolfsburg WFC;1;4;available
+3911535;2024-04-21;10:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Real Betis Balompié;5;1;available
+3911542;2024-04-21;12:00:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Sevilla FC;1;2;available
+3911540;2024-04-21;16:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Real Sociedad de Fútbol;3;0;available
+3929001;2024-04-21;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;AC Milan W;1;3;available
+3929002;2024-04-21;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;Pomigliano;1;1;available
+3912239;2024-04-22;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;SV Werder Bremen;3;0;available
+3911539;2024-04-24;18:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Barcelona WFC;2;4;available
+3929004;2024-04-26;18:30:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;FC Internazionale Milano W;0;2;available
+3895320;2024-04-27;19:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;VfB Stuttgart;2;2;available
+3911549;2024-04-27;13:00:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;Granada W;1;2;available
+3911550;2024-04-27;17:00:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Levante UD Femenino;1;3;available
+3911545;2024-04-27;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Valencia CF;1;0;available
+3911544;2024-04-27;15:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;CD Sporting de Huelva;3;1;available
+3929005;2024-04-27;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;Sassuolo W;4;4;available
+3929007;2024-04-27;12:30:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;Como W;1;1;available
+3929006;2024-04-27;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;Pomigliano;2;2;available
+3913175;2024-04-28;13:00:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;West Ham United LFC;1;1;available
+3913174;2024-04-28;20:45:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;Manchester City WFC;0;4;available
+3913171;2024-04-28;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;Manchester United W;0;1;available
+3913176;2024-04-28;14:30:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;Arsenal WFC;1;1;available
+3913172;2024-04-28;16:00:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;Brighton & Hove Albion WFC;1;1;available
+3911548;2024-04-28;16:00:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;FC Levante Badalona;2;1;available
+3911547;2024-04-28;14:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Atletico Madrid W;0;2;available
+3911546;2024-04-28;13:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Athletic Club Bilbao;0;2;available
+3913173;2024-05-01;21:00:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;Chelsea FCW;4;3;available
+3911543;2024-05-01;19:00:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Madrid CFF;8;0;available
+3929008;2024-05-01;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;AS Roma W;5;6;available
+3929009;2024-05-01;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;AC Milan W;2;2;available
+3929011;2024-05-01;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;Fiorentina W;2;2;available
+3929010;2024-05-01;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;Sampdoria W;3;1;available
+3912245;2024-05-03;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;Köln;5;1;available
+3913181;2024-05-04;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Everton LFC;Tottenham Hotspur Women;2;2;available
+3913182;2024-05-04;12:00:00.000;England;FA Women's Super League;2023/2024;37;281;Brighton & Hove Albion WFC;Aston Villa W;0;1;available
+3912247;2024-05-04;10:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;Bayern München W;1;2;available
+3912243;2024-05-04;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;Eintracht Frankfurt W;1;3;available
+3911551;2024-05-04;19:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Villarreal;1;0;available
+3911552;2024-05-04;10:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Costa Adeje Tenerife;1;0;available
+3911556;2024-05-04;21:30:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Barcelona WFC;1;4;available
+3911558;2024-05-04;17:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;SD Eibar;0;2;available
+3895333;2024-05-05;18:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Eintracht Frankfurt;Bayer Leverkusen;1;5;available
+3913180;2024-05-05;20:45:00.000;England;FA Women's Super League;2023/2024;37;281;Chelsea FCW;Bristol City WFC;8;0;available
+3913179;2024-05-05;13:00:00.000;England;FA Women's Super League;2023/2024;37;281;Liverpool WFC;Manchester United W;1;0;available
+3913178;2024-05-05;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;West Ham United LFC;Leicester City WFC;1;1;available
+3913177;2024-05-05;16:15:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester City WFC;Arsenal WFC;1;2;available
+3912246;2024-05-05;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;Duisburg WFC;4;2;available
+3912244;2024-05-05;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;SGS Essen 19/68;0;1;available
+3911557;2024-05-05;17:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;FC Levante Badalona;1;2;available
+3911555;2024-05-05;19:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Sevilla FC;1;1;available
+3911554;2024-05-05;18:30:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Real Madrid CF W;0;1;available
+3911553;2024-05-05;13:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Real Sociedad de Fútbol;4;3;available
+3929014;2024-05-05;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Sampdoria W;Napoli W;2;0;available
+3929015;2024-05-05;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;FC Internazionale Milano W;4;3;available
+3929013;2024-05-05;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Como W;1;0;available
+3912242;2024-05-06;20:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;RB Leipzig W;0;1;available
+3929012;2024-05-06;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;Fiorentina W;Juventus W;0;2;available
+3912248;2024-05-10;16:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;RB Leipzig W;Hoffenheim W;3;0;available
+3911566;2024-05-10;19:30:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;SD Eibar;1;1;available
+3911562;2024-05-10;21:30:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Athletic Club Bilbao;7;0;available
+3912249;2024-05-11;13:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SGS Essen 19/68;Köln;2;1;available
+3912251;2024-05-11;15:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Duisburg WFC;TSV Bayer 04 Leverkusen;1;3;available
+3911559;2024-05-11;19:00:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Levante UD Femenino;1;1;available
+3911564;2024-05-11;13:00:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Real Betis Balompié;2;3;available
+3911563;2024-05-11;19:00:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Atletico Madrid W;2;3;available
+3895340;2024-05-12;20:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bochum;Bayer Leverkusen;0;5;available
+3912252;2024-05-12;12:00:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Bayern München W;Nürnberg W;4;0;available
+3912250;2024-05-12;19:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SV Werder Bremen;VfL Wolfsburg WFC;0;3;available
+3911560;2024-05-12;21:30:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Valencia CF;6;1;available
+3911565;2024-05-12;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;Real Sociedad de Fútbol;0;1;available
+3911561;2024-05-12;19:30:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;CD Sporting de Huelva;2;0;available
+3929016;2024-05-12;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Napoli W;AC Milan W;1;1;available
+3929018;2024-05-12;13:30:00.000;Italy;Serie A Women;2023/2024;131;281;Como W;Pomigliano;2;0;available
+3929019;2024-05-12;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;FC Internazionale Milano W;Sassuolo W;2;4;available
+3912253;2024-05-13;17:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Eintracht Frankfurt W;SC Freiburg;4;2;available
+3929017;2024-05-13;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;Juventus W;AS Roma W;3;1;available
+3911629;2024-05-14;19:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Barcelona WFC;0;4;available
+3913163;2024-05-15;21:15:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;Chelsea FCW;0;1;available
+3895348;2024-05-18;16:30:00.000;Germany;1. Bundesliga;2023/2024;9;281;Bayer Leverkusen;Augsburg;2;1;available
+3913186;2024-05-18;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;Leicester City WFC;Liverpool WFC;0;4;available
+3913185;2024-05-18;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;Arsenal WFC;Brighton & Hove Albion WFC;5;0;available
+3913188;2024-05-18;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;Tottenham Hotspur Women;West Ham United LFC;3;1;available
+3913187;2024-05-18;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Manchester United W;Chelsea FCW;0;6;available
+3913184;2024-05-18;14:00:00.000;England;FA Women's Super League;2023/2024;37;281;Aston Villa W;Manchester City WFC;1;2;available
+3913183;2024-05-18;17:00:00.000;England;FA Women's Super League;2023/2024;37;281;Bristol City WFC;Everton LFC;0;4;available
+3929023;2024-05-18;13:00:00.000;Italy;Serie A Women;2023/2024;131;281;Sassuolo W;Juventus W;2;3;available
+3929022;2024-05-18;16:00:00.000;Italy;Serie A Women;2023/2024;131;281;AC Milan W;Sampdoria W;3;1;available
+3929020;2024-05-19;12:30:00.000;Italy;Serie A Women;2023/2024;131;281;AS Roma W;Fiorentina W;5;0;available
+3929021;2024-05-19;10:30:00.000;Italy;Serie A Women;2023/2024;131;281;Pomigliano;Napoli W;3;1;available
+3912254;2024-05-20;16:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;TSV Bayer 04 Leverkusen;SV Werder Bremen;2;3;available
+3912257;2024-05-20;13:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Köln;Eintracht Frankfurt W;0;1;available
+3912259;2024-05-20;16:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;VfL Wolfsburg WFC;SGS Essen 19/68;6;0;available
+3912255;2024-05-20;16:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Nürnberg W;Duisburg WFC;2;1;available
+3912258;2024-05-20;16:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;SC Freiburg;RB Leipzig W;2;1;available
+3912256;2024-05-20;13:30:00.000;Germany;Frauen Bundesliga;2023/2024;135;281;Hoffenheim W;Bayern München W;1;4;available
+3911626;2024-05-24;19:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Costa Adeje Tenerife;4;1;available
+3911625;2024-05-24;18:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;FC Levante Badalona;3;1;available
+3911630;2024-05-25;13:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Granada W;2;1;available
+3911627;2024-05-25;13:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Villarreal;2;1;available
+3911632;2024-05-26;13:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Sevilla FC;3;1;available
+3911631;2024-05-26;14:30:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;Real Madrid CF W;1;2;available
+3911628;2024-05-26;19:30:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Madrid CFF;0;0;available
+3911637;2024-06-09;16:30:00.000;Spain;Liga F;2023/2024;182;281;Real Madrid CF W;Athletic Club Bilbao;1;0;available
+3911633;2024-06-09;18:30:00.000;Spain;Liga F;2023/2024;182;281;Villarreal;CD Sporting de Huelva;2;0;available
+3911640;2024-06-09;21:30:00.000;Spain;Liga F;2023/2024;182;281;FC Levante Badalona;Valencia CF;3;0;available
+3911639;2024-06-09;21:30:00.000;Spain;Liga F;2023/2024;182;281;Granada W;Levante UD Femenino;0;3;available
+3911638;2024-06-09;13:00:00.000;Spain;Liga F;2023/2024;182;281;Madrid CFF;Real Sociedad de Fútbol;2;3;available
+3911636;2024-06-09;21:30:00.000;Spain;Liga F;2023/2024;182;281;Barcelona WFC;Real Betis Balompié;5;1;available
+3911635;2024-06-09;13:00:00.000;Spain;Liga F;2023/2024;182;281;Costa Adeje Tenerife;SD Eibar;1;1;available
+3911634;2024-06-09;18:30:00.000;Spain;Liga F;2023/2024;182;281;Sevilla FC;Atletico Madrid W;1;1;available
+3911641;2024-06-14;17:00:00.000;Spain;Liga F;2023/2024;182;281;CD Sporting de Huelva;Real Madrid CF W;1;4;available
+3930158;2024-06-14;19:00:00.000;Europe;UEFA Euro;2024;55;282;Germany;Scotland;5;1;available
+3911644;2024-06-15;13:00:00.000;Spain;Liga F;2023/2024;182;281;SD Eibar;Granada W;0;2;available
+3911642;2024-06-15;13:00:00.000;Spain;Liga F;2023/2024;182;281;Real Sociedad de Fútbol;FC Levante Badalona;2;2;available
+3911647;2024-06-15;10:00:00.000;Spain;Liga F;2023/2024;182;281;Atletico Madrid W;Villarreal;1;0;available
+3911645;2024-06-15;13:00:00.000;Spain;Liga F;2023/2024;182;281;Real Betis Balompié;Costa Adeje Tenerife;1;0;available
+3911646;2024-06-15;13:00:00.000;Spain;Liga F;2023/2024;182;281;Levante UD Femenino;Madrid CFF;3;0;available
+3930159;2024-06-15;13:00:00.000;Europe;UEFA Euro;2024;55;282;Hungary;Switzerland;1;3;available
+3930160;2024-06-15;16:00:00.000;Europe;UEFA Euro;2024;55;282;Spain;Croatia;3;0;available
+3930161;2024-06-15;19:00:00.000;Europe;UEFA Euro;2024;55;282;Italy;Albania;2;1;available
+3911648;2024-06-16;18:00:00.000;Spain;Liga F;2023/2024;182;281;Athletic Club Bilbao;Sevilla FC;2;1;available
+3911643;2024-06-16;13:00:00.000;Spain;Liga F;2023/2024;182;281;Valencia CF;Barcelona WFC;0;3;available
+3930163;2024-06-16;19:00:00.000;Europe;UEFA Euro;2024;55;282;Serbia;England;0;1;available
+3938637;2024-06-16;13:00:00.000;Europe;UEFA Euro;2024;55;282;Poland;Netherlands;1;2;available
+3930162;2024-06-16;16:00:00.000;Europe;UEFA Euro;2024;55;282;Slovenia;Denmark;1;1;available
+3938638;2024-06-17;13:00:00.000;Europe;UEFA Euro;2024;55;282;Romania;Ukraine;3;0;available
+3930165;2024-06-17;19:00:00.000;Europe;UEFA Euro;2024;55;282;Austria;France;0;1;available
+3930164;2024-06-17;16:00:00.000;Europe;UEFA Euro;2024;55;282;Belgium;Slovakia;0;1;available
+3930166;2024-06-18;19:00:00.000;Europe;UEFA Euro;2024;55;282;Portugal;Czech Republic;2;1;available
+3938639;2024-06-18;16:00:00.000;Europe;UEFA Euro;2024;55;282;Turkey;Georgia;3;1;available
+3930169;2024-06-19;19:00:00.000;Europe;UEFA Euro;2024;55;282;Scotland;Switzerland;1;1;available
+3930167;2024-06-19;13:00:00.000;Europe;UEFA Euro;2024;55;282;Croatia;Albania;2;2;available
+3930168;2024-06-19;16:00:00.000;Europe;UEFA Euro;2024;55;282;Germany;Hungary;2;0;available
+3930170;2024-06-20;13:00:00.000;Europe;UEFA Euro;2024;55;282;Slovenia;Serbia;1;1;available
+3930171;2024-06-20;16:00:00.000;Europe;UEFA Euro;2024;55;282;Denmark;England;1;1;available
+3930172;2024-06-20;19:00:00.000;Europe;UEFA Euro;2024;55;282;Spain;Italy;1;0;available
+3939969;2024-06-21;00:00:00.000;South America;Copa America;2024;223;282;Argentina;Canada;2;0;available
+3938641;2024-06-21;16:00:00.000;Europe;UEFA Euro;2024;55;282;Poland;Austria;1;3;available
+3938640;2024-06-21;13:00:00.000;Europe;UEFA Euro;2024;55;282;Slovakia;Ukraine;1;2;available
+3930173;2024-06-21;19:00:00.000;Europe;UEFA Euro;2024;55;282;Netherlands;France;0;0;available
+3939970;2024-06-22;00:00:00.000;South America;Copa America;2024;223;282;Peru;Chile;0;0;available
+3939972;2024-06-22;22:00:00.000;South America;Copa America;2024;223;282;Ecuador;Venezuela;1;2;available
+3938642;2024-06-22;13:00:00.000;Europe;UEFA Euro;2024;55;282;Georgia;Czech Republic;1;1;available
+3930174;2024-06-22;16:00:00.000;Europe;UEFA Euro;2024;55;282;Turkey;Portugal;0;3;available
+3930175;2024-06-22;19:00:00.000;Europe;UEFA Euro;2024;55;282;Belgium;Romania;2;0;available
+3939974;2024-06-23;22:00:00.000;South America;Copa America;2024;223;282;United States;Bolivia;2;0;available
+3939971;2024-06-23;01:00:00.000;South America;Copa America;2024;223;282;Mexico;Jamaica;1;0;available
+3930176;2024-06-23;19:00:00.000;Europe;UEFA Euro;2024;55;282;Switzerland;Germany;1;1;available
+3930177;2024-06-23;19:00:00.000;Europe;UEFA Euro;2024;55;282;Scotland;Hungary;0;1;available
+3939975;2024-06-24;22:00:00.000;South America;Copa America;2024;223;282;Colombia;Paraguay;2;1;available
+3939973;2024-06-24;01:00:00.000;South America;Copa America;2024;223;282;Uruguay;Panama;3;1;available
+3930178;2024-06-24;19:00:00.000;Europe;UEFA Euro;2024;55;282;Croatia;Italy;1;1;available
+3930179;2024-06-24;19:00:00.000;Europe;UEFA Euro;2024;55;282;Albania;Spain;0;1;available
+3939978;2024-06-25;22:00:00.000;South America;Copa America;2024;223;282;Peru;Canada;0;1;available
+3939976;2024-06-25;01:00:00.000;South America;Copa America;2024;223;282;Brazil;Costa Rica;0;0;available
+3930181;2024-06-25;19:00:00.000;Europe;UEFA Euro;2024;55;282;England;Slovenia;0;0;available
+3938643;2024-06-25;16:00:00.000;Europe;UEFA Euro;2024;55;282;France;Poland;1;1;available
+3930180;2024-06-25;16:00:00.000;Europe;UEFA Euro;2024;55;282;Netherlands;Austria;2;3;available
+3930182;2024-06-25;19:00:00.000;Europe;UEFA Euro;2024;55;282;Denmark;Serbia;0;0;available
+3939980;2024-06-26;22:00:00.000;South America;Copa America;2024;223;282;Ecuador;Jamaica;3;1;available
+3939977;2024-06-26;01:00:00.000;South America;Copa America;2024;223;282;Chile;Argentina;0;1;available
+3938644;2024-06-26;19:00:00.000;Europe;UEFA Euro;2024;55;282;Georgia;Portugal;2;0;available
+3938645;2024-06-26;16:00:00.000;Europe;UEFA Euro;2024;55;282;Ukraine;Belgium;0;0;available
+3930184;2024-06-26;22:00:00.000;Europe;UEFA Euro;2024;55;282;Czech Republic;Turkey;1;2;available
+3930183;2024-06-26;16:00:00.000;Europe;UEFA Euro;2024;55;282;Slovakia;Romania;1;1;available
+3939979;2024-06-27;01:00:00.000;South America;Copa America;2024;223;282;Venezuela;Mexico;1;0;available
+3939981;2024-06-27;22:00:00.000;South America;Copa America;2024;223;282;Panama;United States;2;1;available
+3939982;2024-06-28;01:00:00.000;South America;Copa America;2024;223;282;Uruguay;Bolivia;5;0;available
+3939984;2024-06-28;22:00:00.000;South America;Copa America;2024;223;282;Colombia;Costa Rica;3;0;available
+3939983;2024-06-29;01:00:00.000;South America;Copa America;2024;223;282;Paraguay;Brazil;1;4;available
+3940983;2024-06-29;19:00:00.000;Europe;UEFA Euro;2024;55;282;Germany;Denmark;2;0;available
+3940878;2024-06-29;16:00:00.000;Europe;UEFA Euro;2024;55;282;Switzerland;Italy;2;0;available
+3939986;2024-06-30;00:00:00.000;South America;Copa America;2024;223;282;Argentina;Peru;2;0;available
+3939985;2024-06-30;00:00:00.000;South America;Copa America;2024;223;282;Canada;Chile;0;0;available
+3941018;2024-06-30;19:00:00.000;Europe;UEFA Euro;2024;55;282;Spain;Georgia;4;1;available
+3941017;2024-06-30;16:00:00.000;Europe;UEFA Euro;2024;55;282;England;Slovakia;2;1;available
+3939987;2024-07-01;00:00:00.000;South America;Copa America;2024;223;282;Jamaica;Venezuela;0;3;available
+3939988;2024-07-01;00:00:00.000;South America;Copa America;2024;223;282;Mexico;Ecuador;0;0;available
+3941019;2024-07-01;16:00:00.000;Europe;UEFA Euro;2024;55;282;France;Belgium;1;0;available
+3941020;2024-07-01;19:00:00.000;Europe;UEFA Euro;2024;55;282;Portugal;Slovenia;0;0;available
+3939990;2024-07-02;01:00:00.000;South America;Copa America;2024;223;282;United States;Uruguay;0;1;available
+3939989;2024-07-02;01:00:00.000;South America;Copa America;2024;223;282;Bolivia;Panama;1;3;available
+3941022;2024-07-02;19:00:00.000;Europe;UEFA Euro;2024;55;282;Austria;Turkey;1;2;available
+3941021;2024-07-02;16:00:00.000;Europe;UEFA Euro;2024;55;282;Romania;Netherlands;0;3;available
+3939991;2024-07-03;01:00:00.000;South America;Copa America;2024;223;282;Brazil;Colombia;1;1;available
+3939992;2024-07-03;01:00:00.000;South America;Copa America;2024;223;282;Costa Rica;Paraguay;2;1;available
+3942228;2024-07-05;01:00:00.000;South America;Copa America;2024;223;282;Argentina;Ecuador;1;1;available
+3942349;2024-07-05;19:00:00.000;Europe;UEFA Euro;2024;55;282;Portugal;France;0;0;available
+3942226;2024-07-05;16:00:00.000;Europe;UEFA Euro;2024;55;282;Spain;Germany;2;1;available
+3942416;2024-07-06;22:00:00.000;South America;Copa America;2024;223;282;Colombia;Panama;5;0;available
+3942229;2024-07-06;01:00:00.000;South America;Copa America;2024;223;282;Venezuela;Canada;1;1;available
+3942227;2024-07-06;16:00:00.000;Europe;UEFA Euro;2024;55;282;England;Switzerland;1;1;available
+3942382;2024-07-06;19:00:00.000;Europe;UEFA Euro;2024;55;282;Netherlands;Turkey;2;1;available
+3942415;2024-07-07;01:00:00.000;South America;Copa America;2024;223;282;Uruguay;Brazil;0;0;available
+3942752;2024-07-09;19:00:00.000;Europe;UEFA Euro;2024;55;282;Spain;France;2;1;available
+3942785;2024-07-10;00:00:00.000;South America;Copa America;2024;223;282;Argentina;Canada;2;0;available
+3942819;2024-07-10;19:00:00.000;Europe;UEFA Euro;2024;55;282;Netherlands;England;1;2;available
+3942852;2024-07-11;00:00:00.000;South America;Copa America;2024;223;282;Uruguay;Colombia;0;1;available
+3943076;2024-07-14;00:00:00.000;South America;Copa America;2024;223;282;Canada;Uruguay;2;2;available
+3943043;2024-07-14;19:00:00.000;Europe;UEFA Euro;2024;55;282;Spain;England;2;1;available
+3943077;2024-07-15;01:15:00.000;South America;Copa America;2024;223;282;Argentina;Colombia;1;0;available
+3998837;2025-07-02;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Switzerland Women's;Norway Women's;1;2;available
+3998836;2025-07-02;16:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Iceland Women's;WNT Finland;0;1;available
+3998838;2025-07-03;16:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Belgium Women's;Italy Women's;0;1;available
+3998839;2025-07-03;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Spain Women's;Portugal Women's;5;0;available
+3998841;2025-07-04;16:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Denmark Women's;Sweden Women's;0;1;available
+3998840;2025-07-04;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Germany Women's;Poland Women's;2;0;available
+3998842;2025-07-05;16:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Wales W;Netherlands Women's;0;3;available
+3998843;2025-07-05;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;France Women's;England Women's;2;1;available
+3998844;2025-07-06;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Switzerland Women's;Iceland Women's;2;0;available
+3998845;2025-07-06;16:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Norway Women's;WNT Finland;2;1;available
+3998846;2025-07-07;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Portugal Women's;Italy Women's;1;1;available
+3998847;2025-07-07;16:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Spain Women's;Belgium Women's;6;2;available
+3998848;2025-07-08;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Poland Women's;Sweden Women's;0;3;available
+3998849;2025-07-08;16:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Germany Women's;Denmark Women's;2;1;available
+3998851;2025-07-09;16:00:00.000;Europe;UEFA Women's Euro;2025;53;315;England Women's;Netherlands Women's;4;0;available
+3998850;2025-07-09;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;France Women's;Wales W;4;1;available
+3998853;2025-07-10;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Norway Women's;Iceland Women's;4;3;available
+3998852;2025-07-10;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;WNT Finland;Switzerland Women's;1;1;available
+3998855;2025-07-11;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Italy Women's;Spain Women's;1;3;available
+3998854;2025-07-11;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Portugal Women's;Belgium Women's;1;2;available
+3998857;2025-07-12;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Poland Women's;Denmark Women's;3;2;available
+3998856;2025-07-12;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Sweden Women's;Germany Women's;4;1;available
+3998858;2025-07-13;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;England Women's;Wales W;6;1;available
+3998859;2025-07-13;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Netherlands Women's;France Women's;2;5;available
+4018354;2025-07-16;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Norway Women's;Italy Women's;1;2;available
+4018355;2025-07-17;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Sweden Women's;England Women's;2;2;available
+4018356;2025-07-18;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Spain Women's;Switzerland Women's;2;0;available
+4018357;2025-07-19;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;France Women's;Germany Women's;1;1;available
+4020005;2025-07-22;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;England Women's;Italy Women's;2;1;available
+4020077;2025-07-23;19:00:00.000;Europe;UEFA Women's Euro;2025;53;315;Germany Women's;Spain Women's;0;1;available
+4020846;2025-07-27;16:00:00.000;Europe;UEFA Women's Euro;2025;53;315;England Women's;Spain Women's;1;1;available
