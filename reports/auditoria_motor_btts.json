@@ -1,10 +1,19 @@
 {
   "partidas_lidas": 3961,
   "partidas_validas": 3961,
-  "equipes": 353,
-  "competicoes": 24,
-  "temporadas": 80,
-  "ids_duplicados": [],
-  "dados_incompletos": [],
-  "observacao": "Estatísticas descritivas; não representam previsões."
+  "partidas_ignoradas": 0,
+  "equipes_identificadas": 353,
+  "competicao_temporada": 80,
+  "campos_utilizados": {
+    "home": "mandante",
+    "away": "visitante",
+    "hg": "gols_mandante",
+    "ag": "gols_visitante",
+    "date": "data",
+    "competition": "competicao",
+    "season": "temporada",
+    "match_id": "match_id"
+  },
+  "xg_disponivel": false,
+  "observacao": "xG não foi calculado nem estimado. Indicadores derivados exclusivamente dos placares."
 }
