@@ -1,0 +1,15 @@
+AUDITORIA DA BASE TEMPORAL BTTS 2020+
+=======================================================
+projeto: BTTS CONTRA O MERCADO
+partidas_origem: 1577
+partidas_processadas: 1577
+registros_com_erro: 0
+ids_duplicados: 0
+periodo: {'inicio': '2020-01-04', 'fim': '2025-07-27'}
+metodo_temporal: Para cada jogo, somente partidas com data anterior são usadas nas features.
+partidas_mesma_data_excluidas_do_historico: True
+xg_disponivel: False
+previsoes_geradas: False
+status: APROVADO
+erros: []
+arquivos: ['data/base_temporal_btts_2020.jsonl', 'reports/base_temporal_btts_2020.csv']
